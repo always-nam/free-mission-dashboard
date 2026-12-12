@@ -1174,8 +1174,21 @@ function openExecuteModal(id) {
   document.getElementById("mTitle").textContent = "🚀 바로 작성 · 자동 실행";
   document.getElementById("mBody").innerHTML = `
     <div class="guide-block" style="background:var(--soft-yellow);">
-      <div style="font-weight:900;font-size:15px;">${it.name}</div>
-      <div style="font-size:12px;color:var(--muted);margin-top:4px;">${it.cat} · ⏱ ${it.est_min||2}분 · 💰 ${it.est_label||fmtMoney(it.est_krw)}</div>
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
+        <div>
+          <div style="font-weight:900;font-size:15px;">${it.name}</div>
+          <div style="font-size:12px;color:var(--muted);margin-top:4px;">${it.cat} · ⏱ ${it.est_min||2}분 · 💰 ${it.est_label||fmtMoney(it.est_krw)}</div>
+        </div>
+        ${it.url ? `<a class="cbtn sm" href="${it.url}" target="_blank" rel="noopener">🌐 원본 보기 ↗</a>` : ""}
+      </div>
+    </div>
+
+    <div class="guide-block" style="background:#F8FAFC;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+        <h4 style="margin:0;">👁️ 실제 이벤트 상세 내용 미리보기</h4>
+        <button class="cbtn sm" onclick="loadEventPreview('${it.url.replace(/'/g,"")}')">🔄 다시 불러오기</button>
+      </div>
+      <div id="evPreviewBox" style="font-size:12px;line-height:1.6;max-height:160px;overflow-y:auto;white-space:pre-wrap;color:#1E293B;background:#fff;border:1.5px solid #CBD5E1;border-radius:8px;padding:8px;">⏳ 실제 이벤트 페이지 내용을 불러오는 중...</div>
     </div>
 
     <div class="guide-block">
@@ -1206,6 +1219,24 @@ function openExecuteModal(id) {
     </div>
   `;
   document.getElementById("modalBg").classList.add("open");
+  if (it.url) loadEventPreview(it.url);
+}
+
+async function loadEventPreview(url) {
+  const box = document.getElementById("evPreviewBox");
+  if (!box) return;
+  box.textContent = "⏳ 실제 이벤트 페이지 본문을 읽어오는 중...";
+  try {
+    const r = await fetch("http://127.0.0.1:8777/api/preview?url=" + encodeURIComponent(url));
+    const d = await r.json();
+    if (d.ok && d.text) {
+      box.textContent = (d.title ? `【${d.title}】\n\n` : "") + d.text;
+    } else {
+      box.textContent = "⚠️ 본문 자동 미리보기를 지원하지 않는 페이지입니다. 우측 상단 [🌐 원본 보기 ↗]로 바로 확인해 주세요.";
+    }
+  } catch {
+    box.textContent = "📱 스마트폰/외부 접속 중에는 보안상 원격 미리보기가 제한됩니다. 우측 상단 [🌐 원본 보기 ↗] 버튼을 눌러 실제 이벤트 내용을 확인하세요!";
+  }
 }
 
 function syncAF() {
