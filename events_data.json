@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 12:43:49",
+  "updated_at": "2026-12-12 13:03:35",
   "profile": {
     "carrier": "SKT",
     "finance": [
@@ -17,9 +17,9 @@
     ]
   },
   "scrape_logs": [
-    "[전용수집] 콘테스트코리아 → 신규 15건 확보",
-    "[전용수집] 위비티(공모전) → 신규 11건 확보",
-    "[전용수집] 알바단지(좌담회) → 신규 4건 확보",
+    "[전용수집] 콘테스트코리아 → 신규 9건 확보",
+    "[전용수집] 위비티(공모전) → 신규 0건 확보",
+    "[전용수집] 알바단지(좌담회) → 신규 0건 확보",
     "[성공] 이벤트하우스 → 신규 1건 누적",
     "[성공] 줍줍 → 신규 0건 누적",
     "[중단] 모아픽 HTTP 403 (차단 방지 즉시 스킵)",
@@ -28,42 +28,80 @@
   ],
   "items": [
     {
-      "id": "w_albadanji",
-      "platform": "웹(PC)",
-      "track": "트랙1: 현금화·금융",
-      "cat": "좌담회(현금)",
-      "name": "알바단지 (소비자 좌담회·맛 테스트 — 건당 3~15만원)",
-      "method": "비대면/대면 1~2시간 좌담회 신청",
-      "reward": "현금 3~15만원 즉시지급",
-      "cycle": "매일신규",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "signup": "required",
-      "est_min": 3,
-      "est_krw": 15000,
-      "est_label": "선정 시 3~15만원 (기대 1.5만원)",
-      "guide_type": "survey",
-      "url": "https://albadanji.com",
-      "note": "시급 효율 최강 · 월 2~3건만 돼도 15~30만원"
-    },
-    {
       "id": "w_embrain",
       "platform": "웹(PC)",
       "track": "트랙1: 현금화·금융",
-      "cat": "좌담회/설문",
+      "cat": "좌담회/설문 1위",
       "name": "엠브레인 패널파워 (고액 좌담회·온라인 설문)",
-      "method": "좌담회 신청 + 고단가 설문",
+      "method": "공식 사이트 가입 → 좌담회·고단가 설문",
       "reward": "현금 3~10만원 / 설문 1~3천원",
+      "cycle": "매일/수시",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "signup": "required",
+      "est_min": 5,
+      "est_krw": 10000,
+      "est_label": "좌담회 3~10만 / 설문 1~3천원",
+      "guide_type": "survey",
+      "url": "https://www.panel.co.kr/",
+      "note": "국내 1위 공식 리서치 · 직통 URL 200 OK 검증됨"
+    },
+    {
+      "id": "w_surveylink",
+      "platform": "웹(PC)",
+      "track": "트랙1: 현금화·금융",
+      "cat": "좌담회/시사회",
+      "name": "서베이링크 (좌담회·영화 시사회·체험단)",
+      "method": "공식 사이트 가입 → 좌담회·시사회 신청",
+      "reward": "현금/네이버페이/무료시사회",
+      "cycle": "수시",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "signup": "required",
+      "est_min": 4,
+      "est_krw": 5000,
+      "est_label": "좌담회·시사회 체감 5천~5만원",
+      "guide_type": "survey",
+      "url": "https://www.surveylink.co.kr/",
+      "note": "직통 URL 200 OK 검증됨"
+    },
+    {
+      "id": "w_hrc",
+      "platform": "웹(PC)",
+      "track": "트랙1: 현금화·금융",
+      "cat": "여론조사(현금)",
+      "name": "한국리서치 (카톡 고단가 설문·화상 좌담회)",
+      "method": "패널 가입 후 카톡 알림톡 오면 바로 응답",
+      "reward": "100% 현금 계좌입금",
       "cycle": "수시",
       "auto_mode": "semi_auto",
       "priority_today": true,
       "signup": "required",
       "est_min": 5,
-      "est_krw": 8000,
-      "est_label": "좌담회 3~10만 / 설문 1~3천원",
+      "est_krw": 5000,
+      "est_label": "건당 1,500~5,000원 / 화상좌담회 5만+",
       "guide_type": "survey",
-      "url": "https://search.naver.com/search.naver?query=엠브레인+패널파워",
-      "note": "국내 최대 리서치 · 좌담회 물량 최다"
+      "url": "https://www.hrc.co.kr/",
+      "note": "공신력 최상 · 직통 URL 200 OK 검증됨"
+    },
+    {
+      "id": "w_panelnow",
+      "platform": "웹(PC)",
+      "track": "트랙1: 현금화·금융",
+      "cat": "설문(빠른출금)",
+      "name": "패널나우 (빠른 현금 설문 · 2천원 즉시 출금)",
+      "method": "단기 설문·퀴즈 참여 후 수수료 무료 출금",
+      "reward": "현금(2천원부터 수수료 무료)",
+      "cycle": "매일/수시",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "signup": "required",
+      "est_min": 3,
+      "est_krw": 2000,
+      "est_label": "건당 500~2,000원 현금",
+      "guide_type": "survey",
+      "url": "https://www.panelnow.co.kr/",
+      "note": "현금화 속도 최상 · 직통 URL 200 OK 검증됨"
     },
     {
       "id": "w_invight",
@@ -85,42 +123,42 @@
       "note": "네이버페이 1:1 교환 · 단가 최상"
     },
     {
-      "id": "w_hrc",
+      "id": "w_researchmonitor",
       "platform": "웹(PC)",
       "track": "트랙1: 현금화·금융",
-      "cat": "여론조사(현금)",
-      "name": "한국리서치 마스터샘플 (카톡 고단가 설문·좌담회)",
-      "method": "카톡 알림톡 오면 바로 응답",
-      "reward": "100% 현금 계좌입금",
-      "cycle": "수시",
+      "cat": "좌담회카페",
+      "name": "다음카페 리서치모니터 (실시간 좌담회·맛테스트)",
+      "method": "대형 좌담회 카페에서 비대면/대면 공고 지원",
+      "reward": "현금 3~15만원",
+      "cycle": "실시간",
       "auto_mode": "semi_auto",
       "priority_today": true,
       "signup": "required",
       "est_min": 5,
-      "est_krw": 3000,
-      "est_label": "건당 1,500~5,000원 현금",
+      "est_krw": 15000,
+      "est_label": "선정 시 3~15만원 (가장 많은 공고)",
       "guide_type": "survey",
-      "url": "https://search.naver.com/search.naver?query=한국리서치+마스터샘플",
-      "note": "공신력 높고 현금 정산 빠름"
+      "url": "https://search.naver.com/search.naver?query=다음카페+리서치모니터+좌담회",
+      "note": "알바단지 대체 1순위 대형 좌담회 커뮤니티"
     },
     {
-      "id": "w_surveylink",
+      "id": "w_albadanji",
       "platform": "웹(PC)",
       "track": "트랙1: 현금화·금융",
-      "cat": "좌담회/시사회",
-      "name": "서베이링크 (좌담회·영화 시사회·체험단)",
-      "method": "좌담회·시사회 패널 신청",
-      "reward": "현금/네이버페이/무료시사회",
-      "cycle": "수시",
+      "cat": "좌담회뉴스레터",
+      "name": "알바단지 (좌담회·맛테스트 아침 뉴스레터)",
+      "method": "무료 뉴스레터 구독 → 매일 아침 5시 공고 수신",
+      "reward": "현금 3~15만원",
+      "cycle": "매일05시",
       "auto_mode": "semi_auto",
       "priority_today": false,
       "signup": "required",
-      "est_min": 4,
-      "est_krw": 3000,
-      "est_label": "좌담회·시사회 체감 3천~5만원",
+      "est_min": 3,
+      "est_krw": 10000,
+      "est_label": "선정 시 3~15만원 (뉴스레터형)",
       "guide_type": "survey",
-      "url": "https://search.naver.com/search.naver?query=서베이링크",
-      "note": "시사회·좌담회 연계"
+      "url": "https://www.albadanji.com/",
+      "note": "뉴스레터 구독형 · 접속 불편 시 리서치모니터/엠브레인 이용"
     },
     {
       "id": "m_skt",
@@ -612,28 +650,9 @@
       "est_min": 5,
       "est_krw": 5000,
       "est_label": "AI로 아이디어 작성 · 당첨 시 수십만원",
-      "guide_type": "hub_raffle",
+      "guide_type": "contest_idea",
       "url": "https://www.contestkorea.com",
       "note": "AI 참모와 함께 슬로건 10개 내면 초고효율!"
-    },
-    {
-      "id": "w_panelnow",
-      "platform": "웹(PC)",
-      "track": "트랙1: 현금화·금융",
-      "cat": "설문(소액출금)",
-      "name": "패널나우 (빠른 현금 설문 · 2천원 즉시 출금)",
-      "method": "단기 설문 참여",
-      "reward": "현금(수수료 무료 계좌출금)",
-      "cycle": "수시",
-      "auto_mode": "semi_auto",
-      "priority_today": false,
-      "signup": "required",
-      "est_min": 3,
-      "est_krw": 1000,
-      "est_label": "건당 500~2,000원 현금",
-      "guide_type": "survey",
-      "url": "https://search.naver.com/search.naver?query=패널나우",
-      "note": "현금화 속도 최상"
     },
     {
       "id": "m_hpoint",
@@ -693,6 +712,314 @@
       "note": "평소엔 스킵, 출국 2주 전 집중 공략"
     },
     {
+      "id": "hv_c_1797048193_1",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "네이밍/슬로건(콘테스트코리아)",
+      "name": "7. 2027 5·18문학상 신인상 공모",
+      "method": "AI 초안 10선 중 선택 → 5분 응모",
+      "reward": "상금 10만~300만원 / 상품권",
+      "cycle": "신규공모",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "signup": "none",
+      "est_min": 5,
+      "est_krw": 10000,
+      "est_label": "AI 5분 응모 · 당첨 시 10만~300만",
+      "guide_type": "contest_idea",
+      "idea_drafts": [
+        "① [임팩트형] 오늘을 바꾸는 7. 18문학상, 내일을 여는 우리의 약속!",
+        "② [공감형] 작은 실천이 만드는 큰 변화, 함께하는 7. 18문학상",
+        "③ [리듬형] 더 가깝게, 더 새롭게, 모두의 7. 18문학상!",
+        "④ [미래형] 상상이 현실이 되는 곳, 내일이 기대되는 7. 18문학상",
+        "⑤ [신뢰형] 기본에 충실하게, 미래에 당당하게 — 믿음으로 잇는 7. 18문학상",
+        "⑥ [감성형] 당신의 일상에 따뜻한 숨결을 더하다, 7. 18문학상",
+        "⑦ [참여형] 내가 만들고 우리가 누리는 행복한 7. 18문학상",
+        "⑧ [간결형] 내일을 켜다, 7. 18문학상로 빛나다!",
+        "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 7. 18문학상의 내일",
+        "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 7. 18문학상!"
+      ],
+      "is_new": true,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612040052",
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+    },
+    {
+      "id": "hv_c_1797048193_2",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "네이밍/슬로건(콘테스트코리아)",
+      "name": "제1회 아트파이즈 아트토이 공모전",
+      "method": "AI 초안 10선 중 선택 → 5분 응모",
+      "reward": "상금 10만~300만원 / 상품권",
+      "cycle": "신규공모",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "signup": "none",
+      "est_min": 5,
+      "est_krw": 10000,
+      "est_label": "AI 5분 응모 · 당첨 시 10만~300만",
+      "guide_type": "contest_idea",
+      "idea_drafts": [
+        "① [임팩트형] 오늘을 바꾸는 아트파이즈 아트토이, 내일을 여는 우리의 약속!",
+        "② [공감형] 작은 실천이 만드는 큰 변화, 함께하는 아트파이즈 아트토이",
+        "③ [리듬형] 더 가깝게, 더 새롭게, 모두의 아트파이즈 아트토이!",
+        "④ [미래형] 상상이 현실이 되는 곳, 내일이 기대되는 아트파이즈 아트토이",
+        "⑤ [신뢰형] 기본에 충실하게, 미래에 당당하게 — 믿음으로 잇는 아트파이즈 아트토이",
+        "⑥ [감성형] 당신의 일상에 따뜻한 숨결을 더하다, 아트파이즈 아트토이",
+        "⑦ [참여형] 내가 만들고 우리가 누리는 행복한 아트파이즈 아트토이",
+        "⑧ [간결형] 내일을 켜다, 아트파이즈 아트토이로 빛나다!",
+        "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 아트파이즈 아트토이의 내일",
+        "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 아트파이즈 아트토이!"
+      ],
+      "is_new": true,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611210002",
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+    },
+    {
+      "id": "hv_c_1797048193_3",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "네이밍/슬로건(콘테스트코리아)",
+      "name": "3. 남녀공학 전환 제주중앙여중 교명 공모",
+      "method": "AI 초안 10선 중 선택 → 5분 응모",
+      "reward": "상금 10만~300만원 / 상품권",
+      "cycle": "신규공모",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "signup": "none",
+      "est_min": 5,
+      "est_krw": 10000,
+      "est_label": "AI 5분 응모 · 당첨 시 10만~300만",
+      "guide_type": "contest_idea",
+      "idea_drafts": [
+        "① [임팩트형] 오늘을 바꾸는 3. 남녀공학, 내일을 여는 우리의 약속!",
+        "② [공감형] 작은 실천이 만드는 큰 변화, 함께하는 3. 남녀공학",
+        "③ [리듬형] 더 가깝게, 더 새롭게, 모두의 3. 남녀공학!",
+        "④ [미래형] 상상이 현실이 되는 곳, 내일이 기대되는 3. 남녀공학",
+        "⑤ [신뢰형] 기본에 충실하게, 미래에 당당하게 — 믿음으로 잇는 3. 남녀공학",
+        "⑥ [감성형] 당신의 일상에 따뜻한 숨결을 더하다, 3. 남녀공학",
+        "⑦ [참여형] 내가 만들고 우리가 누리는 행복한 3. 남녀공학",
+        "⑧ [간결형] 내일을 켜다, 3. 남녀공학로 빛나다!",
+        "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 3. 남녀공학의 내일",
+        "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 3. 남녀공학!"
+      ],
+      "is_new": true,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612030021",
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+    },
+    {
+      "id": "hv_c_1797048193_4",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "네이밍/슬로건(콘테스트코리아)",
+      "name": "4. 우리 동네 무명(無名) 공간 명칭 공모",
+      "method": "AI 초안 10선 중 선택 → 5분 응모",
+      "reward": "상금 10만~300만원 / 상품권",
+      "cycle": "신규공모",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "signup": "none",
+      "est_min": 5,
+      "est_krw": 10000,
+      "est_label": "AI 5분 응모 · 당첨 시 10만~300만",
+      "guide_type": "contest_idea",
+      "idea_drafts": [
+        "① [직관형] 4. 우리 ON (온) — 언제나 켜져 있고 모두에게 열려 있는 4. 우리의 새로운 시작",
+        "② [신뢰형] 4. 우리 플러스(+) — 기존 가치에 미래와 공감을 더한 확장형 브랜드명",
+        "③ [감성형] 다온 4. 우리 — '좋은 모든 것이 다 온다'는 순우리말과 4. 우리의 결합",
+        "④ [트렌드형] 4. 우리 링크(Link) — 사람과 지역·내일을 하나로 잇는 연결 플랫폼",
+        "⑤ [임팩트형] 4. 우리 픽(PICK) — 누구나 가장 먼저 선택하는 대표 4. 우리",
+        "⑥ [미래형] 넥스트 4. 우리 — 다음 세대를 여는 혁신적 4. 우리 비전",
+        "⑦ [친근형] 모두의 4. 우리 — 남녀노소 누구나 쉽게 누리는 열린 공간",
+        "⑧ [간결형] 4. 우리 톡(Talk) — 소통하고 공감하는 살아있는 브랜드",
+        "⑨ [가치형] 이음 4. 우리 — 어제와 내일, 나와 이웃을 따뜻하게 잇는 이름",
+        "⑩ [프리미엄형] 더(4. 우리) — 기본을 넘어 한 단계 높은 품격을 담은 네이밍"
+      ],
+      "is_new": true,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612070008",
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+    },
+    {
+      "id": "hv_c_1797048193_5",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "네이밍/슬로건(콘테스트코리아)",
+      "name": "5. ‘코로나 피해 소상공인 특별채무조정 프로그램’ 명칭 공모전",
+      "method": "AI 초안 10선 중 선택 → 5분 응모",
+      "reward": "상금 10만~300만원 / 상품권",
+      "cycle": "신규공모",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "signup": "none",
+      "est_min": 5,
+      "est_krw": 10000,
+      "est_label": "AI 5분 응모 · 당첨 시 10만~300만",
+      "guide_type": "contest_idea",
+      "idea_drafts": [
+        "① [직관형] 5. ‘코로나 ON (온) — 언제나 켜져 있고 모두에게 열려 있는 5. ‘코로나의 새로운 시작",
+        "② [신뢰형] 5. ‘코로나 플러스(+) — 기존 가치에 미래와 공감을 더한 확장형 브랜드명",
+        "③ [감성형] 다온 5. ‘코로나 — '좋은 모든 것이 다 온다'는 순우리말과 5. ‘코로나의 결합",
+        "④ [트렌드형] 5. ‘코로나 링크(Link) — 사람과 지역·내일을 하나로 잇는 연결 플랫폼",
+        "⑤ [임팩트형] 5. ‘코로나 픽(PICK) — 누구나 가장 먼저 선택하는 대표 5. ‘코로나",
+        "⑥ [미래형] 넥스트 5. ‘코로나 — 다음 세대를 여는 혁신적 5. ‘코로나 비전",
+        "⑦ [친근형] 모두의 5. ‘코로나 — 남녀노소 누구나 쉽게 누리는 열린 공간",
+        "⑧ [간결형] 5. ‘코로나 톡(Talk) — 소통하고 공감하는 살아있는 브랜드",
+        "⑨ [가치형] 이음 5. ‘코로나 — 어제와 내일, 나와 이웃을 따뜻하게 잇는 이름",
+        "⑩ [프리미엄형] 더(5. ‘코로나) — 기본을 넘어 한 단계 높은 품격을 담은 네이밍"
+      ],
+      "is_new": true,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612090011",
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+    },
+    {
+      "id": "hv_c_1797048193_6",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "네이밍/슬로건(콘테스트코리아)",
+      "name": "6. [좋은생각] 제22회 생활문예대상 공모전",
+      "method": "AI 초안 10선 중 선택 → 5분 응모",
+      "reward": "상금 10만~300만원 / 상품권",
+      "cycle": "신규공모",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "signup": "none",
+      "est_min": 5,
+      "est_krw": 10000,
+      "est_label": "AI 5분 응모 · 당첨 시 10만~300만",
+      "guide_type": "contest_idea",
+      "idea_drafts": [
+        "① [임팩트형] 오늘을 바꾸는 6. 생활문예대상, 내일을 여는 우리의 약속!",
+        "② [공감형] 작은 실천이 만드는 큰 변화, 함께하는 6. 생활문예대상",
+        "③ [리듬형] 더 가깝게, 더 새롭게, 모두의 6. 생활문예대상!",
+        "④ [미래형] 상상이 현실이 되는 곳, 내일이 기대되는 6. 생활문예대상",
+        "⑤ [신뢰형] 기본에 충실하게, 미래에 당당하게 — 믿음으로 잇는 6. 생활문예대상",
+        "⑥ [감성형] 당신의 일상에 따뜻한 숨결을 더하다, 6. 생활문예대상",
+        "⑦ [참여형] 내가 만들고 우리가 누리는 행복한 6. 생활문예대상",
+        "⑧ [간결형] 내일을 켜다, 6. 생활문예대상로 빛나다!",
+        "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 6. 생활문예대상의 내일",
+        "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 6. 생활문예대상!"
+      ],
+      "is_new": true,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612020001",
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+    },
+    {
+      "id": "hv_c_1797048193_7",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "네이밍/슬로건(콘테스트코리아)",
+      "name": "7. 제2회 달리 그림책&동화책 공모전",
+      "method": "AI 초안 10선 중 선택 → 5분 응모",
+      "reward": "상금 10만~300만원 / 상품권",
+      "cycle": "신규공모",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "signup": "none",
+      "est_min": 5,
+      "est_krw": 10000,
+      "est_label": "AI 5분 응모 · 당첨 시 10만~300만",
+      "guide_type": "contest_idea",
+      "idea_drafts": [
+        "① [임팩트형] 오늘을 바꾸는 7. 달리, 내일을 여는 우리의 약속!",
+        "② [공감형] 작은 실천이 만드는 큰 변화, 함께하는 7. 달리",
+        "③ [리듬형] 더 가깝게, 더 새롭게, 모두의 7. 달리!",
+        "④ [미래형] 상상이 현실이 되는 곳, 내일이 기대되는 7. 달리",
+        "⑤ [신뢰형] 기본에 충실하게, 미래에 당당하게 — 믿음으로 잇는 7. 달리",
+        "⑥ [감성형] 당신의 일상에 따뜻한 숨결을 더하다, 7. 달리",
+        "⑦ [참여형] 내가 만들고 우리가 누리는 행복한 7. 달리",
+        "⑧ [간결형] 내일을 켜다, 7. 달리로 빛나다!",
+        "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 7. 달리의 내일",
+        "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 7. 달리!"
+      ],
+      "is_new": true,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612030036",
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+    },
+    {
+      "id": "hv_c_1797048193_8",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "네이밍/슬로건(콘테스트코리아)",
+      "name": "8. 제 2회 문학과 예술 출간 공모전",
+      "method": "AI 초안 10선 중 선택 → 5분 응모",
+      "reward": "상금 10만~300만원 / 상품권",
+      "cycle": "신규공모",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "signup": "none",
+      "est_min": 5,
+      "est_krw": 10000,
+      "est_label": "AI 5분 응모 · 당첨 시 10만~300만",
+      "guide_type": "contest_idea",
+      "idea_drafts": [
+        "① [임팩트형] 오늘을 바꾸는 8. 2회, 내일을 여는 우리의 약속!",
+        "② [공감형] 작은 실천이 만드는 큰 변화, 함께하는 8. 2회",
+        "③ [리듬형] 더 가깝게, 더 새롭게, 모두의 8. 2회!",
+        "④ [미래형] 상상이 현실이 되는 곳, 내일이 기대되는 8. 2회",
+        "⑤ [신뢰형] 기본에 충실하게, 미래에 당당하게 — 믿음으로 잇는 8. 2회",
+        "⑥ [감성형] 당신의 일상에 따뜻한 숨결을 더하다, 8. 2회",
+        "⑦ [참여형] 내가 만들고 우리가 누리는 행복한 8. 2회",
+        "⑧ [간결형] 내일을 켜다, 8. 2회로 빛나다!",
+        "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 8. 2회의 내일",
+        "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 8. 2회!"
+      ],
+      "is_new": true,
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612020041",
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+    },
+    {
+      "id": "hv_c_1797048193_9",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "네이밍/슬로건(콘테스트코리아)",
+      "name": "질문과답변 (1) 이름표도 같이 올리는 건가요?",
+      "method": "AI 초안 10선 중 선택 → 5분 응모",
+      "reward": "상금 10만~300만원 / 상품권",
+      "cycle": "신규공모",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "signup": "none",
+      "est_min": 5,
+      "est_krw": 10000,
+      "est_label": "AI 5분 응모 · 당첨 시 10만~300만",
+      "guide_type": "contest_idea",
+      "idea_drafts": [
+        "① [직관형] 질문과답변 이름표도 ON (온) — 언제나 켜져 있고 모두에게 열려 있는 질문과답변 이름표도의 새로운 시작",
+        "② [신뢰형] 질문과답변 이름표도 플러스(+) — 기존 가치에 미래와 공감을 더한 확장형 브랜드명",
+        "③ [감성형] 다온 질문과답변 이름표도 — '좋은 모든 것이 다 온다'는 순우리말과 질문과답변 이름표도의 결합",
+        "④ [트렌드형] 질문과답변 이름표도 링크(Link) — 사람과 지역·내일을 하나로 잇는 연결 플랫폼",
+        "⑤ [임팩트형] 질문과답변 이름표도 픽(PICK) — 누구나 가장 먼저 선택하는 대표 질문과답변 이름표도",
+        "⑥ [미래형] 넥스트 질문과답변 이름표도 — 다음 세대를 여는 혁신적 질문과답변 이름표도 비전",
+        "⑦ [친근형] 모두의 질문과답변 이름표도 — 남녀노소 누구나 쉽게 누리는 열린 공간",
+        "⑧ [간결형] 질문과답변 이름표도 톡(Talk) — 소통하고 공감하는 살아있는 브랜드",
+        "⑨ [가치형] 이음 질문과답변 이름표도 — 어제와 내일, 나와 이웃을 따뜻하게 잇는 이름",
+        "⑩ [프리미엄형] 더(질문과답변 이름표도) — 기본을 넘어 한 단계 높은 품격을 담은 네이밍"
+      ],
+      "is_new": true,
+      "url": "https://www.contestkorea.com/boad/bd_iboad/egoread.php?bd=6&seq=13373",
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+    },
+    {
+      "id": "live_1797048201_1",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "실시간(이벤트하우스)",
+      "name": "국가인권위원회 황금올리브치킨+콜라125... 12.04 ~ 12.15 (D-3)",
+      "method": "허브 바로가기 후 무료 응모",
+      "reward": "경품/기프티콘(상세확인)",
+      "cycle": "신규수집",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "signup": "none",
+      "est_min": 2,
+      "est_krw": 400,
+      "est_label": "무료 추첨 기대값 약 400원",
+      "guide_type": "hub_raffle",
+      "is_new": true,
+      "url": "https://eventhouse.kr/sites/fgo.php?fnum=321968-0ecb548c&amp;go=2&amp;ban=1&amp;bkey=20b44489a9b37b400ae4ec2ee501d133",
+      "note": "12/12 13:03 자동 누적"
+    },
+    {
       "id": "hv_c_1797047006_1",
       "platform": "웹(PC)",
       "track": "트랙2: 허브·웹출석",
@@ -720,7 +1047,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 대회&middot;의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 대회&middot;!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -752,7 +1079,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 •건축•창업의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, •건축•창업!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=031410001",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -784,7 +1111,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 청소년 대회.의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 청소년 대회.!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_code1[0]=98&Txt_code1[1]=27&Txt_code1[2]=28&Txt_code1[3]=29",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -816,7 +1143,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 전체 대회.의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 전체 대회.!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -848,7 +1175,7 @@
         "⑨ [가치형] 이음 전체 — 어제와 내일, 나와 이웃을 따뜻하게 잇는 이름",
         "⑩ [프리미엄형] 더(전체) — 기본을 넘어 한 단계 높은 품격을 담은 네이밍"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=030210001",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -880,7 +1207,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 대회 현황의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 대회 현황!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?Txt_bcode=030510001",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -912,7 +1239,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 입상하지 못한의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 입상하지 못한!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/boad/bd_qak/egoread.php?bd=24&seq=4761",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -944,7 +1271,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 세금 상금의의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 세금 상금의!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/boad/bd_qak/egoread.php?bd=24&seq=4649",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -976,7 +1303,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 생활기록부 대회의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 생활기록부 대회!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/boad/bd_qak/egoread.php?bd=24&seq=6321",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1008,7 +1335,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 대학생 대회의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 대학생 대회!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_code1[0]=30&Txt_code1[1]=76",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1040,7 +1367,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 캐릭터챗 시나리오의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 캐릭터챗 시나리오!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612040035",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1072,7 +1399,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 서울특별시의회 청년의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 서울특별시의회 청년!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612030016",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1104,7 +1431,7 @@
         "⑨ [가치형] 이음 1. 웹툰 — 어제와 내일, 나와 이웃을 따뜻하게 잇는 이름",
         "⑩ [프리미엄형] 더(1. 웹툰) — 기본을 넘어 한 단계 높은 품격을 담은 네이밍"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612110018",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1136,7 +1463,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 5. 착한전국꽃배달의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 5. 착한전국꽃배달!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612070003",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1168,7 +1495,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 6. 지역의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 6. 지역!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612040062",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1200,7 +1527,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 유아 아동의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 유아 아동!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.wevity.com/?c=event&amp;s=1&gub=1&cidx=57",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1232,7 +1559,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 7th Da-Ho의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 7th Da-Ho!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1264,7 +1591,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 VIVID RE:PLAY의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, VIVID RE:PLAY!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112343",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1296,7 +1623,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 뉴테이크 AI의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 뉴테이크 AI!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112589",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1328,7 +1655,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 한국벤처투자 스타트업에의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 한국벤처투자 스타트업에!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112682",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1360,7 +1687,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 사회연대경제 AI뮤직비디오의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 사회연대경제 AI뮤직비디오!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112732",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1392,7 +1719,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 세종사이버대학교 전국민의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 세종사이버대학교 전국민!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112285",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1424,7 +1751,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 AI 플레이의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, AI 플레이!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1456,7 +1783,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 생성형 AI를의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 생성형 AI를!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112601",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1488,7 +1815,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 AI 공공데이터의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, AI 공공데이터!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112568",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1520,7 +1847,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 서울교육 AI의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 서울교육 AI!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112438",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
     },
@@ -1540,7 +1867,7 @@
       "est_krw": 15000,
       "est_label": "선정 시 현금 3~15만원 (기대 1.5만)",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://cafe.naver.com/sk77lee/36962",
       "note": "12/12 12:43 좌담회 전용수집"
     },
@@ -1560,7 +1887,7 @@
       "est_krw": 15000,
       "est_label": "선정 시 현금 3~15만원 (기대 1.5만)",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://cafe.naver.com/sk77lee/36963",
       "note": "12/12 12:43 좌담회 전용수집"
     },
@@ -1580,7 +1907,7 @@
       "est_krw": 15000,
       "est_label": "선정 시 현금 3~15만원 (기대 1.5만)",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://cafe.naver.com/sk77lee/36967",
       "note": "12/12 12:43 좌담회 전용수집"
     },
@@ -1600,7 +1927,7 @@
       "est_krw": 15000,
       "est_label": "선정 시 현금 3~15만원 (기대 1.5만)",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://m.cafe.naver.com/togetheralba/131914",
       "note": "12/12 12:43 좌담회 전용수집"
     },
@@ -1620,7 +1947,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322546-4e76c4e5&amp;go=2&amp;ban=1&amp;bkey=5db2b42e7a866a3f8198ebdeac36beaf",
       "note": "12/12 12:43 자동 누적"
     },
