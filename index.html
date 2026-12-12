@@ -550,9 +550,17 @@
   <!-- 지금 바로 할 오늘의 최우선 미션 -->
   <section class="box">
     <div class="box-head">
-      <h2 class="box-title">🔥 지금 바로 진행할 오늘의 최우선 미션</h2>
+      <h2 class="box-title">🔥 지금 바로 응모·실행할 실제 이벤트 (포털 대문 제외)</h2>
       <span style="font-size:12px;font-weight:800;color:var(--orange);" id="todayMeta"></span>
     </div>
+    <div class="filter-bar" style="margin-bottom:12px;">
+      <button class="cbtn sm green" onclick="run9222AttendanceNow()">🤖 크롬 9222 출석 한 번에 돌리기</button>
+      <button class="cbtn sm yellow" onclick="quickFilter('attend')">📅 출석체크만 보기</button>
+      <button class="cbtn sm yellow" onclick="quickFilter('comment')">💬 단순 댓글·SNS 경품</button>
+      <button class="cbtn sm yellow" onclick="quickFilter('contest')">📝 5분 공모전(상세직통)</button>
+      <button class="cbtn sm" onclick="quickFilter('hub')">📂 체험단·포털 모음</button>
+    </div>
+    <div id="attendStatus" style="font-size:12px;font-weight:800;color:var(--green);margin-bottom:8px;"></div>
     <div class="mission-list" id="todayList"></div>
   </section>
 
@@ -992,9 +1000,11 @@ function cardHTML(it) {
   const newBadge = it.is_new ? '<span class="tag new">NEW</span>' : "";
   const matchBadge = m.ok ? `<span class="tag match">🎯 맞춤 ${m.score}%</span>` : `<span class="tag visit">⚠️ ${m.reason}</span>`;
   const placeBadge = m.isHomeWeb ? '<span class="tag home">🏠 집에서 웹 OK</span>' : (m.isOffline ? '<span class="tag visit">🚶 방문/지역필요</span>' : '<span class="tag mob">📱 폰 앱</span>');
-  const goBtn = it.url
-    ? `<button class="cbtn sm blue" onclick="openExecuteModal('${it.id}')">🚀 작성·실행</button>`
-    : `<button class="cbtn sm" onclick="openGuide('${it.id}')">앱 안내</button>`;
+  const goBtn = !it.url
+    ? `<button class="cbtn sm" onclick="openGuide('${it.id}')">앱 안내</button>`
+    : it.is_hub
+    ? `<a class="cbtn sm" href="${it.url}" target="_blank" rel="noopener">📂 포털 열기 ↗</a>`
+    : `<button class="cbtn sm blue" onclick="openExecuteModal('${it.id}')">🚀 작성·실행</button>`;
   return `<div class="m-card ${isDone?'done':''}">
     <input class="m-chk" type="checkbox" ${isDone?'checked':''} onchange="toggleDone('${it.id}')" />
     <div>
@@ -1045,6 +1055,25 @@ function undoLastToggle() {
   render();
   document.getElementById("toastBar").classList.remove("show");
 }
+let quickMode = "all"; // all | attend | comment | contest | hub
+
+function quickFilter(mode) {
+  quickMode = (quickMode === mode) ? "all" : mode;
+  render();
+  document.getElementById("allList").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+async function run9222AttendanceNow() {
+  const el = document.getElementById("attendStatus");
+  el.textContent = "⏳ 크롬 9222 백그라운드 출석체크 실행 요청 중...";
+  try {
+    const r = await fetch("http://127.0.0.1:8777/api/run-attendance", { method: "POST" });
+    const d = await r.json();
+    el.textContent = "✅ " + (d.msg || "실행 시작됨!");
+  } catch {
+    el.textContent = "⚠️ PC 로컬 브릿지(8777) 연결 불가 — PC에서 실행해 주세요.";
+  }
+}
+
 function jumpFilter(mode) {
   if (mode === "all") {
     currentPlat = "all"; currentSort = "default"; onlyUndone = false;
@@ -1312,8 +1341,8 @@ function render() {
   const totalWon = Object.values(memoMap).reduce((s, m) => s + (Number(m.won)||0), 0);
 
   const todayAll = visibleItems
-    .filter(x => x.priority_today)
-    .sort((a,b) => (doneMap[a.id]?1:0) - (doneMap[b.id]?1:0) || evalMatch(b).score - evalMatch(a).score);
+    .filter(x => x.priority_today && !x.is_hub)
+    .sort((a,b) => (doneMap[a.id]?1:0) - (doneMap[b.id]?1:0) || (a.auto_mode==='chrome9222_auto'?-1:0) - (b.auto_mode==='chrome9222_auto'?-1:0) || evalMatch(b).score - evalMatch(a).score);
   const todayRemain = todayAll.filter(x => !doneMap[x.id]);
   const remainMin = todayRemain.reduce((s, x) => s + (Number(x.est_min)||2), 0);
   const remainKrw = todayRemain.reduce((s, x) => s + (Number(x.est_krw)||0), 0);
@@ -1333,6 +1362,10 @@ function render() {
 
   let filtered = visibleItems.filter(it => {
     if (onlyUndone && doneMap[it.id]) return false;
+    if (quickMode === "attend" && !(it.auto_mode === "chrome9222_auto" || it.guide_type === "web_attend" || /출석/.test(it.name))) return false;
+    if (quickMode === "comment" && !(it.guide_type === "sns_comment" || /댓글|인스타|SNS|경품|기프티콘|이벤트/.test(it.name)) ) return false;
+    if (quickMode === "contest" && !(it.guide_type === "contest_idea" && !it.is_hub)) return false;
+    if (quickMode === "hub" && !it.is_hub) return false;
     if (currentPlat !== "all" && it.platform !== currentPlat) return false;
     if (fTrack !== "all" && it.track !== fTrack) return false;
     if (fSign !== "all" && it.signup !== fSign) return false;
