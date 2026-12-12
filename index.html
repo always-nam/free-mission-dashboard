@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>남대표님 공짜 미션 앱 — 무료 이벤트·앱테크 대시보드</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css" />
+  <style>
+    :root {
+      --bg: #F7F5EE;
+      --surface: #FFFFFF;
+      --ink: #141414;
+      --muted: #525252;
+      --yellow: #FFDE00;
+      --blue: #2563EB;
+      --green: #16A34A;
+      --orange: #EA580C;
+      --pink: #EC4899;
+      --soft-yellow: #FEF9C3;
+      --soft-blue: #DBEAFE;
+      --soft-green: #DCFCE7;
+      --soft-orange: #FFEDD5;
+      --border: 2.5px solid #141414;
+      --shadow: 4px 4px 0 #141414;
+      --shadow-sm: 2px 2px 0 #141414;
+      --radius: 14px;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.5;
+      padding: 14px 14px 90px 14px;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; }
+
+    /* 청키 헤더 */
+    .hero {
+      background: var(--yellow);
+      border: var(--border);
+      box-shadow: var(--shadow);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+      margin-bottom: 16px;
+    }
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .hero h1 {
+      margin: 0;
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+    .hero-sub {
+      font-size: 13px;
+      font-weight: 600;
+      color: #262626;
+      margin-top: 4px;
+    }
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .kpi {
+      background: var(--surface);
+      border: var(--border);
+      box-shadow: var(--shadow-sm);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi-label { font-size: 11px; font-weight: 700; color: var(--muted); }
+    .kpi-val { font-size: 19px; font-weight: 900; margin-top: 2px; }
+    .kpi-val.blue { color: var(--blue); }
+    .kpi-val.green { color: var(--green); }
+    .kpi-val.orange { color: var(--orange); }
+
+    /* 공통 섹션 박스 */
+    .box {
+      background: var(--surface);
+      border: var(--border);
+      box-shadow: var(--shadow);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .box-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
+    }
+    .box-title {
+      margin: 0;
+      font-size: 17px;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* 준비물 체크리스트 */
+    .prep-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      gap: 8px;
+    }
+    .prep-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      padding: 10px 12px;
+      background: var(--bg);
+      border: 2px solid var(--ink);
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .prep-item.checked {
+      background: var(--soft-green);
+      text-decoration: line-through;
+      opacity: 0.72;
+    }
+    .prep-item input { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--green); flex-shrink: 0; }
+
+    /* 필터 바 */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+      align-items: center;
+    }
+    .cbtn {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 800;
+      padding: 9px 14px;
+      border: 2px solid var(--ink);
+      border-radius: 10px;
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: var(--shadow-sm);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      text-decoration: none;
+      transition: transform 0.08s ease;
+    }
+    .cbtn:active { transform: translate(2px, 2px); box-shadow: none; }
+    .cbtn.active { background: var(--ink); color: var(--yellow); }
+    .cbtn.yellow { background: var(--yellow); }
+    .cbtn.blue { background: var(--blue); color: #fff; }
+    .cbtn.green { background: var(--green); color: #fff; }
+    .cbtn.sm { padding: 6px 10px; font-size: 12px; border-radius: 8px; }
+    select, input[type="text"], textarea, input[type="number"] {
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 9px 12px;
+      border: 2px solid var(--ink);
+      border-radius: 10px;
+      background: var(--surface);
+      color: var(--ink);
+    }
+
+    /* 줄 맞춤 미션 리스트 (PC/모바일 통일된 청키 카드) */
+    .mission-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .m-card {
+      display: grid;
+      grid-template-columns: 36px minmax(0, 1fr) 150px 185px;
+      gap: 12px;
+      align-items: center;
+      padding: 13px 14px;
+      background: var(--surface);
+      border: 2px solid var(--ink);
+      box-shadow: var(--shadow-sm);
+      border-radius: 12px;
+    }
+    .m-card.done {
+      background: #F1F5F9;
+      opacity: 0.58;
+    }
+    .m-card.done .m-name { text-decoration: line-through; }
+    .m-chk {
+      width: 24px;
+      height: 24px;
+      cursor: pointer;
+      accent-color: var(--green);
+      margin: 0 auto;
+    }
+    .m-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-bottom: 5px;
+    }
+    .tag {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 7px;
+      border: 1.5px solid var(--ink);
+      border-radius: 6px;
+      background: var(--bg);
+      white-space: nowrap;
+    }
+    .tag.web { background: var(--soft-blue); }
+    .tag.mob { background: #F3E8FF; }
+    .tag.auto { background: var(--soft-green); }
+    .tag.req { background: var(--soft-orange); color: #9A3412; }
+    .tag.none { background: var(--soft-green); color: #166534; }
+    .tag.owned { background: var(--soft-yellow); }
+    .tag.new { background: var(--pink); color: #fff; }
+    .m-name {
+      font-size: 15px;
+      font-weight: 800;
+      word-break: keep-all;
+    }
+    .m-desc {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+    .m-metrics {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      font-variant-numeric: tabular-nums;
+      border-left: 2px dashed #CBD5E1;
+      padding-left: 12px;
+    }
+    .m-time { font-size: 12px; font-weight: 800; color: var(--ink); }
+    .m-money { font-size: 12px; font-weight: 800; color: var(--green); }
+    .m-actions {
+      display: flex;
+      gap: 6px;
+      justify-content: flex-end;
+      flex-wrap: wrap;
+    }
+
+    /* 신규 추가 폼 */
+    .add-panel {
+      display: none;
+      grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+      gap: 8px;
+      padding: 14px;
+      background: var(--soft-yellow);
+      border: 2px solid var(--ink);
+      border-radius: 12px;
+      margin-bottom: 14px;
+    }
+    .add-panel.open { display: grid; }
+
+    /* 로그 */
+    .log-box {
+      background: #141414;
+      color: #E2E8F0;
+      border-radius: 10px;
+      padding: 12px;
+      font-size: 12px;
+      white-space: pre-line;
+      max-height: 150px;
+      overflow-y: auto;
+    }
+
+    /* AI 미션 가이드 모달 */
+    .modal-bg {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(20, 20, 20, 0.65);
+      z-index: 999;
+      padding: 16px;
+      align-items: center;
+      justify-content: center;
+    }
+    .modal-bg.open { display: flex; }
+    .modal {
+      width: 100%;
+      max-width: 560px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border: 3px solid var(--ink);
+      box-shadow: 6px 6px 0 var(--ink);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+      border-bottom: 2px solid var(--ink);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+    .modal-title { margin: 0; font-size: 18px; font-weight: 900; }
+    .guide-block {
+      background: var(--bg);
+      border: 2px solid var(--ink);
+      border-radius: 10px;
+      padding: 12px;
+      margin-bottom: 12px;
+      font-size: 13px;
+    }
+    .guide-block h4 { margin: 0 0 6px 0; font-size: 14px; font-weight: 900; }
+    .copy-box {
+      background: var(--surface);
+      border: 2px dashed var(--ink);
+      border-radius: 8px;
+      padding: 10px;
+      font-size: 13px;
+      margin: 6px 0;
+      white-space: pre-wrap;
+    }
+    .memo-grid { display: grid; gap: 8px; }
+    .memo-grid label { font-size: 12px; font-weight: 800; display: block; margin-bottom: 3px; }
+
+    /* 모바일 최적화 */
+    @media (max-width: 780px) {
+      .hero h1 { font-size: 20px; }
+      .kpi-row { grid-template-columns: repeat(2, 1fr); }
+      .m-card {
+        grid-template-columns: 32px 1fr;
+        gap: 10px;
+        padding: 12px;
+      }
+      .m-metrics {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        justify-content: space-between;
+        border-left: none;
+        border-top: 2px dashed #CBD5E1;
+        padding: 8px 0 0 0;
+      }
+      .m-actions {
+        grid-column: 1 / -1;
+        justify-content: stretch;
+      }
+      .m-actions .cbtn { flex: 1; padding: 10px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <!-- 상단 히어로 -->
+  <section class="hero">
+    <div class="hero-top">
+      <div>
+        <h1>🎯 남대표님 공짜 미션 앱</h1>
+        <div class="hero-sub">최신 갱신: <span id="updatedAt">불러오는 중...</span> · SKT / 현대·신한·삼성·IBK·케이뱅크·토스·카카오페이 / 블로그·인스타</div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="cbtn sm green" onclick="openIdeaStudio('')">✨ AI 아이디어 초안 뽑기</button>
+        <button class="cbtn sm" onclick="resetToday()">오늘 체크 초기화</button>
+        <button class="cbtn sm" onclick="exportCSV()">엑셀(CSV) 저장</button>
+      </div>
+    </div>
+    <div class="kpi-row">
+      <div class="kpi">
+        <div class="kpi-label">전체 미션 (웹 / 앱)</div>
+        <div class="kpi-val blue" id="kpiTotal">0 / 0</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">오늘 남은 예상시간</div>
+        <div class="kpi-val orange" id="kpiTime">0분</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">오늘 예상 기대이익</div>
+        <div class="kpi-val green" id="kpiValue">0원</div>
+      </div>
+      <div class="kpi">
+        <div class="kpi-label">오늘 완료 / 누적 당첨금</div>
+        <div class="kpi-val" id="kpiDone">0건 · 0원</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 당장 준비물 체크리스트 -->
+  <section class="box">
+    <div class="box-head">
+      <h2 class="box-title">🎒 시작 전 당장 준비물 (1회만 세팅하면 끝!)</h2>
+      <span style="font-size:12px;font-weight:700;color:var(--muted);" id="prepStatus">0 / 5 완료</span>
+    </div>
+    <div class="prep-grid" id="prepGrid"></div>
+  </section>
+
+  <!-- 지금 바로 할 오늘의 최우선 미션 -->
+  <section class="box">
+    <div class="box-head">
+      <h2 class="box-title">🔥 지금 바로 진행할 오늘의 최우선 미션</h2>
+      <span style="font-size:12px;font-weight:800;color:var(--orange);" id="todayMeta"></span>
+    </div>
+    <div class="mission-list" id="todayList"></div>
+  </section>
+
+  <!-- 전체 미션 리스트 -->
+  <section class="box">
+    <div class="box-head">
+      <h2 class="box-title">📋 전체 무료 이벤트 · 앱테크 마스터</h2>
+      <button class="cbtn sm yellow" onclick="toggleAdd()">+ 새 이벤트 직접 추가</button>
+    </div>
+
+    <div id="addPanel" class="add-panel">
+      <select id="nPlat"><option value="웹(PC)">웹(PC)</option><option value="모바일(앱)">모바일(앱)</option></select>
+      <select id="nSign"><option value="none">🔓 비회원 OK</option><option value="required">🔑 가입 필요</option><option value="owned">✅ 보유계정</option></select>
+      <input type="text" id="nName" placeholder="이벤트/사이트명" />
+      <input type="text" id="nReward" placeholder="보상 (예: 커피 기프티콘)" />
+      <input type="number" id="nMin" placeholder="예상시간(분)" value="2" />
+      <input type="number" id="nKrw" placeholder="예상기대이익(원)" value="500" />
+      <input type="text" id="nUrl" placeholder="URL (선택)" />
+      <button class="cbtn green" onclick="addCustom()">저장하기</button>
+    </div>
+
+    <div class="filter-bar">
+      <button class="cbtn sm active" onclick="setPlat('all', this)">전체</button>
+      <button class="cbtn sm" onclick="setPlat('웹(PC)', this)">💻 웹(PC)</button>
+      <button class="cbtn sm" onclick="setPlat('모바일(앱)', this)">📱 모바일(앱)</button>
+      <select id="fTrack" onchange="render()">
+        <option value="all">전체 트랙</option>
+        <option value="트랙1: 현금화·금융">트랙1: 현금화·금융</option>
+        <option value="트랙2: 허브·웹출석">트랙2: 허브·웹출석</option>
+        <option value="트랙3: 고단가설문·체험단">트랙3: 고단가설문·체험단</option>
+        <option value="트랙4: 만보기·생활방어">트랙4: 만보기·생활방어</option>
+      </select>
+      <select id="fSign" onchange="render()">
+        <option value="all">가입 여부 전체</option>
+        <option value="owned">✅ 이미 보유</option>
+        <option value="none">🔓 비회원 OK</option>
+        <option value="required">🔑 가입 필요</option>
+      </select>
+      <select id="fAuto" onchange="render()">
+        <option value="all">방식 전체</option>
+        <option value="chrome9222_auto">🤖 크롬9222 백그라운드</option>
+        <option value="semi_auto">🖱️ 웹 반자동</option>
+        <option value="manual_app">📱 모바일 앱</option>
+      </select>
+      <input type="text" id="fSearch" placeholder="검색어 입력..." oninput="render()" style="flex:1;min-width:160px;" />
+    </div>
+
+    <div class="mission-list" id="allList"></div>
+  </section>
+
+  <!-- 수집 & 크롬 9222 로그 -->
+  <section class="box">
+    <div class="box-head">
+      <h2 class="box-title">🤖 자동 수집 · 크롬 9222 백그라운드 출석 로그</h2>
+      <span style="font-size:12px;font-weight:700;color:var(--muted);" id="autoTime">-</span>
+    </div>
+    <div class="log-box" id="logBox">불러오는 중...</div>
+  </section>
+</div>
+
+<!-- AI 미션 가이드 팝업 -->
+<div class="modal-bg" id="modalBg" onclick="if(event.target===this) closeModal()">
+  <div class="modal">
+    <div class="modal-head">
+      <h3 class="modal-title" id="mTitle">AI 미션 가이드</h3>
+      <button class="cbtn sm" onclick="closeModal()">닫기 ✕</button>
+    </div>
+    <div id="mBody"></div>
+  </div>
+</div>
+
+<script>
+const PREP_LIST = [
+  {id:"p1", text:"이벤트 전용 무료 서브 이메일 준비 (스팸 분리용)"},
+  {id:"p2", text:"인스타그램 공개 전환 + 네이버 블로그 주소 복사해두기"},
+  {id:"p3", text:"보유 앱 로그인 확인 (SKT·모니모·토스·카카오페이·신한·케이뱅크·IBK·현대)"},
+  {id:"p4", text:"크롬 9222에서 PC 출석 사이트 1회 로그인 (키위서베이·래플판·네이버페이)"},
+  {id:"p5", text:"응모 시 '선택 동의(제3자 마케팅 제공)' 체크 해제 습관화"}
+];
+
+const GUIDES = {
+  finance_app: {
+    prep: "스마트폰 + 본인 금융/통신 앱 로그인",
+    steps: [
+      "앱 실행 후 하단 [혜택] 또는 [이벤트] 탭으로 이동합니다.",
+      "오늘의 출석체크 버튼 클릭 + 퀴즈가 있으면 포털에 '오늘날짜 + 앱이름 퀴즈 정답' 검색 후 입력합니다.",
+      "적립된 포인트는 월말 또는 일정 금액 도달 시 계좌 출금 / 결제 차감합니다."
+    ],
+    template: "오늘 출석·퀴즈 완료 (현금화 가능 포인트 누적 중)"
+  },
+  web_attend: {
+    prep: "PC 크롬 9222 로그인 세션 (최초 1회 가입·자동로그인 유지)",
+    steps: [
+      "처음 방문한 사이트라면 1분 회원가입 후 '자동 로그인'을 체크해 둡니다.",
+      "이후부터는 크롬 9222 백그라운드 출석 스크립트가 사람 속도(2~4초)로 출석 버튼을 대신 눌러줍니다.",
+      "연속 출석 보너스(10일/30일)가 있는 날에는 대시보드에서 완료 여부를 한 번 확인합니다."
+    ],
+    template: "출석 체크 완료합니다! 오늘도 좋은 하루 되세요."
+  },
+  hub_raffle: {
+    prep: "서브 이메일 + 휴대폰(기프티콘 수신용) + 필요 시 네이버/인스타 계정",
+    steps: [
+      "이벤트하우스·줍줍·모아픽 등은 '무료 경품 모음 게시판'이라 목록 보기는 가입 없이 바로 가능합니다.",
+      "마음에 드는 경품을 눌러 실제 주최사 페이지(네이버폼/브랜드몰/SNS)로 이동합니다.",
+      "필수 동의만 체크하고 선택(마케팅 제3자 제공)은 해제한 뒤 응모 버튼을 누릅니다."
+    ],
+    template: "좋은 이벤트 감사합니다! 꼭 당첨되어 후기도 남기고 싶습니다. 응원합니다!"
+  },
+  sns_comment: {
+    prep: "인스타그램(공개 계정) 또는 네이버 블로그 로그인",
+    steps: [
+      "게시글 필수 조건(팔로우 + 좋아요 + 친구 태그 또는 지정 해시태그)을 먼저 확인합니다.",
+      "아래 [복사하기] 버튼으로 자연스러운 댓글 문구를 복사해 상황에 맞게 1~2단어만 바꿔 작성합니다.",
+      "프로필 링크에 '참여 인증 폼(네이버폼 등)'이 별도로 있는지 꼭 확인하고 제출합니다."
+    ],
+    template: "너무 알차고 좋은 이벤트네요! 팔로우·좋아요 완료했습니다 :) 좋은 소식 기대하며 응원합니다!"
+  },
+  survey: {
+    prep: "패널 사이트 최초 1회 가입 + 프로필 설문 상세 입력",
+    steps: [
+      "처음 가입 시 '프로필(연령·관심사·보유가전)'을 꼼꼼히 입력해야 고단가 설문·좌담회 초대가 자주 옵니다.",
+      "앞뒤 답변이 모순되지 않게 성실 응답해야 중도 탈락/계정 정지를 막을 수 있습니다.",
+      "좌담회(3~15만원) 공고가 뜨면 선착순 마감이 빠르므로 최우선으로 신청합니다."
+    ],
+    template: "성실하게 참여 가능합니다. 시간·일정 모두 조율 가능합니다."
+  },
+  review_trial: {
+    prep: "네이버 블로그 또는 인스타그램 계정 등록",
+    steps: [
+      "체험단 사이트 가입 후 내 블로그/인스타 계정을 1회 연동합니다.",
+      "배송형(무료 제품) 또는 방문형(맛집·뷰티) 중 마감 임박·경쟁률 낮은 캠페인에 신청합니다.",
+      "선정 후 리뷰 마감일과 필수 키워드/사진 수량을 지키지 않으면 페널티가 있으니 캘린더에 체크합니다."
+    ],
+    template: "꼼꼼한 사진과 진정성 있는 실사용 후기로 마감일 내에 성실히 작성하겠습니다!"
+  },
+  walk_app: {
+    prep: "스마트폰 신체활동(만보기) 권한 허용",
+    steps: [
+      "만보기 앱 3~4개를 설치해 두면 한 번 걸을 때 모든 앱에 걸음 수가 중복 적립됩니다.",
+      "하루 일과가 끝날 때(또는 아침 출석 시) 상자 터치·출석·룰렛을 한 번에 수거합니다.",
+      "유효기간이 짧은 적립금(서점·쇼핑몰·면세점)은 구매 직전 주간에 집중 수거합니다."
+    ],
+    template: "오늘 만보기·출석 수거 완료!"
+  },
+  contest_idea: {
+    prep: "가입 불필요(대부분 네이버폼/구글폼) 또는 간단 이메일",
+    steps: [
+      "공모전 링크를 열어 주제와 심사기준(간결성·상징성 등)을 30초만 확인합니다.",
+      "아래 [✨ AI 아이디어 초안 10선]에서 마음에 드는 문구를 골라 복사하거나, 키워드를 넣어 새로 10개를 뽑습니다.",
+      "제출 폼에 초안 + 기획의도(한 줄)를 붙여넣고 5분 만에 응모 완료합니다."
+    ],
+    template: "오늘을 바꾸는 작은 시작, 내일을 여는 우리의 약속! (기획의도: 누구나 공감하고 기억하기 쉬운 리듬감 있는 표현)"
+  }
+};
+
+function buildIdeasJS(kw, mode, tone) {
+  const k = (kw || "미래 혁신").trim();
+  const banks = {
+    naming: {
+      impact: [
+        `${k} ON(온) — 언제나 켜져 있고 모두에게 열려 있는 ${k}`,
+        `${k} 픽(PICK) — 누구나 가장 먼저 선택하는 대표 ${k}`,
+        `넥스트 ${k} — 다음 세대를 여는 혁신 ${k}`,
+        `${k} 톡(Talk) — 소통하고 공감하는 살아있는 브랜드`,
+        `더 ${k}(THE) — 기본을 넘어 품격을 높인 이름`
+      ],
+      warm: [
+        `다온 ${k} — 좋은 모든 것이 다 온다는 순우리말 결합`,
+        `이음 ${k} — 어제와 내일, 나와 이웃을 따뜻하게 잇는 이름`,
+        `모두의 ${k} — 남녀노소 누구나 쉽게 누리는 공간`,
+        `늘봄 ${k} — 언제나 봄처럼 따뜻하고 활기찬 ${k}`,
+        `함께 ${k} — 혼자가 아닌 우리가 만들어가는 가치`
+      ]
+    },
+    slogan: {
+      impact: [
+        `오늘을 바꾸는 ${k}, 내일을 여는 우리의 약속!`,
+        `더 가깝게, 더 새롭게, 모두의 ${k}!`,
+        `내일을 켜다, ${k}로 빛나다!`,
+        `지금 여기서 시작되는 새로운 기준, ${k}!`,
+        `상상이 현실이 되는 곳, 내일이 기대되는 ${k}!`
+      ],
+      warm: [
+        `작은 실천이 만드는 큰 변화, 함께하는 ${k}`,
+        `당신의 일상에 따뜻한 숨결을 더하다, ${k}`,
+        `내가 만들고 우리가 누리는 행복한 ${k}`,
+        `기본에 충실하게, 미래에 당당하게 — 믿음으로 잇는 ${k}`,
+        `멈추지 않는 도전, 함께 자라는 ${k}의 내일`
+      ]
+    }
+  };
+  const base = banks[mode] || banks.slogan;
+  const list = tone === "all" ? [...base.impact, ...base.warm] : [...(base[tone] || base.impact), ...(tone === "impact" ? base.warm : base.impact)];
+  return list.map((s, i) => `${i+1}. ${s}`);
+}
+
+function openIdeaStudio(defaultKw) {
+  activeModalId = null;
+  document.getElementById("mTitle").textContent = "✨ AI 네이밍·슬로건 초안 즉시 생성기";
+  document.getElementById("mBody").innerHTML = `
+    <div class="guide-block" style="background:var(--soft-yellow);">
+      <h4>주제 키워드만 넣으면 1초 만에 응모 초안 10개 생성!</h4>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px;">
+        <input type="text" id="ideaKw" placeholder="주제 키워드 (예: 탄소중립, 대구 관광)" value="${defaultKw || ''}" style="grid-column:1/-1;" />
+        <select id="ideaMode"><option value="slogan">슬로건·표어·캐치프레이즈</option><option value="naming">네이밍·명칭·브랜드명</option></select>
+        <select id="ideaTone"><option value="all">임팩트+감성 혼합 (10개)</option><option value="impact">강렬한 임팩트 우선</option><option value="warm">따뜻한 공감·신뢰 우선</option></select>
+        <button class="cbtn green" style="grid-column:1/-1;" onclick="runIdeaGen()">⚡ 새 초안 10개 즉시 생성</button>
+      </div>
+    </div>
+    <div id="ideaOut" class="guide-block">키워드를 입력하고 버튼을 누르시면 바로 복사할 수 있는 초안 10개가 나옵니다.</div>
+  `;
+  document.getElementById("modalBg").classList.add("open");
+  if (defaultKw) runIdeaGen();
+}
+
+function runIdeaGen() {
+  const kw = document.getElementById("ideaKw").value.trim() || "우리 지역 미래";
+  const mode = document.getElementById("ideaMode").value;
+  const tone = document.getElementById("ideaTone").value;
+  const ideas = buildIdeasJS(kw, mode, tone);
+  document.getElementById("ideaOut").innerHTML = `
+    <h4>생성된 초안 10선 (원하는 문구 클릭 복사)</h4>
+    ${ideas.map((line, idx) => `
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-bottom:1px dashed #CBD5E1;">
+        <span style="font-size:13px;">${line}</span>
+        <button class="cbtn sm blue" onclick="copyOne(${idx})" data-txt="${line.replace(/"/g,'&quot;')}" id="icopy_${idx}">복사</button>
+      </div>
+    `).join("")}
+  `;
+}
+function copyOne(idx) {
+  const txt = document.getElementById("icopy_" + idx).getAttribute("data-txt");
+  navigator.clipboard.writeText(txt).then(() => alert("복사 완료! 응모 폼에 바로 붙여넣기 하세요."));
+}
+
+const LS_DONE = "nam_mission_done_v3";
+const LS_PREP = "nam_mission_prep_v3";
+const LS_MEMO = "nam_mission_memo_v3";
+const LS_CUSTOM = "nam_mission_custom_v3";
+
+let serverItems = [];
+let customItems = JSON.parse(localStorage.getItem(LS_CUSTOM) || "[]");
+let doneMap = JSON.parse(localStorage.getItem(LS_DONE) || "{}");
+let prepMap = JSON.parse(localStorage.getItem(LS_PREP) || "{}");
+let memoMap = JSON.parse(localStorage.getItem(LS_MEMO) || "{}");
+let currentPlat = "all";
+let activeModalId = null;
+
+function allItems() { return [...customItems, ...serverItems]; }
+function save() {
+  localStorage.setItem(LS_DONE, JSON.stringify(doneMap));
+  localStorage.setItem(LS_PREP, JSON.stringify(prepMap));
+  localStorage.setItem(LS_MEMO, JSON.stringify(memoMap));
+  localStorage.setItem(LS_CUSTOM, JSON.stringify(customItems));
+}
+function fmtMoney(n) { return (Number(n)||0).toLocaleString("ko-KR") + "원"; }
+
+function signupTag(s) {
+  if (s === "owned") return '<span class="tag owned">✅ 이미 보유</span>';
+  if (s === "none") return '<span class="tag none">🔓 비회원 OK</span>';
+  return '<span class="tag req">🔑 가입 필요</span>';
+}
+function autoTag(m) {
+  if (m === "chrome9222_auto") return '<span class="tag auto">🤖 9222 백그라운드</span>';
+  if (m === "semi_auto") return '<span class="tag">🖱️ 웹 참여</span>';
+  return '<span class="tag mob">📱 앱 실행</span>';
+}
+
+function togglePrep(id) { prepMap[id] = !prepMap[id]; save(); renderPrep(); }
+function renderPrep() {
+  let done = 0;
+  document.getElementById("prepGrid").innerHTML = PREP_LIST.map(p => {
+    const ck = !!prepMap[p.id];
+    if (ck) done++;
+    return `<label class="prep-item ${ck?'checked':''}">
+      <input type="checkbox" ${ck?'checked':''} onchange="togglePrep('${p.id}')" />
+      <span>${p.text}</span>
+    </label>`;
+  }).join("");
+  document.getElementById("prepStatus").textContent = `${done} / ${PREP_LIST.length} 완료`;
+}
+
+function cardHTML(it) {
+  const isDone = !!doneMap[it.id];
+  const memo = memoMap[it.id] || {};
+  const wonBadge = memo.won ? `<span class="tag new">🏆 실제당첨 ${fmtMoney(memo.won)}</span>` : "";
+  const newBadge = it.is_new ? '<span class="tag new">NEW</span>' : "";
+  const goBtn = it.url
+    ? `<a class="cbtn sm blue" href="${it.url}" target="_blank" rel="noopener">바로가기 ↗</a>`
+    : `<button class="cbtn sm" onclick="openGuide('${it.id}')">앱 안내</button>`;
+  return `<div class="m-card ${isDone?'done':''}">
+    <input class="m-chk" type="checkbox" ${isDone?'checked':''} onchange="toggleDone('${it.id}')" />
+    <div>
+      <div class="m-badges">
+        ${newBadge}
+        <span class="tag ${it.platform==='웹(PC)'?'web':'mob'}">${it.platform==='웹(PC)'?'💻 웹':'📱 앱'}</span>
+        ${signupTag(it.signup)}
+        ${autoTag(it.auto_mode)}
+        ${wonBadge}
+      </div>
+      <div class="m-name">${it.name}</div>
+      <div class="m-desc">${it.cat} · ${it.method} ${memo.note ? '· 📝 ' + memo.note : ''}</div>
+    </div>
+    <div class="m-metrics">
+      <div class="m-time">⏱ 예상 ${it.est_min || 2}분</div>
+      <div class="m-money">💰 ${it.est_label || fmtMoney(it.est_krw)}</div>
+    </div>
+    <div class="m-actions">
+      <button class="cbtn sm yellow" onclick="openGuide('${it.id}')">💡 AI 가이드</button>
+      ${goBtn}
+    </div>
+  </div>`;
+}
+
+function toggleDone(id) { doneMap[id] = !doneMap[id]; save(); render(); }
+function setPlat(p, el) {
+  currentPlat = p;
+  document.querySelectorAll(".filter-bar .cbtn").forEach(b => b.classList.remove("active"));
+  el.classList.add("active");
+  render();
+}
+function toggleAdd() { document.getElementById("addPanel").classList.toggle("open"); }
+function addCustom() {
+  const name = document.getElementById("nName").value.trim();
+  if (!name) return alert("이벤트명을 입력하세요.");
+  const plat = document.getElementById("nPlat").value;
+  const krw = Number(document.getElementById("nKrw").value) || 500;
+  customItems.unshift({
+    id: "custom_" + Date.now(),
+    platform: plat,
+    track: "트랙2: 허브·웹출석",
+    cat: "직접추가",
+    name,
+    method: "직접 등록 미션",
+    reward: document.getElementById("nReward").value.trim() || "경품/포인트",
+    cycle: "신규",
+    auto_mode: plat === "웹(PC)" ? "semi_auto" : "manual_app",
+    priority_today: true,
+    signup: document.getElementById("nSign").value,
+    est_min: Number(document.getElementById("nMin").value) || 2,
+    est_krw: krw,
+    est_label: "예상 약 " + fmtMoney(krw),
+    guide_type: plat === "웹(PC)" ? "hub_raffle" : "finance_app",
+    is_new: true,
+    url: document.getElementById("nUrl").value.trim(),
+    note: "직접 추가"
+  });
+  save();
+  ["nName","nReward","nUrl"].forEach(i => document.getElementById(i).value = "");
+  render();
+}
+function resetToday() {
+  if (!confirm("오늘 완료 체크를 초기화할까요? (준비물과 내 메모/당첨금 기록은 유지됩니다)")) return;
+  doneMap = {};
+  save();
+  render();
+}
+
+function openGuide(id) {
+  const it = allItems().find(x => x.id === id);
+  if (!it) return;
+  activeModalId = id;
+  const g = GUIDES[it.guide_type] || GUIDES.hub_raffle;
+  const memo = memoMap[id] || { note: "", won: "" };
+  const signDesc = it.signup === "owned"
+    ? "✅ 남대표님이 이미 보유하신 계정/앱입니다. 로그인만 되어 있으면 바로 시작할 수 있습니다."
+    : it.signup === "none"
+    ? "🔓 목록 확인·참여에 별도 회원가입이 필요 없거나 최소 정보만 입력합니다. (단, 연결된 외부 경품 폼에서는 이름/연락처 또는 SNS 계정이 필요할 수 있습니다.)"
+    : "🔑 처음 이용하시는 사이트/앱이므로 최초 1회 회원가입(약 1~2분)이 필요합니다. 가입 시 '선택(마케팅 제3자 제공)' 동의는 해제하세요.";
+
+  document.getElementById("mTitle").textContent = "💡 " + it.name;
+  document.getElementById("mBody").innerHTML = `
+    <div class="guide-block" style="background:var(--soft-yellow);">
+      <h4>1. 가입 여부 & 당장 준비물</h4>
+      <div><b>가입 안내:</b> ${signDesc}</div>
+      <div style="margin-top:6px;"><b>준비물:</b> ${g.prep}</div>
+      <div style="margin-top:6px;"><b>예상 시간 / 기대 이익:</b> ⏱ ${it.est_min || 2}분 / 💰 ${it.est_label || fmtMoney(it.est_krw)}</div>
+    </div>
+    <div class="guide-block">
+      <h4>2. 미션 실행 순서</h4>
+      <ol style="margin:4px 0 0 18px;padding:0;">
+        ${g.steps.map(s => `<li style="margin-bottom:4px;">${s}</li>`).join("")}
+      </ol>
+    </div>
+    <div class="guide-block">
+      <h4>3. 바로 써먹는 추천 댓글 / 응모 문구</h4>
+      <div class="copy-box" id="copyText">${g.template}</div>
+      <button class="cbtn sm blue" onclick="copyTemplate()">📋 문구 복사하기</button>
+      <button class="cbtn sm yellow" onclick="openIdeaStudio('${it.name.replace(/'/g,"").slice(0,18)}')" style="margin-left:6px;">✨ AI 초안 10개 새로 뽑기</button>
+      ${it.url ? `<a class="cbtn sm green" href="${it.url}" target="_blank" rel="noopener" style="margin-left:6px;">지금 바로 응모 ↗</a>` : ""}
+    </div>
+    ${Array.isArray(it.idea_drafts) && it.idea_drafts.length ? `
+    <div class="guide-block" style="background:var(--soft-green);">
+      <h4>✨ 이 공모전 맞춤 AI 초안 10선 (미리 생성됨)</h4>
+      <div style="font-size:12px;white-space:pre-line;line-height:1.7;">${it.idea_drafts.join("\n")}</div>
+    </div>` : ""}
+    <div class="guide-block">
+      <h4>4. 내 미션 메모 & 실제 당첨금 기록 (자동 저장)</h4>
+      <div class="memo-grid">
+        <div>
+          <label>내 아이디 / 참여 메모 (예: 가입완료, 12/20 발표)</label>
+          <textarea id="mNote" rows="2" style="width:100%;" placeholder="메모를 입력하세요...">${memo.note || ""}</textarea>
+        </div>
+        <div>
+          <label>실제 얻은 이득금 / 당첨 금액 (원)</label>
+          <input type="number" id="mWon" style="width:100%;" placeholder="예: 4500 (스타벅스 쿠폰 당첨 시)" value="${memo.won || ""}" />
+        </div>
+        <button class="cbtn green" onclick="saveMemo()">💾 내 기록 저장하기</button>
+      </div>
+    </div>
+  `;
+  document.getElementById("modalBg").classList.add("open");
+}
+function closeModal() { document.getElementById("modalBg").classList.remove("open"); }
+function copyTemplate() {
+  const txt = document.getElementById("copyText").textContent;
+  navigator.clipboard.writeText(txt).then(() => alert("추천 문구가 복사되었습니다! 바로 붙여넣기 하세요."));
+}
+function saveMemo() {
+  if (!activeModalId) return;
+  memoMap[activeModalId] = {
+    note: document.getElementById("mNote").value.trim(),
+    won: Number(document.getElementById("mWon").value) || 0
+  };
+  save();
+  closeModal();
+  render();
+}
+
+function exportCSV() {
+  const rows = [["구분","트랙","카테고리","이름","가입여부","예상시간(분)","예상이익(원)","실제당첨금(원)","내메모","URL","오늘완료"]];
+  allItems().forEach(it => {
+    const m = memoMap[it.id] || {};
+    rows.push([it.platform,it.track,it.cat,it.name,it.signup,it.est_min,it.est_krw,m.won||0,m.note||"",it.url,doneMap[it.id]?"Y":"N"]);
+  });
+  const csv = "\uFEFF" + rows.map(r => r.map(v => `"${String(v||"").replace(/"/g,'""')}"`).join(",")).join("\n");
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([csv], {type:"text/csv;charset=utf-8;"}));
+  a.download = "남대표님_공짜미션_백업.csv";
+  a.click();
+}
+
+function render() {
+  const items = allItems();
+  const webCnt = items.filter(x => x.platform === "웹(PC)").length;
+  const mobCnt = items.filter(x => x.platform === "모바일(앱)").length;
+  const doneCnt = items.filter(x => doneMap[x.id]).length;
+  const totalWon = Object.values(memoMap).reduce((s, m) => s + (Number(m.won)||0), 0);
+
+  const todayAll = items.filter(x => x.priority_today).sort((a,b) => (doneMap[a.id]?1:0) - (doneMap[b.id]?1:0));
+  const todayRemain = todayAll.filter(x => !doneMap[x.id]);
+  const remainMin = todayRemain.reduce((s, x) => s + (Number(x.est_min)||2), 0);
+  const remainKrw = todayRemain.reduce((s, x) => s + (Number(x.est_krw)||0), 0);
+
+  document.getElementById("kpiTotal").textContent = `${webCnt} / ${mobCnt}`;
+  document.getElementById("kpiTime").textContent = `약 ${remainMin}분`;
+  document.getElementById("kpiValue").textContent = `약 ${fmtMoney(remainKrw)}`;
+  document.getElementById("kpiDone").textContent = `${doneCnt}건 · ${fmtMoney(totalWon)}`;
+
+  document.getElementById("todayMeta").textContent = `미완료 ${todayRemain.length}건 · 약 ${remainMin}분 소요 · 기대이익 ${fmtMoney(remainKrw)}`;
+  document.getElementById("todayList").innerHTML = todayAll.slice(0, 12).map(cardHTML).join("");
+
+  const fTrack = document.getElementById("fTrack").value;
+  const fSign = document.getElementById("fSign").value;
+  const fAuto = document.getElementById("fAuto").value;
+  const q = document.getElementById("fSearch").value.trim().toLowerCase();
+
+  const filtered = items.filter(it => {
+    if (currentPlat !== "all" && it.platform !== currentPlat) return false;
+    if (fTrack !== "all" && it.track !== fTrack) return false;
+    if (fSign !== "all" && it.signup !== fSign) return false;
+    if (fAuto !== "all" && it.auto_mode !== fAuto) return false;
+    if (!q) return true;
+    return [it.name, it.cat, it.method, it.reward, it.note, it.track].join(" ").toLowerCase().includes(q);
+  });
+  document.getElementById("allList").innerHTML = filtered.map(cardHTML).join("") || '<div style="padding:20px;text-align:center;font-weight:700;">조건에 맞는 이벤트가 없습니다.</div>';
+}
+
+async function boot() {
+  renderPrep();
+  let logs = [];
+  try {
+    const res = await fetch("./events_data.json?t=" + Date.now());
+    const data = await res.json();
+    serverItems = data.items || [];
+    document.getElementById("updatedAt").textContent = data.updated_at || "-";
+    if (data.scrape_logs) logs.push("【실시간 누적 수집 로그】\n" + data.scrape_logs.join("\n"));
+  } catch (e) {
+    document.getElementById("updatedAt").textContent = "데이터 로드 실패";
+    logs.push("⚠️ events_data.json 을 불러오지 못했습니다. 웹주소로 접속해 주세요.");
+  }
+  try {
+    const ares = await fetch("./attendance_log.json?t=" + Date.now());
+    if (ares.ok) {
+      const adata = await ares.json();
+      document.getElementById("autoTime").textContent = "최근 9222 실행: " + (adata.ran_at || "-");
+      logs.push("\n【크롬 9222 백그라운드 출석 로그】\n" + (adata.results || []).map(r => `- ${r.name}: [${r.status}] ${r.detail}`).join("\n"));
+    }
+  } catch {}
+  document.getElementById("logBox").textContent = logs.join("\n") || "로그 없음";
+  render();
+}
+boot();
+</script>
+</body>
+</html>

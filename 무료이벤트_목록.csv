@@ -1,0 +1,127 @@
+﻿구분,트랙,카테고리,이벤트명,가입여부,예상시간(분),예상기대이익(원),이익설명,자동화,URL,비고
+웹(PC),트랙1: 현금화·금융,좌담회(현금),알바단지 (소비자 좌담회·맛 테스트 — 건당 3~15만원),required,3,15000,선정 시 3~15만원 (기대 1.5만원),semi_auto,https://albadanji.com,시급 효율 최강 · 월 2~3건만 돼도 15~30만원
+웹(PC),트랙1: 현금화·금융,좌담회/설문,엠브레인 패널파워 (고액 좌담회·온라인 설문),required,5,8000,좌담회 3~10만 / 설문 1~3천원,semi_auto,https://search.naver.com/search.naver?query=엠브레인+패널파워,국내 최대 리서치 · 좌담회 물량 최다
+웹(PC),트랙1: 현금화·금융,UX테스트/설문,인바이트 (고단가 설문·사용성 테스트·미스터리쇼퍼),required,5,5000,"건당 3,000원~5만원",semi_auto,https://search.naver.com/search.naver?query=인바이트+설문,네이버페이 1:1 교환 · 단가 최상
+웹(PC),트랙1: 현금화·금융,여론조사(현금),한국리서치 마스터샘플 (카톡 고단가 설문·좌담회),required,5,3000,"건당 1,500~5,000원 현금",semi_auto,https://search.naver.com/search.naver?query=한국리서치+마스터샘플,공신력 높고 현금 정산 빠름
+웹(PC),트랙1: 현금화·금융,좌담회/시사회,서베이링크 (좌담회·영화 시사회·체험단),required,4,3000,좌담회·시사회 체감 3천~5만원,semi_auto,https://search.naver.com/search.naver?query=서베이링크,시사회·좌담회 연계
+모바일(앱),트랙1: 현금화·금융,SKT 보유혜택,SKT T멤버십 · 에이닷 (매주 T day 무료·반값 쿠폰),owned,2,5000,"회당 실이득 3,000~10,000원",manual_app,,보유 통신사 · 10원 출석 대신 T day만 챙겨도 월 2~4만원
+모바일(앱),트랙1: 현금화·금융,IBK 보유혜택,IBK i-ONE Bank (고금리 특판·연말 경품 이벤트),owned,2,3000,"특판·경품 체감 3,000원+",manual_app,,보유 은행 · 고금리·시즌 상품권만 공략
+모바일(앱),트랙1: 현금화·금융,현대 보유혜택,현대카드 앱 / M몰 (100원 럭키드로우·캐시백),owned,2,2000,"고가 래플 기대값 2,000원+",manual_app,https://www.hyundaicard.com,보유 카드 · 럭키드로우 위주
+모바일(앱),트랙1: 현금화·금융,케이뱅크 보유,케이뱅크 (시즌 현금상자·체크인 캐시백 최대 5천원),owned,2,2000,"월 최대 5,000원+ 캐시백",manual_app,,보유 은행 · 고액 시즌 이벤트 중심
+모바일(앱),트랙1: 현금화·금융,삼성 보유,삼성 모니모 (월간 스페셜 젤리·고액 미션),owned,1,500,"월 합산 약 3,000~10,000원",manual_app,,스페셜 젤리 위주로 10초 컷
+모바일(앱),트랙1: 현금화·금융,토스 보유,토스 (브랜드 캐시백·고액 이벤트·행운복권),owned,1,500,고액 미션 선별 시 월 5천~2만원,manual_app,,"10원 클릭 스킵, 고액 캐시백만"
+모바일(앱),트랙1: 현금화·금융,카카오페이 보유,카카오페이 (대형 페스티벌 쿠폰·고액 미션),owned,1,500,"시즌 쿠폰 체감 2,000원+",manual_app,,대형 프로모션 위주
+모바일(앱),트랙1: 현금화·금융,신한 보유,신한 슈퍼SOL · SOL페이 (카드 캐시백·고액 이벤트),owned,1,500,이벤트·캐시백 월 5천원+,manual_app,,보유 카드 · 큰 이벤트 위주
+웹(PC),트랙3: 고단가설문·체험단,체험단통합,리픽 REPICK (전국 무료 체험단 통합 검색),none,5,10000,선정 시 2~10만원 (월 20~50만 방어),semi_auto,https://tryrepick.com,블로그+인스타 보유로 최강 생활비 연금
+웹(PC),트랙3: 고단가설문·체험단,대형체험단,레뷰 (국내 최대 무료 제품·맛집 체험단),required,5,10000,선정 시 3~10만원 상당,semi_auto,https://search.naver.com/search.naver?query=레뷰+체험단,캠페인 수 최다
+웹(PC),트랙3: 고단가설문·체험단,인스타협찬,포포몬 / 태그바이 (인스타·릴스 협찬·원고료),required,5,12000,선정 시 3~10만원 (현금 원고료 포함),semi_auto,https://popomon.com,인스타 보유자 핵심 수익원
+웹(PC),트랙3: 고단가설문·체험단,맛집/제품,디너의여왕 (레스토랑·뷰티·제품 무료 체험),required,4,8000,선정 시 3~8만원 상당,semi_auto,https://search.naver.com/search.naver?query=디너의여왕,초보자도 당첨 가이드 제공
+웹(PC),트랙3: 고단가설문·체험단,맛집/뷰티,강남맛집 (수도권 맛집·뷰티 무료 방문),required,4,8000,선정 시 3~6만원 식사권,semi_auto,https://search.naver.com/search.naver?query=강남맛집+체험단,식비 방어 최강
+웹(PC),트랙3: 고단가설문·체험단,배송체험단,리뷰노트 (집으로 받는 무료 생필품·뷰티),required,3,6000,선정 시 2~5만원 생필품,semi_auto,https://search.naver.com/search.naver?query=리뷰노트+체험단,외출 없이 집으로 배송
+웹(PC),트랙3: 고단가설문·체험단,초보체험단,포블로그 / 미블 (경쟁률 낮은 알짜 체험단),required,4,7000,선정률 높음 · 2~5만원 상당,semi_auto,https://search.naver.com/search.naver?query=포블로그+체험단,초기 포트폴리오 쌓기 최적
+웹(PC),트랙2: 허브·웹출석,고액경품허브,이벤트하우스 (당첨자 100명+ / 고액 경품 필터),none,5,2000,"10건 응모 기대값 약 2,000원+",semi_auto,https://eventhouse.kr,목록 보기 가입 불필요 · 매일 자동 수집
+웹(PC),트랙2: 허브·웹출석,초간편경품,줍줍 (클릭 3번 공짜 경품 모음),none,3,1500,"간편 응모 기대값 약 1,500원+",semi_auto,https://jupjup.app,목록 보기 가입 불필요
+웹(PC),트랙2: 허브·웹출석,공공/지자체,모아픽 (공공기관·지자체 설문/퀴즈 경품),none,4,2000,"공공기관 당첨률 높음 · 기대 2,000원",semi_auto,https://moapick24.com,비회원 네이버폼 참여 다수
+웹(PC),트랙2: 허브·웹출석,경품커뮤니티,다음카페 경살사 (회원 실시간 알짜 경품),required,5,2500,"알짜 선별 기대값 약 2,500원+",semi_auto,https://search.naver.com/search.naver?query=다음카페+경살사,국내 최대 경품 정보 카페
+웹(PC),트랙2: 허브·웹출석,12월고효율SNS,남해군 보물초 시금치 축제 SNS 댓글 (~12/17),owned,1,1000,"100명 추첨 · 1분 기대값 1,000원",semi_auto,https://search.naver.com/search.naver?query=남해군+남해보물초+시금치+축제+SNS+이벤트,지자체 이벤트는 당첨률 높음
+웹(PC),트랙2: 허브·웹출석,12월대박경품,필리핀항공 인스타 'Tag & Go' 항공권 (~1/10),owned,2,2000,"대형 경품 · 기대값 약 2,000원",semi_auto,https://search.naver.com/search.naver?query=필리핀항공+인스타그램+Tag+Go+이벤트,한 방이 큰 항공권 경품
+웹(PC),트랙2: 허브·웹출석,9222자동출석,키위서베이 (크롬 9222 백그라운드 출석 + 설문),required,0,100,자동화 0분 · 월 개근 보너스,chrome9222_auto,https://kiwisurvey.kr,손 안 대고 백그라운드 자동화 대상
+웹(PC),트랙2: 허브·웹출석,9222자동+래플,래플판 (9222 백그라운드 출석 + 고액 래플),required,1,500,출석+래플 기대값 500원+,chrome9222_auto,https://rafflepan.com,매일 신규 경품 자동 수집 소스
+웹(PC),트랙2: 허브·웹출석,9222자동+혜택,네이버페이 혜택 (9222 로그인 세션 혜택),owned,1,300,선별 적립 약 300원+,chrome9222_auto,https://new-m.pay.naver.com/benefit,네이버 로그인 유지 시 즉시 적립
+웹(PC),트랙2: 허브·웹출석,경품허브,이벤트코리아 (기업·SNS 대형 프로모션),none,4,1000,"기대값 약 1,000원",semi_auto,https://www.events.kr,매일 자동 수집 소스
+웹(PC),트랙2: 허브·웹출석,공모전/네이밍,콘테스트코리아 (초간단 네이밍·슬로건 공모전),none,5,5000,AI로 아이디어 작성 · 당첨 시 수십만원,semi_auto,https://www.contestkorea.com,AI 참모와 함께 슬로건 10개 내면 초고효율!
+웹(PC),트랙1: 현금화·금융,설문(소액출금),패널나우 (빠른 현금 설문 · 2천원 즉시 출금),required,3,1000,"건당 500~2,000원 현금",semi_auto,https://search.naver.com/search.naver?query=패널나우,현금화 속도 최상
+모바일(앱),트랙4: 만보기·생활방어,현대백화점,H.Point (현대 계열 쇼핑 전 포인트·쿠폰),owned,1,300,"월 체감 3,000~10,000원",manual_app,,현대카드/백화점 연동
+모바일(앱),트랙4: 만보기·생활방어,지자체연금,손목닥터 9988 (서울 대상 · 연 최대 10만원),required,0,300,연 최대 10만원 (서울시민/재직자),manual_app,,광고 노가다 없는 공공 건강 연금
+모바일(앱),트랙4: 만보기·생활방어,출국전필수,신세계·신라·현대면세점 앱 (출국 전 적립금),required,2,2000,출국 시 체감 2~10만원 절약,manual_app,,"평소엔 스킵, 출국 2주 전 집중 공략"
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(콘테스트코리아),대회&middot;공모전,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.contestkorea.com/,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(콘테스트코리아),아이디어•건축•창업,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=031410001,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(콘테스트코리아),청소년 대회.공모전,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_code1[0]=98&Txt_code1[1]=27&Txt_code1[2]=28&Txt_code1[3]=29,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(콘테스트코리아),전체 대회.공모전,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.contestkorea.com/sub/list.php?int_gbn=1,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(콘테스트코리아),"네이밍•슬로건 전체(1,633)",none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=030210001,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(콘테스트코리아),대회·공모전 현황,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.contestkorea.com/sub/list.php?Txt_bcode=030510001,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(콘테스트코리아),입상하지 못한 작품 ㅣ 다른 공모전에 출품해도 되나요?,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.contestkorea.com/boad/bd_qak/egoread.php?bd=24&seq=4761,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(콘테스트코리아),공모전 세금 ㅣ 공모전 상금의 세금은 몇% 인가요?,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.contestkorea.com/boad/bd_qak/egoread.php?bd=24&seq=4649,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(콘테스트코리아),"생활기록부 ㅣ 대회, 공모전 수상하게 되면 생기부에 기재되나요?",none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.contestkorea.com/boad/bd_qak/egoread.php?bd=24&seq=6321,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(콘테스트코리아),대학생 대회공모전,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_code1[0]=30&Txt_code1[1]=76,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(콘테스트코리아),캐릭터챗 시나리오 공모전,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612040035,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(콘테스트코리아),2027년도 서울특별시의회 청년 학술 논문 공모전 주제 제안,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612030016,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(콘테스트코리아),1. (18만원-돈의 설계자 시즌1) 웹툰 캐릭터 & 네이밍 공모전,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612110018,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(콘테스트코리아),5. 제1회 착한전국꽃배달 AI CM송 SNS 홍보 공모전,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612070003,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(콘테스트코리아),6. 2026 지역 중소기업 숏폼 영상 공모전,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612040062,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(위비티(공모전)),유아/아동/문구/완구,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.wevity.com/?c=event&amp;s=1&gub=1&cidx=57,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(위비티(공모전)),7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전),none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=110179,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(위비티(공모전)),VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112343,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(위비티(공모전)),뉴테이크 AI 영상 공모전 - NEW TAKE ON AI,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112589,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(위비티(공모전)),한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112682,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(위비티(공모전)),2026 사회연대경제 AI뮤직비디오(영상) 공모전,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112732,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(위비티(공모전)),세종사이버대학교 전국민 AI 공모전 (AI 불씨),none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112285,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(위비티(공모전)),2026 AI 플레이 콘텐츠 제작 공모전,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(위비티(공모전)),2026년 생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112601,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(위비티(공모전)),AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112568,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙2: 허브·웹출석,네이밍/슬로건(위비티(공모전)),2026년 서울교육 AI 활용 공모전,none,5,10000,AI 5분 응모 · 당첨 시 10만~300만,semi_auto,https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112438,12/12 12:43 전용수집 + AI초안 10개 생성
+웹(PC),트랙1: 현금화·금융,좌담회전용(알바단지(좌담회)),▶12/15~12/24] 과천 거주민 인터뷰 / 만50-69세 여성 &#128172; 좌담회,required,3,15000,선정 시 현금 3~15만원 (기대 1.5만),semi_auto,https://cafe.naver.com/sk77lee/36962,12/12 12:43 좌담회 전용수집
+웹(PC),트랙1: 현금화·금융,좌담회전용(알바단지(좌담회)),▶추후협의) AI를 많이 사용하는 사람 모집/ 남녀 &#128172; 좌담회,required,3,15000,선정 시 현금 3~15만원 (기대 1.5만),semi_auto,https://cafe.naver.com/sk77lee/36963,12/12 12:43 좌담회 전용수집
+웹(PC),트랙1: 현금화·금융,좌담회전용(알바단지(좌담회)),▶12/22~29 ]생명보험 설계사 인터뷰 / 만30세 이상 생명보험 설계사 &#128172; 좌담회,required,3,15000,선정 시 현금 3~15만원 (기대 1.5만),semi_auto,https://cafe.naver.com/sk77lee/36967,12/12 12:43 좌담회 전용수집
+웹(PC),트랙1: 현금화·금융,좌담회전용(알바단지(좌담회)),AI를 많이 사용하는 사람 모집합니다. &#128172; 좌담회 &#9202; 소요시간 기간(다이어리 하루 15분) &#128176; 사례비 150000(세전),required,3,15000,선정 시 현금 3~15만원 (기대 1.5만),semi_auto,https://m.cafe.naver.com/togetheralba/131914,12/12 12:43 좌담회 전용수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),서울경제진흥원 메가MGC커피 더블 아아 ... 12.10 ~ 12.16 (D-4),none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/fgo.php?fnum=322546-4e76c4e5&amp;go=2&amp;ban=1&amp;bkey=5db2b42e7a866a3f8198ebdeac36beaf,12/12 12:43 자동 누적
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),민주평화통일자문회의 모바일 문화상품권 1만... 12.08 ~ 12.14 (D-2),none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/fgo.php?fnum=322232-6b4f91a9&amp;go=2&amp;ban=1&amp;bkey=d088f0a1d8b5470f413246e3ea00f3ef,12/12 11:41 자동 누적
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),코디세이 메가커피 5천원권-40명 12.08 ~ 12.13 (D-1),none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/fgo.php?fnum=322234-71ae038c&amp;go=2&amp;ban=1&amp;bkey=6b55eb06c20a11f38e33ddf8ac758381,12/12 11:37 자동 누적
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),국민체력100 올리브영 모바일상품권 ... 12.04 ~ 12.13 (D-1),none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/fgo.php?fnum=321975-1c0f5c70&amp;go=2&amp;ban=1&amp;bkey=a5b6f87e63dc895c90d062a7f1d118b2,12/12 11:37 자동 누적
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),한국장애인고용공단 컴포즈커피 HOT 아메리... 12.03 ~ 12.13 (D-1),none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/fgo.php?fnum=321857-457a5acc&amp;go=2&amp;ban=1&amp;bkey=9e3319e0aaaef912845486192eeb64c0,12/12 11:37 자동 누적
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),LG전자 네이버페이 3만원권-100명 11.16 ~ 12.14 (D-2),none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/fgo.php?fnum=321734-5621e030&amp;go=2&amp;ban=1&amp;bkey=0e02d9b8bbedcef04050fee74743f9cf,12/12 11:37 자동 누적
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),[사조그룹] 봄맞이 퀴즈 이벤트,none,3,700,비회원 설문·퀴즈 기대값 약 700원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=coupon&amp;wr_id=93164,12/12 11:37 자동 누적
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),"[뷰소닉, 네이버] 뷰소닉 LX60HD 초성 퀴즈 이벤트",none,3,700,비회원 설문·퀴즈 기대값 약 700원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=coupon&amp;wr_id=93163,12/12 11:37 자동 누적
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),"[구정마루, 인스타그램] 구정마루 투표 이벤트 - 나의 마루 취향은?",owned,2,500,SNS 추첨 기대값 약 500원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=coupon&amp;wr_id=93162,12/12 11:37 자동 누적
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),@래플판 공식 카카오채널,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://pf.kakao.com/_xcMXaxj,12/12 11:37 자동 누적
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),&#10003; 전체경품,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),상품권/주유권 501,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/index.php?giftcate=2&amp;view=1,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),진행중 경품 897,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/index.php?view=1,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),마감된 경품 311,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/index.php?view=2,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),"발표된 경품 10,010",none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/index.php?view=3,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),"상품권/주유권 5,461",none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/index.php?giftcate=2,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),"기프티콘 3,630",none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/index.php?giftcate=8,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),· 상품권/주유권 ›,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/index.php?giftcate=2,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),"서울역사편찬원 네이버페이 3만원-20명,... 12.10 ~ 12.15 (D-3)",none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/fgo.php?fnum=322692-5f39893d&amp;go=2&amp;ban=1&amp;bkey=10b116fe6a4910e0ad9cf931976ccfac,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),강원랜드 마음채움센터 네이버페이 포인트 1만... 12.09 ~ 12.15 (D-3),none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/fgo.php?fnum=322356-fdde1d65&amp;go=2&amp;ban=1&amp;bkey=8e9deede51d5e45c57fa2794d6def07a,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),평창군 네이버페이 포인트 5천... 12.04 ~ 12.13 (D-1),none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/fgo.php?fnum=321967-d9dcb6ae&amp;go=2&amp;ban=1&amp;bkey=ae82ea5a774332ddc6c5215f32ade241,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),건강보험심사평가원 네이버페이 5천원권-100명 12.03 ~ 12.13 (D-1),none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/fgo.php?fnum=321858-754ccc1c&amp;go=2&amp;ban=1&amp;bkey=650a8866b992af9bfab39f52cf55455b,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),HSAD 네이버페이 1만원권-15명 12.10 ~ 12.17 (D-5),none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/fgo.php?fnum=322691-4338b015&amp;go=2&amp;ban=1&amp;bkey=960a9a4d9d2afa55c55f86bf5f59f9e1,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),울산광역시 울주군 모바일 커피쿠폰 1만원 ... 12.03 ~ 12.13 (D-1),none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/fgo.php?fnum=321850-33199d7a&amp;go=2&amp;ban=1&amp;bkey=b8b27f9fd0ec1c92d42b8c47afa7244c,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트하우스),건강보험심사평가원 네이버페이 포인트 5천... 12.07 ~ 12.13 (D-1),none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://eventhouse.kr/sites/fgo.php?fnum=322122-185dd8c4&amp;go=2&amp;ban=1&amp;bkey=7e1a699e9172c51a4d28386c28d55050,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(줍줍),구로가좋다 5월호 퀴즈박스,none,3,700,비회원 설문·퀴즈 기대값 약 700원,semi_auto,https://jupjup.app/g/external-bd96cb78e32909d2,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(줍줍),[롯데하이마트 월드타워점] 🎁플러스친구 경품이벤트🎁,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://jupjup.app/g/naver-blog-stsky80-222685882324,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(줍줍),🎉&lt;아동 최선의 입양을 말하다!&gt; 영상 댓글 이벤트🎉,owned,2,500,SNS 추첨 기대값 약 500원,semi_auto,https://jupjup.app/g/external-f94ffb9a3e163196,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(줍줍),5월 이벤트 당첨자 발표!,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://jupjup.app/g/youtube-MMppq-G6VkA,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(줍줍),출석 미션 달성하면 경품 자동 응모!,required,1,100,출석 적립/추첨 약 100원,semi_auto,https://jupjup.app/g/external-a46effb547cf8897,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(줍줍),"🎉 주유권, 골프공 이벤트 당첨자 발표 🎉",none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://jupjup.app/g/youtube-9R3mg-T5T00,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(줍줍),베리아또 2022년 1월 이벤트 및 12월 당첨자 발표,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://jupjup.app/g/naver-blog-cs_queen-222613584884,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(줍줍),치즈 없는 치즈 케이크 댓글 이벤트,owned,2,500,SNS 추첨 기대값 약 500원,semi_auto,https://jupjup.app/g/instagram-d576f6e1609dfeb9,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트코리아),이벤트 코리아 EVENTS.KR,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://www.events.kr/,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트코리아),설문/투표 [오알엔] 2025-2026 한국관광 100선 스탬프 투어 만족도 조사 EVENT ~ 12/14,none,3,700,비회원 설문·퀴즈 기대값 약 700원,semi_auto,https://www.events.kr/event.php?id=346,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트코리아),[한국여성경제인협회] 한국여성경제인협회 S.H.E.O 감상노트 이벤트! - 경품: 네이버페이 5000원 상품권(20명) HOT,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://www.events.kr/event.php?id=353,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트코리아),"[스낵인터랙티브] [행복얼라이언스]행복두끼챌린지 카드 뒤집기 이벤트, 올리브영 모바일쿠폰!(~12/15) - 경품: 올리브영 모바일쿠폰 5천원권 HOT",none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://www.events.kr/event.php?id=352,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트코리아),[찾아가는 양조장] 찾아가는 양조장 유튜브 구독 이벤트 HOT,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://www.events.kr/event.php?id=349,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트코리아),[오알엔] 2025-2026 한국관광 100선 스탬프 투어 만족도 조사 EVENT - 경품: 메가커피 아이스아메리카노 HOT,none,3,700,비회원 설문·퀴즈 기대값 약 700원,semi_auto,https://www.events.kr/event.php?id=346,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트코리아),[구스통] 🎉 구스통 새단장 기념 댓글 EVENT 🎉 - 경품: 주꾸미볶음 3팩 HOT,owned,2,500,SNS 추첨 기대값 약 500원,semi_auto,https://www.events.kr/event.php?id=345,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트코리아),"[GS건설] HEY, XI. 크리스마스 소원을 들어줘! EVENT - 경품: 투썸플레이스 모바일 상품권 1만 원권 (20명) HOT",none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://www.events.kr/event.php?id=343,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트코리아),[주식회사 노드엑스] [다유] 인스타그램 팔로우 이벤트 - 경품: 신세계 상품권 5만 원권 3명 GS25 모바일 상품권 5천 원권 50명 HOT,owned,2,500,SNS 추첨 기대값 약 500원,semi_auto,https://www.events.kr/event.php?id=342,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트코리아),[디지털에볼루션] 📻 질병관리청장 보이는 라디오〈승관 오네요 (On-Air)〉 새해 덕담 이벤트! HOT,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://www.events.kr/event.php?id=341,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트코리아),[소상공인시장진흥공단 경기남부지역본부] 전통시장 AI 홍보영상 수상작 공유 이벤트 - 경품: 디지털 온누리상품권 1만원 HOT,owned,2,500,SNS 추첨 기대값 약 500원,semi_auto,https://www.events.kr/event.php?id=331,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트코리아),"[야마자키실업] 야마자키 인스타그램 팔로우 이벤트 - 경품: 야마자키 제품 전 품목 중 자유 선택 (3명) 투썸플레이스 커피 쿠폰 10,000원권(10명) HOT",owned,2,500,SNS 추첨 기대값 약 500원,semi_auto,https://www.events.kr/event.php?id=316,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(이벤트코리아),"[헬스조선] 헬스조선 건강똑똑 폐암 전북 편 - 경품: 참가자 전원 기념품 제공, 경품추첨 및 퀴즈쇼 등 다양한 이벤트 진행 HOT",none,3,700,비회원 설문·퀴즈 기대값 약 700원,semi_auto,https://www.events.kr/event.php?id=314,12/12 10:58 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),래플뉴스 에어 조던 18 ‘Black Sport Royal’ 보러가기,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46178,12/12 10:59 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),래플뉴스 에어 조던 5 ‘Phoenix Suns’ 첫 공개 보러가기,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46174,12/12 10:59 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),래플뉴스 컨버스 척테일러 올스타 리프트 스터드 데님 에그렛 보러가기,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46171,12/12 10:59 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),래플뉴스 아식스 젤-SJ33 일렉트릭 인디고 카카오 블루 보러가기,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46163,12/12 10:59 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),최근 포인트몰에서 많이 판매된 상품 네이버페이 포인트 1만원 보러가기,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://rafflepan.com/shop/list.php?ca_id=10,12/12 10:59 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),[티맵]연간 운전 리포트 확인하고 네페 1만원 500명 추첨(~1... +1,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31379,12/12 10:59 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),[한국에너지기술연구원] 눈썰미 테스트 댓글 이벤트 +1,owned,2,500,SNS 추첨 기대값 약 500원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31372,12/12 10:59 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),[온살] 인스타그램 댓글 이벤트 +4,owned,2,500,SNS 추첨 기대값 약 500원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31363,12/12 10:59 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),[부산시소상공인활력증진센터] 4행시 이벤트 +3,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31345,12/12 10:59 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),[해남군의회] SNS 채널 이용 만족도 설문조사 이벤트 +3,owned,2,500,SNS 추첨 기대값 약 500원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31339,12/12 10:59 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),[기프티쇼] 기.쇼.복.권 100% 당첨 이벤트,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=coupon&wr_id=1108,12/12 10:59 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),[누잭팟] 100% 당첨되는 럭키찬스 이벤트 도전하고 경품 받자!,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=coupon&wr_id=48037,12/12 10:59 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),Coupon 다양한 쿠폰 정보를 확인하세요.,none,2,400,무료 추첨 기대값 약 400원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=coupon,12/12 10:59 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),"[위닉스, 인스타그램] 숨이의 대나무 숲 찐사연 모음 이벤트 - 2월 주제 : 위닉스 공기청정기",owned,2,500,SNS 추첨 기대값 약 500원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=coupon&amp;wr_id=93166,12/12 10:59 자동 수집
+웹(PC),트랙2: 허브·웹출석,실시간(래플판),"[티웨이항공, 인스타그램] 티웨이플러스 회원이 두 번째로 많이 간 여행지는? 이벤트",owned,2,500,SNS 추첨 기대값 약 500원,semi_auto,https://rafflepan.com/bbs/board.php?bo_table=coupon&amp;wr_id=93165,12/12 10:59 자동 수집

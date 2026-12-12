@@ -1,0 +1,24 @@
+{
+  "ran_at": "2026-12-12 11:42:12",
+  "mode": "open-only",
+  "results": [
+    {
+      "name": "키위서베이 (크롬 9222 백그라운드 출석 + 설문)",
+      "url": "https://kiwisurvey.kr",
+      "status": "출석버튼감지",
+      "detail": "'출석체크' 발견 (--click 시 자동 클릭)"
+    },
+    {
+      "name": "래플판 (9222 백그라운드 출석 + 고액 래플)",
+      "url": "https://rafflepan.com",
+      "status": "확인완료(허브)",
+      "detail": "단순 출석 버튼 없음 — 대시보드에서 개별 응모"
+    },
+    {
+      "name": "네이버페이 혜택 (9222 로그인 세션 혜택)",
+      "url": "https://new-m.pay.naver.com/benefit",
+      "status": "확인완료(허브)",
+      "detail": "단순 출석 버튼 없음 — 대시보드에서 개별 응모"
+    }
+  ]
+}
