@@ -850,7 +850,10 @@ const LS_AUTOFORM = "nam_mission_autoform_v3";
 const PIN_CODE = "1225";
 
 let autoForm = JSON.parse(localStorage.getItem(LS_AUTOFORM) || "null") || {
-  name: "", email: "", phone: "", blog: "", insta: "", age: "40대", job: "이커머스 사업자"
+  name: "", email: "", phone: "", blog: "", insta: "",
+  age: "40대", gender: "남성", region: "서울/수도권",
+  channel_from: "SNS(인스타그램/블로그)", job: "이커머스 사업자",
+  wish_style: "유익한 정보와 알기 쉬운 카드뉴스·소통 확대 희망"
 };
 let activeDirectUrl = "";
 function saveAutoForm() {
@@ -1224,14 +1227,18 @@ function openExecuteModal(id) {
     </div>
 
     <div class="guide-block">
-      <h4>1. 내 프로필 (설문 객관식·주관식 자동 입력에 사용 — 1회만 저장)</h4>
+      <h4>1. 내 설문 자동응답 마스터 프로필 (1회 저장 → 모든 설문 객관식·주관식 자동 체크!)</h4>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px;">
         <input type="text" id="afName" placeholder="이름 또는 닉네임" value="${autoForm.name||''}" oninput="syncAF()" />
         <input type="text" id="afEmail" placeholder="이벤트용 서브 이메일" value="${autoForm.email||''}" oninput="syncAF()" />
-        <input type="text" id="afPhone" placeholder="휴대폰(선택)" value="${autoForm.phone||''}" oninput="syncAF()" />
+        <input type="text" id="afPhone" placeholder="휴대폰(경품 수신용)" value="${autoForm.phone||''}" oninput="syncAF()" />
         <input type="text" id="afBlog" placeholder="블로그 또는 인스타 주소" value="${autoForm.blog||''}" oninput="syncAF()" />
+        <input type="text" id="afGender" placeholder="성별 (예: 남성)" value="${autoForm.gender||'남성'}" oninput="syncAF()" />
         <input type="text" id="afAge" placeholder="연령대 (예: 40대)" value="${autoForm.age||'40대'}" oninput="syncAF()" />
-        <input type="text" id="afJob" placeholder="직업/성향 (예: 유통 사업자)" value="${autoForm.job||'이커머스 사업자'}" oninput="syncAF()" />
+        <input type="text" id="afRegion" placeholder="사는 곳 (예: 서울/경기)" value="${autoForm.region||'서울/수도권'}" oninput="syncAF()" />
+        <input type="text" id="afFrom" placeholder="알게 된 경로 (예: 인스타그램)" value="${autoForm.channel_from||'SNS(인스타그램/블로그)'}" oninput="syncAF()" />
+        <input type="text" id="afJob" placeholder="직업 (예: 사업자/직장인)" value="${autoForm.job||'이커머스 사업자'}" oninput="syncAF()" />
+        <input type="text" id="afWish" placeholder="바라는 점 기본 성향" value="${autoForm.wish_style||'유익한 정보와 소통 확대 희망'}" oninput="syncAF()" />
       </div>
     </div>
 
@@ -1318,8 +1325,12 @@ function syncAF() {
   autoForm.email = document.getElementById("afEmail").value;
   autoForm.phone = document.getElementById("afPhone").value;
   autoForm.blog = document.getElementById("afBlog").value;
+  if (document.getElementById("afGender")) autoForm.gender = document.getElementById("afGender").value;
   if (document.getElementById("afAge")) autoForm.age = document.getElementById("afAge").value;
+  if (document.getElementById("afRegion")) autoForm.region = document.getElementById("afRegion").value;
+  if (document.getElementById("afFrom")) autoForm.channel_from = document.getElementById("afFrom").value;
   if (document.getElementById("afJob")) autoForm.job = document.getElementById("afJob").value;
+  if (document.getElementById("afWish")) autoForm.wish_style = document.getElementById("afWish").value;
   saveAutoForm();
 }
 function pickDraft(idx) {
