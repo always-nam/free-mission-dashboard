@@ -142,6 +142,34 @@
       grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
       gap: 8px;
     }
+    .profile-box {
+      background: #EFF6FF;
+      border: var(--border);
+      box-shadow: var(--shadow);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .chip-group { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+    .chip {
+      padding: 6px 11px;
+      border: 2px solid var(--ink);
+      border-radius: 999px;
+      background: var(--surface);
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      user-select: none;
+    }
+    .chip.on { background: var(--ink); color: var(--yellow); }
+    .profile-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;
+    }
+    .tag.match { background: #141414; color: var(--yellow); }
+    .tag.home { background: #DBEAFE; color: #1E40AF; }
+    .tag.visit { background: #FEE2E2; color: #991B1B; }
     .prep-item {
       display: flex;
       align-items: flex-start;
@@ -475,6 +503,41 @@
     </div>
   </section>
 
+  <!-- 내 상황 맞춤 프로필 (나한테 맞는 것만 추천!) -->
+  <section class="profile-box">
+    <div class="box-head" style="margin-bottom:8px;">
+      <h2 class="box-title">👤 내 상황 맞춤 추천 설정 (내 조건에 안 맞는 공고 자동 숨김!)</h2>
+      <div style="display:flex;gap:6px;align-items:center;">
+        <label style="font-size:12px;font-weight:800;cursor:pointer;display:flex;align-items:center;gap:5px;background:#fff;padding:5px 10px;border:2px solid var(--ink);border-radius:8px;">
+          <input type="checkbox" id="onlyMatchChk" checked onchange="toggleOnlyMatch()" style="width:16px;height:16px;accent-color:var(--blue);" />
+          안 맞는 항목 자동 숨기기
+        </label>
+        <button class="cbtn sm" onclick="toggleProfileBody()" id="profToggleBtn">접기 ▴</button>
+      </div>
+    </div>
+    <div id="profileBody">
+      <div class="profile-grid">
+        <div>
+          <div style="font-size:12px;font-weight:900;">1. 원하는 참여 방식 (복수 선택)</div>
+          <div class="chip-group" id="chipsMode"></div>
+        </div>
+        <div>
+          <div style="font-size:12px;font-weight:900;">2. 내 상황 · 보유 조건 (해당하는 것 선택)</div>
+          <div class="chip-group" id="chipsTrait"></div>
+        </div>
+        <div>
+          <div style="font-size:12px;font-weight:900;">3. 내 관심/직업 키워드 (포함 시 우선 추천)</div>
+          <input type="text" id="profInclude" placeholder="예: 유통, 쇼핑, AI, 커피, 금융, 건강" style="width:100%;margin-top:6px;" oninput="saveProfileText()" />
+        </div>
+        <div>
+          <div style="font-size:12px;font-weight:900;">4. 나와 상관없는 제외 키워드 (쉼표 구분 → 자동 숨김)</div>
+          <input type="text" id="profExclude" placeholder="예: 일본, 면세점, 임산부, 대학생, 육아" style="width:100%;margin-top:6px;" oninput="saveProfileText()" />
+        </div>
+      </div>
+      <div style="margin-top:10px;font-size:12px;font-weight:700;color:var(--blue);" id="profileSummary"></div>
+    </div>
+  </section>
+
   <!-- 당장 준비물 체크리스트 -->
   <section class="box">
     <div class="box-head">
@@ -736,7 +799,111 @@ const LS_PREP = "nam_mission_prep_v3";
 const LS_MEMO = "nam_mission_memo_v3";
 const LS_CUSTOM = "nam_mission_custom_v3";
 const LS_AUTH = "nam_mission_auth_v3";
+const LS_PROF = "nam_mission_prof_v3";
 const PIN_CODE = "1225";
+
+const MODE_OPTIONS = [
+  {id:"home_web", label:"🏠 집에서 PC/웹(비대면)"},
+  {id:"mobile_app", label:"📱 스마트폰 앱"},
+  {id:"offline", label:"🚶 오프라인 방문(맛집·대면)"}
+];
+const TRAIT_OPTIONS = [
+  {id:"blog", label:"✍️ 블로그 있음"},
+  {id:"insta", label:"📸 인스타 있음"},
+  {id:"seoul", label:"🏙️ 서울/수도권"},
+  {id:"travel", label:"✈️ 해외여행 자주감"},
+  {id:"car", label:"🚗 자차 보유"},
+  {id:"pet", label:"🐶 반려동물"},
+  {id:"kids", label:"👶 육아/자녀"}
+];
+
+let userProf = JSON.parse(localStorage.getItem(LS_PROF) || "null") || {
+  modes: ["home_web", "mobile_app"],
+  traits: ["blog", "insta"],
+  include: "금융, 쇼핑, 커피, AI, 공모전, 설문",
+  exclude: "일본, 해외출국, 면세점, 임산부, 육아, 대학생, 청소년, 유아, 반려동물",
+  onlyMatch: true
+};
+
+function saveProf() { localStorage.setItem(LS_PROF, JSON.stringify(userProf)); }
+function toggleProfileBody() {
+  const el = document.getElementById("profileBody");
+  const hidden = el.style.display === "none";
+  el.style.display = hidden ? "block" : "none";
+  document.getElementById("profToggleBtn").textContent = hidden ? "접기 ▴" : "내 조건 설정 ▾";
+}
+function toggleChip(group, id) {
+  const arr = userProf[group];
+  const idx = arr.indexOf(id);
+  if (idx >= 0) arr.splice(idx, 1); else arr.push(id);
+  saveProf();
+  renderProfileUI();
+  render();
+}
+function saveProfileText() {
+  userProf.include = document.getElementById("profInclude").value;
+  userProf.exclude = document.getElementById("profExclude").value;
+  saveProf();
+  render();
+}
+function toggleOnlyMatch() {
+  userProf.onlyMatch = document.getElementById("onlyMatchChk").checked;
+  saveProf();
+  render();
+}
+function renderProfileUI() {
+  document.getElementById("chipsMode").innerHTML = MODE_OPTIONS.map(o =>
+    `<span class="chip ${userProf.modes.includes(o.id)?'on':''}" onclick="toggleChip('modes','${o.id}')">${o.label}</span>`
+  ).join("");
+  document.getElementById("chipsTrait").innerHTML = TRAIT_OPTIONS.map(o =>
+    `<span class="chip ${userProf.traits.includes(o.id)?'on':''}" onclick="toggleChip('traits','${o.id}')">${o.label}</span>`
+  ).join("");
+  document.getElementById("profInclude").value = userProf.include || "";
+  document.getElementById("profExclude").value = userProf.exclude || "";
+  document.getElementById("onlyMatchChk").checked = !!userProf.onlyMatch;
+}
+
+function evalMatch(it) {
+  const text = [it.name, it.cat, it.method, it.reward, it.note].join(" ").toLowerCase();
+  const isOffline = /방문형|강남맛집|오프라인|대면|맛테스트|시식|서울대상|서울시민|출국/.test(text);
+  const isApp = it.platform === "모바일(앱)";
+  const isHomeWeb = it.platform === "웹(PC)" && !isOffline;
+
+  // 1) 제외 키워드 체크
+  const excl = (userProf.exclude || "").split(",").map(s => s.trim().toLowerCase()).filter(Boolean);
+  for (const kw of excl) {
+    if (text.includes(kw)) return { ok: false, score: 0, reason: `제외 키워드('${kw}')`, isOffline, isHomeWeb };
+  }
+  // 2) 참여 방식 체크
+  if (isOffline && !userProf.modes.includes("offline")) {
+    return { ok: false, score: 10, reason: "오프라인 방문 필요", isOffline, isHomeWeb };
+  }
+  if (isApp && !userProf.modes.includes("mobile_app")) {
+    return { ok: false, score: 10, reason: "모바일 앱 전용", isOffline, isHomeWeb };
+  }
+  if (isHomeWeb && !userProf.modes.includes("home_web")) {
+    return { ok: false, score: 10, reason: "PC 웹 전용", isOffline, isHomeWeb };
+  }
+  // 3) 보유 조건 미충족 체크
+  if (/면세점|해외|일본|항공/.test(text) && !userProf.traits.includes("travel") && /면세점|일본/.test(text)) {
+    return { ok: false, score: 15, reason: "해외여행 조건 불일치", isOffline, isHomeWeb };
+  }
+  if (/서울시민|손목닥터/.test(text) && !userProf.traits.includes("seoul")) {
+    return { ok: false, score: 15, reason: "서울/수도권 대상", isOffline, isHomeWeb };
+  }
+
+  // 4) 맞춤 가산점 계산
+  let score = 70;
+  if (it.signup === "owned") score += 15;
+  if (isHomeWeb && userProf.modes.includes("home_web")) score += 10;
+  if (/블로그|체험단/.test(text) && userProf.traits.includes("blog")) score += 12;
+  if (/인스타|릴스|sns/.test(text) && userProf.traits.includes("insta")) score += 12;
+  const incl = (userProf.include || "").split(",").map(s => s.trim().toLowerCase()).filter(Boolean);
+  for (const kw of incl) {
+    if (text.includes(kw)) score += 10;
+  }
+  return { ok: true, score: Math.min(99, score), reason: "내 조건 맞춤", isOffline, isHomeWeb };
+}
 
 function initPinGate() {
   if (localStorage.getItem(LS_AUTH) === "ok_" + PIN_CODE) {
@@ -812,8 +979,11 @@ function renderPrep() {
 function cardHTML(it) {
   const isDone = !!doneMap[it.id];
   const memo = memoMap[it.id] || {};
+  const m = evalMatch(it);
   const wonBadge = memo.won ? `<span class="tag new">🏆 실제당첨 ${fmtMoney(memo.won)}</span>` : "";
   const newBadge = it.is_new ? '<span class="tag new">NEW</span>' : "";
+  const matchBadge = m.ok ? `<span class="tag match">🎯 맞춤 ${m.score}%</span>` : `<span class="tag visit">⚠️ ${m.reason}</span>`;
+  const placeBadge = m.isHomeWeb ? '<span class="tag home">🏠 집에서 웹 OK</span>' : (m.isOffline ? '<span class="tag visit">🚶 방문/지역필요</span>' : '<span class="tag mob">📱 폰 앱</span>');
   const goBtn = it.url
     ? `<a class="cbtn sm blue" href="${it.url}" target="_blank" rel="noopener">바로가기 ↗</a>`
     : `<button class="cbtn sm" onclick="openGuide('${it.id}')">앱 안내</button>`;
@@ -821,8 +991,9 @@ function cardHTML(it) {
     <input class="m-chk" type="checkbox" ${isDone?'checked':''} onchange="toggleDone('${it.id}')" />
     <div>
       <div class="m-badges">
+        ${matchBadge}
+        ${placeBadge}
         ${newBadge}
-        <span class="tag ${it.platform==='웹(PC)'?'web':'mob'}">${it.platform==='웹(PC)'?'💻 웹':'📱 앱'}</span>
         ${signupTag(it.signup)}
         ${autoTag(it.auto_mode)}
         ${wonBadge}
@@ -1034,13 +1205,21 @@ function exportCSV() {
 }
 
 function render() {
-  const items = allItems();
-  const webCnt = items.filter(x => x.platform === "웹(PC)").length;
-  const mobCnt = items.filter(x => x.platform === "모바일(앱)").length;
-  const doneCnt = items.filter(x => doneMap[x.id]).length;
+  const rawItems = allItems();
+  const matchedAll = rawItems.map(it => ({ it, m: evalMatch(it) }));
+  const visibleItems = userProf.onlyMatch ? matchedAll.filter(x => x.m.ok).map(x => x.it) : rawItems;
+  const hiddenCount = rawItems.length - visibleItems.length;
+  document.getElementById("profileSummary").textContent =
+    `전체 ${rawItems.length}건 중 내 조건에 딱 맞는 ${visibleItems.length}건만 추천 중! (상관없는 공고 ${hiddenCount}건 자동 숨김 처리됨)`;
+
+  const webCnt = visibleItems.filter(x => x.platform === "웹(PC)").length;
+  const mobCnt = visibleItems.filter(x => x.platform === "모바일(앱)").length;
+  const doneCnt = rawItems.filter(x => doneMap[x.id]).length;
   const totalWon = Object.values(memoMap).reduce((s, m) => s + (Number(m.won)||0), 0);
 
-  const todayAll = items.filter(x => x.priority_today).sort((a,b) => (doneMap[a.id]?1:0) - (doneMap[b.id]?1:0));
+  const todayAll = visibleItems
+    .filter(x => x.priority_today)
+    .sort((a,b) => (doneMap[a.id]?1:0) - (doneMap[b.id]?1:0) || evalMatch(b).score - evalMatch(a).score);
   const todayRemain = todayAll.filter(x => !doneMap[x.id]);
   const remainMin = todayRemain.reduce((s, x) => s + (Number(x.est_min)||2), 0);
   const remainKrw = todayRemain.reduce((s, x) => s + (Number(x.est_krw)||0), 0);
@@ -1050,7 +1229,7 @@ function render() {
   document.getElementById("kpiValue").textContent = `약 ${fmtMoney(remainKrw)}`;
   document.getElementById("kpiDone").textContent = `${doneCnt}건 · ${fmtMoney(totalWon)}`;
 
-  document.getElementById("todayMeta").textContent = `미완료 ${todayRemain.length}건 · 약 ${remainMin}분 소요 · 기대이익 ${fmtMoney(remainKrw)}`;
+  document.getElementById("todayMeta").textContent = `맞춤 미완료 ${todayRemain.length}건 · 약 ${remainMin}분 소요 · 기대이익 ${fmtMoney(remainKrw)}`;
   document.getElementById("todayList").innerHTML = todayAll.slice(0, 12).map(cardHTML).join("");
 
   const fTrack = document.getElementById("fTrack").value;
@@ -1058,7 +1237,7 @@ function render() {
   const fAuto = document.getElementById("fAuto").value;
   const q = document.getElementById("fSearch").value.trim().toLowerCase();
 
-  let filtered = items.filter(it => {
+  let filtered = visibleItems.filter(it => {
     if (onlyUndone && doneMap[it.id]) return false;
     if (currentPlat !== "all" && it.platform !== currentPlat) return false;
     if (fTrack !== "all" && it.track !== fTrack) return false;
@@ -1077,6 +1256,7 @@ function render() {
 
 async function boot() {
   initPinGate();
+  renderProfileUI();
   renderPrep();
   let logs = [];
   try {
