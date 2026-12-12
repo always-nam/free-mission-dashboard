@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 14:00:28",
+  "updated_at": "2026-12-12 15:55:11",
   "profile": {
     "carrier": "SKT",
     "finance": [
@@ -20,11 +20,11 @@
     "[전용수집] 콘테스트코리아 → 신규 0건 확보",
     "[전용수집] 위비티(공모전) → 신규 0건 확보",
     "[전용수집] 알바단지(좌담회) → 신규 0건 확보",
-    "[오류] 이벤트하우스 → UnboundLocalError: cannot access local variable 'full_url' where it is not asso",
-    "[오류] 줍줍 → UnboundLocalError: cannot access local variable 'full_url' where it is not asso",
+    "[성공] 이벤트하우스 → 신규 0건 누적",
+    "[성공] 줍줍 → 신규 0건 누적",
     "[중단] 모아픽 HTTP 403 (차단 방지 즉시 스킵)",
-    "[오류] 이벤트코리아 → UnboundLocalError: cannot access local variable 'full_url' where it is not asso",
-    "[오류] 래플판 → UnboundLocalError: cannot access local variable 'full_url' where it is not asso"
+    "[성공] 이벤트코리아 → 신규 0건 누적",
+    "[성공] 래플판 → 신규 0건 누적"
   ],
   "items": [
     {
