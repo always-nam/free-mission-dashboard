@@ -282,6 +282,43 @@
       overflow-y: auto;
     }
 
+    /* PIN 잠금 화면 */
+    .pin-gate {
+      position: fixed;
+      inset: 0;
+      background: var(--bg);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .pin-gate.unlocked { display: none; }
+    .pin-card {
+      width: 100%;
+      max-width: 360px;
+      background: var(--surface);
+      border: 3px solid var(--ink);
+      box-shadow: 6px 6px 0 var(--ink);
+      border-radius: 16px;
+      padding: 24px 20px;
+      text-align: center;
+    }
+    .pin-card h2 { margin: 0 0 6px 0; font-size: 20px; font-weight: 900; }
+    .pin-card p { margin: 0 0 16px 0; font-size: 13px; color: var(--muted); font-weight: 600; }
+    .pin-input {
+      width: 100%;
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: 0.45em;
+      text-align: center;
+      padding: 12px;
+      border: 2.5px solid var(--ink);
+      border-radius: 12px;
+      margin-bottom: 12px;
+    }
+    .pin-err { color: #DC2626; font-size: 12px; font-weight: 800; min-height: 18px; margin-bottom: 8px; }
+
     /* AI 미션 가이드 모달 */
     .modal-bg {
       display: none;
@@ -362,6 +399,18 @@
   </style>
 </head>
 <body>
+<!-- PIN 잠금 화면 -->
+<div class="pin-gate" id="pinGate">
+  <div class="pin-card">
+    <div style="font-size:34px;margin-bottom:6px;">🔐</div>
+    <h2>남대표님 전용 미션 앱</h2>
+    <p>입장 비밀번호 4자리를 입력해 주세요.</p>
+    <input type="password" inputmode="numeric" maxlength="4" id="pinInput" class="pin-input" placeholder="••••" onkeydown="if(event.key==='Enter') checkPin()" />
+    <div class="pin-err" id="pinErr"></div>
+    <button class="cbtn yellow" style="width:100%;padding:12px;font-size:15px;" onclick="checkPin()">입장하기</button>
+  </div>
+</div>
+
 <div class="wrap">
   <!-- 상단 히어로 -->
   <section class="hero">
@@ -374,6 +423,7 @@
         <button class="cbtn sm green" onclick="openIdeaStudio('')">✨ AI 아이디어 초안 뽑기</button>
         <button class="cbtn sm" onclick="resetToday()">오늘 체크 초기화</button>
         <button class="cbtn sm" onclick="exportCSV()">엑셀(CSV) 저장</button>
+        <button class="cbtn sm" onclick="lockApp()">🔒 잠금</button>
       </div>
     </div>
     <div class="kpi-row">
@@ -650,6 +700,33 @@ const LS_DONE = "nam_mission_done_v3";
 const LS_PREP = "nam_mission_prep_v3";
 const LS_MEMO = "nam_mission_memo_v3";
 const LS_CUSTOM = "nam_mission_custom_v3";
+const LS_AUTH = "nam_mission_auth_v3";
+const PIN_CODE = "1225";
+
+function initPinGate() {
+  if (localStorage.getItem(LS_AUTH) === "ok_" + PIN_CODE) {
+    document.getElementById("pinGate").classList.add("unlocked");
+  } else {
+    setTimeout(() => { const el = document.getElementById("pinInput"); if (el) el.focus(); }, 100);
+  }
+}
+function checkPin() {
+  const val = (document.getElementById("pinInput").value || "").trim();
+  if (val === PIN_CODE) {
+    localStorage.setItem(LS_AUTH, "ok_" + PIN_CODE);
+    document.getElementById("pinGate").classList.add("unlocked");
+    document.getElementById("pinErr").textContent = "";
+  } else {
+    document.getElementById("pinErr").textContent = "비밀번호가 올바르지 않습니다.";
+    document.getElementById("pinInput").value = "";
+    document.getElementById("pinInput").focus();
+  }
+}
+function lockApp() {
+  localStorage.removeItem(LS_AUTH);
+  document.getElementById("pinInput").value = "";
+  document.getElementById("pinGate").classList.remove("unlocked");
+}
 
 let serverItems = [];
 let customItems = JSON.parse(localStorage.getItem(LS_CUSTOM) || "[]");
@@ -890,6 +967,7 @@ function render() {
 }
 
 async function boot() {
+  initPinGate();
   renderPrep();
   let logs = [];
   try {
