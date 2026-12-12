@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 13:27:15",
+  "updated_at": "2026-12-12 14:00:28",
   "profile": {
     "carrier": "SKT",
     "finance": [
@@ -20,11 +20,11 @@
     "[전용수집] 콘테스트코리아 → 신규 0건 확보",
     "[전용수집] 위비티(공모전) → 신규 0건 확보",
     "[전용수집] 알바단지(좌담회) → 신규 0건 확보",
-    "[성공] 이벤트하우스 → 신규 0건 누적",
-    "[성공] 줍줍 → 신규 0건 누적",
+    "[오류] 이벤트하우스 → UnboundLocalError: cannot access local variable 'full_url' where it is not asso",
+    "[오류] 줍줍 → UnboundLocalError: cannot access local variable 'full_url' where it is not asso",
     "[중단] 모아픽 HTTP 403 (차단 방지 즉시 스킵)",
-    "[성공] 이벤트코리아 → 신규 0건 누적",
-    "[성공] 래플판 → 신규 0건 누적"
+    "[오류] 이벤트코리아 → UnboundLocalError: cannot access local variable 'full_url' where it is not asso",
+    "[오류] 래플판 → UnboundLocalError: cannot access local variable 'full_url' where it is not asso"
   ],
   "items": [
     {
@@ -643,6 +643,26 @@
       "note": "한 방이 큰 항공권 경품"
     },
     {
+      "id": "w_etoland",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "9222자동출석(3시간)",
+      "name": "이토랜드 (크롬 9222 3시간 주기 자동 출석체크)",
+      "method": "1회 로그인 후 3시간마다 자동 출석·포인트 적립",
+      "reward": "이토랜드 포인트(반복 적립)",
+      "cycle": "3시간마다",
+      "auto_mode": "chrome9222_auto",
+      "priority_today": true,
+      "is_direct": true,
+      "signup": "required",
+      "est_min": 0,
+      "est_krw": 200,
+      "est_label": "자동화 0분 · 3시간 반복 적립",
+      "guide_type": "web_attend",
+      "url": "https://www.etoland.co.kr/",
+      "note": "남대표님 지정 · 1회 로그인해 두면 3시간마다 9222 자동 실행"
+    },
+    {
       "id": "w_kiwi",
       "platform": "웹(PC)",
       "track": "트랙2: 허브·웹출석",
@@ -653,6 +673,7 @@
       "cycle": "매일",
       "auto_mode": "chrome9222_auto",
       "priority_today": true,
+      "is_direct": true,
       "signup": "required",
       "est_min": 0,
       "est_krw": 100,
@@ -672,6 +693,7 @@
       "cycle": "매일신규",
       "auto_mode": "chrome9222_auto",
       "priority_today": true,
+      "is_direct": true,
       "signup": "required",
       "est_min": 1,
       "est_krw": 500,
@@ -691,6 +713,7 @@
       "cycle": "매일",
       "auto_mode": "chrome9222_auto",
       "priority_today": true,
+      "is_direct": true,
       "signup": "owned",
       "est_min": 1,
       "est_krw": 300,
@@ -825,7 +848,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612040052",
-      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797048193_2",
@@ -857,7 +881,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611210002",
-      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797048193_3",
@@ -889,7 +914,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612030021",
-      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797048193_4",
@@ -921,7 +947,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612070008",
-      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797048193_5",
@@ -953,7 +980,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612090011",
-      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797048193_6",
@@ -985,7 +1013,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612020001",
-      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797048193_7",
@@ -1017,7 +1046,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612030036",
-      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797048193_8",
@@ -1049,7 +1079,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612020041",
-      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797048193_9",
@@ -1081,7 +1112,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/boad/bd_iboad/egoread.php?bd=6&seq=13373",
-      "note": "12/12 13:03 전용수집 + AI초안 10개 생성"
+      "note": "12/12 13:03 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "live_1797048201_1",
@@ -1101,7 +1133,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=321968-0ecb548c&amp;go=2&amp;ban=1&amp;bkey=20b44489a9b37b400ae4ec2ee501d133",
-      "note": "12/12 13:03 자동 누적"
+      "note": "12/12 13:03 자동 누적",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047006_1",
@@ -1133,7 +1166,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047006_2",
@@ -1165,7 +1199,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=031410001",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047006_3",
@@ -1197,7 +1232,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_code1[0]=98&Txt_code1[1]=27&Txt_code1[2]=28&Txt_code1[3]=29",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047006_4",
@@ -1229,7 +1265,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047006_5",
@@ -1261,7 +1298,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=030210001",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047006_6",
@@ -1293,7 +1331,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?Txt_bcode=030510001",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047006_7",
@@ -1325,7 +1364,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/boad/bd_qak/egoread.php?bd=24&seq=4761",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047006_8",
@@ -1357,7 +1397,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/boad/bd_qak/egoread.php?bd=24&seq=4649",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047006_9",
@@ -1389,7 +1430,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/boad/bd_qak/egoread.php?bd=24&seq=6321",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047006_10",
@@ -1421,7 +1463,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_code1[0]=30&Txt_code1[1]=76",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047006_11",
@@ -1453,7 +1496,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612040035",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797047006_12",
@@ -1485,7 +1529,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612030016",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797047006_13",
@@ -1517,7 +1562,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612110018",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797047006_14",
@@ -1549,7 +1595,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612070003",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797047006_15",
@@ -1581,7 +1628,8 @@
       ],
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612040062",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797047009_16",
@@ -1613,7 +1661,8 @@
       ],
       "is_new": false,
       "url": "https://www.wevity.com/?c=event&amp;s=1&gub=1&cidx=57",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047009_17",
@@ -1645,7 +1694,8 @@
       ],
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047009_18",
@@ -1677,7 +1727,8 @@
       ],
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112343",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047009_19",
@@ -1709,7 +1760,8 @@
       ],
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112589",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047009_20",
@@ -1741,7 +1793,8 @@
       ],
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112682",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047009_21",
@@ -1773,7 +1826,8 @@
       ],
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112732",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047009_22",
@@ -1805,7 +1859,8 @@
       ],
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112285",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047009_23",
@@ -1837,7 +1892,8 @@
       ],
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047009_24",
@@ -1869,7 +1925,8 @@
       ],
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112601",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047009_25",
@@ -1901,7 +1958,8 @@
       ],
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112568",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_c_1797047009_26",
@@ -1933,7 +1991,8 @@
       ],
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112438",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성"
+      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
+      "is_direct": false
     },
     {
       "id": "hv_f_1797047013_27",
@@ -1953,7 +2012,8 @@
       "guide_type": "survey",
       "is_new": false,
       "url": "https://cafe.naver.com/sk77lee/36962",
-      "note": "12/12 12:43 좌담회 전용수집"
+      "note": "12/12 12:43 좌담회 전용수집",
+      "is_direct": false
     },
     {
       "id": "hv_f_1797047013_28",
@@ -1973,7 +2033,8 @@
       "guide_type": "survey",
       "is_new": false,
       "url": "https://cafe.naver.com/sk77lee/36963",
-      "note": "12/12 12:43 좌담회 전용수집"
+      "note": "12/12 12:43 좌담회 전용수집",
+      "is_direct": false
     },
     {
       "id": "hv_f_1797047013_29",
@@ -1993,7 +2054,8 @@
       "guide_type": "survey",
       "is_new": false,
       "url": "https://cafe.naver.com/sk77lee/36967",
-      "note": "12/12 12:43 좌담회 전용수집"
+      "note": "12/12 12:43 좌담회 전용수집",
+      "is_direct": false
     },
     {
       "id": "hv_f_1797047013_30",
@@ -2013,7 +2075,8 @@
       "guide_type": "survey",
       "is_new": false,
       "url": "https://m.cafe.naver.com/togetheralba/131914",
-      "note": "12/12 12:43 좌담회 전용수집"
+      "note": "12/12 12:43 좌담회 전용수집",
+      "is_direct": false
     },
     {
       "id": "live_1797047013_1",
@@ -2033,7 +2096,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322546-4e76c4e5&amp;go=2&amp;ban=1&amp;bkey=5db2b42e7a866a3f8198ebdeac36beaf",
-      "note": "12/12 12:43 자동 누적"
+      "note": "12/12 12:43 자동 누적",
+      "is_direct": false
     },
     {
       "id": "live_1797043285_1",
@@ -2053,7 +2117,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322232-6b4f91a9&amp;go=2&amp;ban=1&amp;bkey=d088f0a1d8b5470f413246e3ea00f3ef",
-      "note": "12/12 11:41 자동 누적"
+      "note": "12/12 11:41 자동 누적",
+      "is_direct": false
     },
     {
       "id": "live_1797043061_1",
@@ -2073,7 +2138,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322234-71ae038c&amp;go=2&amp;ban=1&amp;bkey=6b55eb06c20a11f38e33ddf8ac758381",
-      "note": "12/12 11:37 자동 누적"
+      "note": "12/12 11:37 자동 누적",
+      "is_direct": false
     },
     {
       "id": "live_1797043061_2",
@@ -2093,7 +2159,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=321975-1c0f5c70&amp;go=2&amp;ban=1&amp;bkey=a5b6f87e63dc895c90d062a7f1d118b2",
-      "note": "12/12 11:37 자동 누적"
+      "note": "12/12 11:37 자동 누적",
+      "is_direct": false
     },
     {
       "id": "live_1797043061_3",
@@ -2113,7 +2180,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=321857-457a5acc&amp;go=2&amp;ban=1&amp;bkey=9e3319e0aaaef912845486192eeb64c0",
-      "note": "12/12 11:37 자동 누적"
+      "note": "12/12 11:37 자동 누적",
+      "is_direct": false
     },
     {
       "id": "live_1797043061_4",
@@ -2133,7 +2201,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=321734-5621e030&amp;go=2&amp;ban=1&amp;bkey=0e02d9b8bbedcef04050fee74743f9cf",
-      "note": "12/12 11:37 자동 누적"
+      "note": "12/12 11:37 자동 누적",
+      "is_direct": false
     },
     {
       "id": "live_1797043075_5",
@@ -2153,7 +2222,8 @@
       "guide_type": "survey",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&amp;wr_id=93164",
-      "note": "12/12 11:37 자동 누적"
+      "note": "12/12 11:37 자동 누적",
+      "is_direct": false
     },
     {
       "id": "live_1797043075_6",
@@ -2173,7 +2243,8 @@
       "guide_type": "survey",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&amp;wr_id=93163",
-      "note": "12/12 11:37 자동 누적"
+      "note": "12/12 11:37 자동 누적",
+      "is_direct": false
     },
     {
       "id": "live_1797043075_7",
@@ -2193,7 +2264,8 @@
       "guide_type": "sns_comment",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&amp;wr_id=93162",
-      "note": "12/12 11:37 자동 누적"
+      "note": "12/12 11:37 자동 누적",
+      "is_direct": false
     },
     {
       "id": "live_1797043075_8",
@@ -2213,7 +2285,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://pf.kakao.com/_xcMXaxj",
-      "note": "12/12 11:37 자동 누적"
+      "note": "12/12 11:37 자동 누적",
+      "is_direct": false
     },
     {
       "id": "live_1",
@@ -2233,7 +2306,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_2",
@@ -2253,7 +2327,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_3",
@@ -2273,7 +2348,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_4",
@@ -2293,7 +2369,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_5",
@@ -2313,7 +2390,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_6",
@@ -2333,7 +2411,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_7",
@@ -2353,7 +2432,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_8",
@@ -2373,7 +2453,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_9",
@@ -2393,7 +2474,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_10",
@@ -2413,7 +2495,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_11",
@@ -2433,7 +2516,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_12",
@@ -2453,7 +2537,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_13",
@@ -2473,7 +2558,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_14",
@@ -2493,7 +2579,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_15",
@@ -2513,27 +2600,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
-    },
-    {
-      "id": "live_16",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(줍줍)",
-      "name": "구로가좋다 5월호 퀴즈박스",
-      "method": "허브 바로가기 후 무료 응모",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "실시간수집",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "url": "https://jupjup.app/g/external-bd96cb78e32909d2",
-      "note": "12/12 10:58 자동 수집",
-      "guide_type": "survey",
-      "signup": "none",
-      "est_min": 3,
-      "est_krw": 700,
-      "est_label": "비회원 설문·퀴즈 기대값 약 700원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_17",
@@ -2553,7 +2621,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_18",
@@ -2573,7 +2642,8 @@
       "est_min": 2,
       "est_krw": 500,
       "est_label": "SNS 추첨 기대값 약 500원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_19",
@@ -2593,7 +2663,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_20",
@@ -2613,7 +2684,8 @@
       "est_min": 1,
       "est_krw": 100,
       "est_label": "출석 적립/추첨 약 100원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_21",
@@ -2633,27 +2705,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
-    },
-    {
-      "id": "live_22",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(줍줍)",
-      "name": "베리아또 2022년 1월 이벤트 및 12월 당첨자 발표",
-      "method": "허브 바로가기 후 무료 응모",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "실시간수집",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "url": "https://jupjup.app/g/naver-blog-cs_queen-222613584884",
-      "note": "12/12 10:58 자동 수집",
-      "guide_type": "hub_raffle",
-      "signup": "none",
-      "est_min": 2,
-      "est_krw": 400,
-      "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_23",
@@ -2673,7 +2726,8 @@
       "est_min": 2,
       "est_krw": 500,
       "est_label": "SNS 추첨 기대값 약 500원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_24",
@@ -2693,27 +2747,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
-    },
-    {
-      "id": "live_25",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(이벤트코리아)",
-      "name": "설문/투표 [오알엔] 2025-2026 한국관광 100선 스탬프 투어 만족도 조사 EVENT ~ 12/14",
-      "method": "허브 바로가기 후 무료 응모",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "실시간수집",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "url": "https://www.events.kr/event.php?id=346",
-      "note": "12/12 10:58 자동 수집",
-      "guide_type": "survey",
-      "signup": "none",
-      "est_min": 3,
-      "est_krw": 700,
-      "est_label": "비회원 설문·퀴즈 기대값 약 700원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_26",
@@ -2733,7 +2768,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_27",
@@ -2753,7 +2789,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_28",
@@ -2773,27 +2810,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
-    },
-    {
-      "id": "live_29",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(이벤트코리아)",
-      "name": "[오알엔] 2025-2026 한국관광 100선 스탬프 투어 만족도 조사 EVENT - 경품: 메가커피 아이스아메리카노 HOT",
-      "method": "허브 바로가기 후 무료 응모",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "실시간수집",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "url": "https://www.events.kr/event.php?id=346",
-      "note": "12/12 10:58 자동 수집",
-      "guide_type": "survey",
-      "signup": "none",
-      "est_min": 3,
-      "est_krw": 700,
-      "est_label": "비회원 설문·퀴즈 기대값 약 700원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_30",
@@ -2813,7 +2831,8 @@
       "est_min": 2,
       "est_krw": 500,
       "est_label": "SNS 추첨 기대값 약 500원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_31",
@@ -2833,7 +2852,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_32",
@@ -2853,7 +2873,8 @@
       "est_min": 2,
       "est_krw": 500,
       "est_label": "SNS 추첨 기대값 약 500원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_33",
@@ -2873,7 +2894,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_34",
@@ -2893,7 +2915,8 @@
       "est_min": 2,
       "est_krw": 500,
       "est_label": "SNS 추첨 기대값 약 500원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_35",
@@ -2913,7 +2936,8 @@
       "est_min": 2,
       "est_krw": 500,
       "est_label": "SNS 추첨 기대값 약 500원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_36",
@@ -2933,7 +2957,8 @@
       "est_min": 3,
       "est_krw": 700,
       "est_label": "비회원 설문·퀴즈 기대값 약 700원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_37",
@@ -2953,7 +2978,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_38",
@@ -2973,7 +2999,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_39",
@@ -2993,7 +3020,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_40",
@@ -3013,7 +3041,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_41",
@@ -3033,7 +3062,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_42",
@@ -3053,7 +3083,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_43",
@@ -3073,7 +3104,8 @@
       "est_min": 2,
       "est_krw": 500,
       "est_label": "SNS 추첨 기대값 약 500원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_44",
@@ -3093,7 +3125,8 @@
       "est_min": 2,
       "est_krw": 500,
       "est_label": "SNS 추첨 기대값 약 500원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_45",
@@ -3113,7 +3146,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_46",
@@ -3133,27 +3167,8 @@
       "est_min": 2,
       "est_krw": 500,
       "est_label": "SNS 추첨 기대값 약 500원",
-      "is_new": false
-    },
-    {
-      "id": "live_47",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(래플판)",
-      "name": "[기프티쇼] 기.쇼.복.권 100% 당첨 이벤트",
-      "method": "허브 바로가기 후 무료 응모",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "실시간수집",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&wr_id=1108",
-      "note": "12/12 10:59 자동 수집",
-      "guide_type": "hub_raffle",
-      "signup": "none",
-      "est_min": 2,
-      "est_krw": 400,
-      "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_48",
@@ -3173,7 +3188,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_49",
@@ -3193,7 +3209,8 @@
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_50",
@@ -3213,7 +3230,8 @@
       "est_min": 2,
       "est_krw": 500,
       "est_label": "SNS 추첨 기대값 약 500원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     },
     {
       "id": "live_51",
@@ -3233,7 +3251,8 @@
       "est_min": 2,
       "est_krw": 500,
       "est_label": "SNS 추첨 기대값 약 500원",
-      "is_new": false
+      "is_new": false,
+      "is_direct": false
     }
   ]
 }

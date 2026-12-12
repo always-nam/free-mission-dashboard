@@ -571,6 +571,20 @@
     <div class="prep-grid" id="prepGrid"></div>
   </section>
 
+  <!-- 🤖 AI 자동 실행 현황판 (자동 처리 내역 & 종합 기대이익) -->
+  <section class="box" style="background:#ECFDF5;">
+    <div class="box-head">
+      <h2 class="box-title">🤖 AI 자동 실행 현황판 (3시간 주기 자동 수집 · 9222 자동 출석)</h2>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <span class="tag auto" id="autoKpiBadge">오늘 자동 완료 0건 · 기대이익 0원</span>
+        <button class="cbtn sm green" onclick="run9222AttendanceNow()">⚡ 지금 바로 9222 자동 출석 돌리기</button>
+      </div>
+    </div>
+    <div id="autoBoardList" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px;font-size:12px;">
+      <div style="color:var(--muted);font-weight:700;">자동 실행 기록을 불러오는 중...</div>
+    </div>
+  </section>
+
   <!-- 지금 바로 할 오늘의 최우선 미션 -->
   <section class="box">
     <div class="box-head">
@@ -1442,7 +1456,7 @@ function render() {
 
   const todayAll = visibleItems
     .filter(x => x.priority_today && !x.is_hub)
-    .sort((a,b) => (doneMap[a.id]?1:0) - (doneMap[b.id]?1:0) || (a.auto_mode==='chrome9222_auto'?-1:0) - (b.auto_mode==='chrome9222_auto'?-1:0) || evalMatch(b).score - evalMatch(a).score);
+    .sort((a,b) => (doneMap[a.id]?1:0) - (doneMap[b.id]?1:0) || (b.is_direct?1:0) - (a.is_direct?1:0) || (a.auto_mode==='chrome9222_auto'?-1:0) - (b.auto_mode==='chrome9222_auto'?-1:0) || evalMatch(b).score - evalMatch(a).score);
   const todayRemain = todayAll.filter(x => !doneMap[x.id]);
   const remainMin = todayRemain.reduce((s, x) => s + (Number(x.est_min)||2), 0);
   const remainKrw = todayRemain.reduce((s, x) => s + (Number(x.est_krw)||0), 0);
@@ -1501,7 +1515,25 @@ async function boot() {
     if (ares.ok) {
       const adata = await ares.json();
       document.getElementById("autoTime").textContent = "최근 9222 실행: " + (adata.ran_at || "-");
-      logs.push("\n【크롬 9222 백그라운드 출석 로그】\n" + (adata.results || []).map(r => `- ${r.name}: [${r.status}] ${r.detail}`).join("\n"));
+      const doneCnt = adata.today_auto_done_cnt || 0;
+      const autoKrw = adata.today_auto_krw || 0;
+      const badge = document.getElementById("autoKpiBadge");
+      if (badge) badge.textContent = `오늘 AI 자동 완료 ${doneCnt}건 · 예상 기대이익 +${fmtMoney(autoKrw)} (최근 ${adata.ran_at || '-'})`;
+      const board = document.getElementById("autoBoardList");
+      if (board && Array.isArray(adata.results) && adata.results.length) {
+        board.innerHTML = adata.results.map(r => {
+          const ok = r.status === "자동완료";
+          const bg = ok ? "#DCFCE7" : (r.status === "로그인필요" ? "#FFEDD5" : "#FFFFFF");
+          return `<div style="background:${bg};border:2px solid var(--ink);border-radius:10px;padding:9px 10px;">
+            <div style="display:flex;justify-content:space-between;gap:6px;font-weight:900;">
+              <span>${ok?'✅':'🔹'} ${r.name.slice(0,22)}</span>
+              <span class="tag">${r.status}</span>
+            </div>
+            <div style="color:var(--muted);margin-top:4px;word-break:keep-all;">${r.time||''} · ${r.detail||''}</div>
+          </div>`;
+        }).join("");
+      }
+      logs.push("\n【크롬 9222 백그라운드 출석 로그】\n" + (adata.results || []).map(r => `- [${r.time||''}] ${r.name}: [${r.status}] ${r.detail}`).join("\n"));
     }
   } catch {}
   document.getElementById("logBox").textContent = logs.join("\n") || "로그 없음";
