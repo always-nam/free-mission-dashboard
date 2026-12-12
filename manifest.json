@@ -1,0 +1,16 @@
+{
+  "name": "남대표님 공짜 미션 앱",
+  "short_name": "공짜미션",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F7F5EE",
+  "theme_color": "#FFDE00",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%23FFDE00' stroke='%23141414' stroke-width='12'/%3E%3Ctext x='96' y='125' font-size='96' text-anchor='middle'%3E%F0%9F%8E%AF%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
