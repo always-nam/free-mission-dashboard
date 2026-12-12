@@ -1410,11 +1410,18 @@ function openExecuteModal(id) {
     </div>
 
     <div class="guide-block" style="background:#DCFCE7;">
-      <h4>3. 최대한 손 안 가게 자동 실행 (크롬 9222 + Gemini)</h4>
-      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;">
-        <button class="cbtn green" style="flex:1;" onclick="runSmartSurvey9222('${it.id}')">🧠 AI 설문·응모 끝까지 자동 진행 (9222)</button>
-        <button class="cbtn yellow" style="flex:1;" onclick="run9222Autofill('${it.id}')">⚡ 단순 폼·댓글 자동 채우기 (9222)</button>
-        <button class="cbtn blue" style="flex:1;" onclick="copyAndOpen('${it.id}')">📋 복사 후 최종 페이지 열기</button>
+      <h4>3. 모바일 원터치 복사 &amp; PC 자동 실행</h4>
+      <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;margin-bottom:8px;">
+        <button class="cbtn sm" onclick="quickCopyField('name','이름')">📋 이름</button>
+        <button class="cbtn sm" onclick="quickCopyField('phone','전화번호')">📋 전화번호</button>
+        <button class="cbtn sm" onclick="quickCopyField('email','이메일')">📋 이메일</button>
+        <button class="cbtn sm" onclick="quickCopyField('address','주소')">📋 주소</button>
+        <button class="cbtn sm" onclick="quickCopyField('blog','블로그/SNS')">📋 블로그</button>
+        <button class="cbtn sm yellow" onclick="copyAndOpen('${it.id}')">📋 AI답변 복사+열기 ↗</button>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;">
+        <button class="cbtn green" style="flex:1;min-width:140px;" onclick="runSmartSurvey9222('${it.id}')">🧠 AI 설문 자동 진행 (PC 9222)</button>
+        <button class="cbtn yellow" style="flex:1;min-width:140px;" onclick="run9222Autofill('${it.id}')">⚡ 단순 폼·댓글 채우기 (PC 9222)</button>
       </div>
       <div id="afStatus" style="margin-top:8px;font-size:12px;font-weight:800;color:var(--ink);white-space:pre-line;"></div>
     </div>
@@ -1423,41 +1430,75 @@ function openExecuteModal(id) {
   if (it.url) runLiveGeminiAnalyze(it.id);
 }
 
+function quickCopyField(key, label) {
+  syncAF();
+  const val = (autoForm[key] || "").trim();
+  if (!val) return showToast(`⚠️ '${label}' 칸이 비어 있습니다. 위 프로필에 먼저 입력해 주세요!`);
+  navigator.clipboard.writeText(val).then(() => showToast(`📋 ${label} 복사됨: ${val.slice(0, 24)}`));
+}
+
 async function runLiveGeminiAnalyze(id) {
   const it = allItems().find(x => x.id === id);
   if (!it || !it.url) return;
   const tBox = document.getElementById("neonThoughtBox");
   const hBox = document.getElementById("hopInfo");
   tBox.textContent = "⏳ 최종 응모/설문 직통 URL을 추적하고 Gemini 최신 API로 분석 중...";
-  try {
-    const r = await fetch("http://127.0.0.1:8777/api/ai-analyze", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        name: it.name,
-        url: it.url,
-        profile: { ...autoForm, include: userProf.include }
-      })
-    });
-    const d = await r.json();
-    if (d.direct_url) {
-      activeDirectUrl = d.direct_url;
-      const lnk = document.getElementById("directOpenLink");
-      if (lnk) lnk.href = d.direct_url;
-      hBox.textContent = `🔗 추적된 최종 URL: ${d.direct_url}`;
+  const payload = JSON.stringify({
+    name: it.name,
+    url: it.url,
+    profile: { ...autoForm, include: userProf.include }
+  });
+
+  let d = null;
+  let via = "PC 로컬";
+  // 1) PC 로컬 브릿지(8777) 빠른 시도 (1.5초 타임아웃) — localhost/PC 환경에서만
+  if (location.hostname === "localhost" || location.hostname === "127.0.0.1") {
+    try {
+      const ctrl = new AbortController();
+      const tm = setTimeout(() => ctrl.abort(), 1500);
+      const r = await fetch("http://127.0.0.1:8777/api/ai-analyze", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: payload,
+        signal: ctrl.signal
+      });
+      clearTimeout(tm);
+      if (r.ok) d = await r.json();
+    } catch {}
+  }
+  // 2) 스마트폰·외부 접속이거나 PC 브릿지 미연결 시 Vercel 클라우드 API(/api/ai-analyze) 자동 실행!
+  if (!d) {
+    via = "☁️ 모바일 클라우드";
+    try {
+      const r2 = await fetch("/api/ai-analyze", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: payload
+      });
+      if (r2.ok) d = await r2.json();
+    } catch {}
+  }
+
+  if (!d) {
+    tBox.textContent = "⚠️ AI 분석 서버에 연결하지 못했습니다. 우측 상단 [🌐 원본 보기 ↗]로 확인해 주세요!";
+    return;
+  }
+  if (d.direct_url) {
+    activeDirectUrl = d.direct_url;
+    const lnk = document.getElementById("directOpenLink");
+    if (lnk) lnk.href = d.direct_url;
+    hBox.textContent = `🔗 추적된 최종 URL: ${d.direct_url}`;
+  }
+  if (d.ok) {
+    const expBadge = d.is_expired ? '<span class="tag visit">⛔ 마감된 과거 공고</span> ' : '';
+    tBox.innerHTML = `<div style="margin-bottom:4px;">${expBadge}<span class="tag match">${d.event_type || '이벤트'}</span> <span class="tag">${d.model || 'Gemini'}</span> <span class="tag auto">${via}</span></div>`
+      + `<div><b>요약:</b> ${d.summary || '-'}</div>`
+      + `<div style="margin-top:6px;">${d.neon_thought || ''}</div>`;
+    if (d.smart_reply) {
+      document.getElementById("afContent").value = d.smart_reply;
     }
-    if (d.ok) {
-      tBox.innerHTML = `<div style="margin-bottom:4px;"><span class="tag match">${d.event_type || '이벤트'}</span> <span class="tag">${d.model || 'Gemini'}</span></div>`
-        + `<div><b>요약:</b> ${d.summary || '-'}</div>`
-        + `<div style="margin-top:6px;">${d.neon_thought || ''}</div>`;
-      if (d.smart_reply) {
-        document.getElementById("afContent").value = d.smart_reply;
-      }
-    } else {
-      tBox.textContent = d.neon_thought || "⚠️ 분석 실패 — 우측 상단 [원본 보기]로 확인해 주세요.";
-    }
-  } catch {
-    tBox.textContent = "📱 스마트폰/외부 접속 중에는 PC 로컬 Gemini 브릿지(8777)에 연결할 수 없습니다. 우측 상단 [🌐 원본 보기 ↗]로 확인하세요!";
+  } else {
+    tBox.textContent = d.neon_thought || "⚠️ 분석 실패 — 우측 상단 [원본 보기]로 확인해 주세요.";
   }
 }
 
