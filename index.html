@@ -562,6 +562,57 @@
     </div>
   </section>
 
+  <!-- 🪪 내 자동응모 프로필 & 자가학습 DB (지인 공유 시 빈 칸으로 시작 · PC 로컬 자동 연동) -->
+  <section class="box" style="background:#FFFBEB;">
+    <div class="box-head" style="margin-bottom:8px;">
+      <h2 class="box-title">🪪 내 자동응모 프로필 &amp; 자가학습 DB <span class="tag" id="profileSyncBadge">기기별 개별 저장</span></h2>
+      <div style="display:flex;gap:6px;align-items:center;">
+        <button class="cbtn sm green" onclick="saveMasterProfileUI()">💾 프로필 저장</button>
+        <button class="cbtn sm" onclick="toggleMasterProfile()" id="masterProfBtn">펼치기 ▾</button>
+      </div>
+    </div>
+    <div style="font-size:12px;font-weight:700;color:var(--muted);margin-bottom:6px;" id="masterProfSummary">
+      설치하는 사람마다 빈 칸으로 시작합니다. 한 번 입력해 두면 설문/이벤트 자동 진행 시 알고 있는 정보는 자동 입력되고, 모르는 새 질문만 알림으로 물어보고 자동 학습합니다.
+    </div>
+    <div id="masterProfileBody" style="display:none;margin-top:10px;">
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;">
+        <input type="text" id="mpName" placeholder="이름 (예: 홍길동)" />
+        <input type="text" id="mpGender" placeholder="성별 (예: 남자 / 여자)" />
+        <input type="text" id="mpAge" placeholder="나이 (예: 47세)" />
+        <input type="text" id="mpJob" placeholder="직업 (예: 일반 사무직/유통업)" />
+        <input type="text" id="mpIncome" placeholder="연봉 (예: 7,500만원)" />
+        <input type="text" id="mpPhone" placeholder="전화번호 (예: 010-0000-0000)" />
+        <input type="text" id="mpEmail" placeholder="이메일 (이벤트 수신용)" />
+        <input type="text" id="mpBlog" placeholder="블로그 / 인스타 주소" />
+        <input type="text" id="mpAddress" placeholder="주소 (예: 경기도 파주시 ...)" style="grid-column:span 2;" />
+      </div>
+      <div style="margin-top:12px;padding-top:10px;border-top:2px dashed #CBD5E1;">
+        <div style="font-size:13px;font-weight:900;margin-bottom:6px;">🧠 자가학습 DB (설문에서 새로 배운 정보 — 쌓일수록 자동화율 상승!)</div>
+        <div id="learnedList" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;"></div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;">
+          <input type="text" id="newLearnKey" placeholder="새 질문 항목 (예: 인스타그램 아이디)" style="flex:1;min-width:150px;" />
+          <input type="text" id="newLearnVal" placeholder="답변 내용 (예: @my_id)" style="flex:1;min-width:150px;" />
+          <button class="cbtn sm blue" onclick="addLearnedManual()">+ 학습 정보 추가</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 📌 매일·반복 출석 & 포인트 적립 (상단 고정 PIN) -->
+  <section class="box" style="background:#FEFCE8;">
+    <div class="box-head">
+      <h2 class="box-title">📌 매일·반복 출석 &amp; 포인트 적립 (상단 고정)</h2>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <span style="font-size:12px;font-weight:800;color:var(--orange);" id="pinnedMeta">반복 적립 0곳</span>
+        <button class="cbtn sm green" onclick="run9222AttendanceNow()">🤖 9222 출석 한 번에 돌리기</button>
+      </div>
+    </div>
+    <div style="font-size:12px;font-weight:700;color:var(--muted);margin-bottom:10px;">
+      한 번 끝나도 다음 날(또는 3시간마다) 다시 참여할 수 있는 반복 적립 사이트입니다. 각 카드에 <b>어떤 이벤트인지</b>와 <b>포인트 사용·현금화 방법</b>을 정리해 두었습니다.
+    </div>
+    <div class="mission-list" id="pinnedList"></div>
+  </section>
+
   <!-- 당장 준비물 체크리스트 -->
   <section class="box">
     <div class="box-head">
@@ -850,14 +901,88 @@ const LS_AUTOFORM = "nam_mission_autoform_v3";
 const PIN_CODE = "1225";
 
 let autoForm = JSON.parse(localStorage.getItem(LS_AUTOFORM) || "null") || {
-  name: "", email: "", phone: "", blog: "", insta: "",
-  age: "40대", gender: "남성", region: "서울/수도권",
-  channel_from: "SNS(인스타그램/블로그)", job: "이커머스 사업자",
-  wish_style: "유익한 정보와 알기 쉬운 카드뉴스·소통 확대 희망"
+  name: "", gender: "", age: "", age_group: "", job: "", annual_income: "",
+  address: "", region: "", phone: "", email: "", blog: "", insta: "",
+  channel_from: "", wish_style: "", learned_answers: {}
 };
+if (!autoForm.learned_answers || typeof autoForm.learned_answers !== "object") autoForm.learned_answers = {};
 let activeDirectUrl = "";
-function saveAutoForm() {
+function saveAutoForm(syncLocal = false) {
   localStorage.setItem(LS_AUTOFORM, JSON.stringify(autoForm));
+  renderMasterProfileUI();
+  if (syncLocal) {
+    fetch("http://127.0.0.1:8777/api/profile", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ profile: autoForm })
+    }).catch(() => {});
+  }
+}
+function toggleMasterProfile() {
+  const el = document.getElementById("masterProfileBody");
+  const open = el.style.display === "none";
+  el.style.display = open ? "block" : "none";
+  document.getElementById("masterProfBtn").textContent = open ? "접기 ▴" : "펼치기 ▾";
+}
+function renderMasterProfileUI() {
+  const map = {
+    mpName: "name", mpGender: "gender", mpAge: "age", mpJob: "job",
+    mpIncome: "annual_income", mpPhone: "phone", mpEmail: "email",
+    mpBlog: "blog", mpAddress: "address"
+  };
+  Object.entries(map).forEach(([id, key]) => {
+    const el = document.getElementById(id);
+    if (el && document.activeElement !== el) el.value = autoForm[key] || "";
+  });
+  const filled = ["name","gender","age","job","annual_income","address","phone","email"].filter(k => (autoForm[k]||"").trim()).length;
+  const lKeys = Object.keys(autoForm.learned_answers || {});
+  const sumEl = document.getElementById("masterProfSummary");
+  if (sumEl) {
+    sumEl.textContent = filled > 0
+      ? `✅ 등록된 기본 정보 ${filled}/8개 · 🧠 자가학습 누적 ${lKeys.length}건 (설문 자동 진행 시 알고 있는 정보는 자동 입력, 모르는 질문만 알림!)`
+      : `📝 아직 프로필이 비어 있습니다. [펼치기 ▾]를 눌러 본인 정보를 1회 입력해 두시면 설문/이벤트가 자동으로 채워집니다.`;
+  }
+  const listEl = document.getElementById("learnedList");
+  if (listEl) {
+    listEl.innerHTML = lKeys.length
+      ? lKeys.map(k => `<span class="tag auto" style="display:inline-flex;align-items:center;gap:5px;">
+          <b>${k}:</b> ${String(autoForm.learned_answers[k]).slice(0,28)}
+          <button style="border:none;background:none;cursor:pointer;font-weight:900;padding:0 2px;" onclick="removeLearned('${k.replace(/'/g,"\\'")}')">✕</button>
+        </span>`).join("")
+      : `<span style="font-size:12px;color:var(--muted);">아직 추가 학습된 질문이 없습니다. 설문 진행 중 새 질문이 나오면 자동 알림으로 학습됩니다.</span>`;
+  }
+}
+function saveMasterProfileUI() {
+  autoForm.name = (document.getElementById("mpName").value || "").trim();
+  autoForm.gender = (document.getElementById("mpGender").value || "").trim();
+  autoForm.age = (document.getElementById("mpAge").value || "").trim();
+  autoForm.job = (document.getElementById("mpJob").value || "").trim();
+  autoForm.annual_income = (document.getElementById("mpIncome").value || "").trim();
+  autoForm.phone = (document.getElementById("mpPhone").value || "").trim();
+  autoForm.email = (document.getElementById("mpEmail").value || "").trim();
+  autoForm.blog = (document.getElementById("mpBlog").value || "").trim();
+  autoForm.address = (document.getElementById("mpAddress").value || "").trim();
+  if (autoForm.address && !autoForm.region) autoForm.region = autoForm.address.split(" ").slice(0, 2).join(" ");
+  saveAutoForm(true);
+  showToast("💾 내 자동응모 프로필이 저장되었습니다!");
+}
+function addLearnedManual() {
+  const k = (document.getElementById("newLearnKey").value || "").trim();
+  const v = (document.getElementById("newLearnVal").value || "").trim();
+  if (!k || !v) return alert("질문 항목과 답변 내용을 모두 입력해 주세요.");
+  autoForm.learned_answers[k] = v;
+  document.getElementById("newLearnKey").value = "";
+  document.getElementById("newLearnVal").value = "";
+  saveAutoForm(true);
+  fetch("http://127.0.0.1:8777/api/learn-answer", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ key: k, value: v })
+  }).catch(() => {});
+  showToast(`🧠 '${k}' 정보가 자가학습 DB에 저장되었습니다!`);
+}
+function removeLearned(k) {
+  delete autoForm.learned_answers[k];
+  saveAutoForm(true);
 }
 
 const MODE_OPTIONS = [
@@ -1060,6 +1185,10 @@ function cardHTML(it) {
       </div>
       <div class="m-name">${it.name}</div>
       <div class="m-desc">${it.cat} · ${it.method} ${memo.note ? '· 📝 ' + memo.note : ''}</div>
+      ${it.event_guide || it.point_usage ? `<div style="margin-top:6px;padding:7px 9px;background:#FEF9C3;border:1.5px solid #141414;border-radius:8px;font-size:11.5px;line-height:1.45;">
+        ${it.event_guide ? `<div><b>📌 이벤트:</b> ${it.event_guide}</div>` : ""}
+        ${it.point_usage ? `<div><b>💰 포인트 사용법:</b> ${it.point_usage}</div>` : ""}
+      </div>` : ""}
     </div>
     <div class="m-metrics">
       <div class="m-time">⏱ 예상 ${it.est_min || 2}분</div>
@@ -1227,18 +1356,26 @@ function openExecuteModal(id) {
     </div>
 
     <div class="guide-block">
-      <h4>1. 내 설문 자동응답 마스터 프로필 (1회 저장 → 모든 설문 객관식·주관식 자동 체크!)</h4>
+      <h4>1. 내 설문 자동응답 마스터 프로필 (비어 있으면 입력 · 저장 시 다음부터 자동!)</h4>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px;">
-        <input type="text" id="afName" placeholder="이름 또는 닉네임" value="${autoForm.name||''}" oninput="syncAF()" />
-        <input type="text" id="afEmail" placeholder="이벤트용 서브 이메일" value="${autoForm.email||''}" oninput="syncAF()" />
+        <input type="text" id="afName" placeholder="이름" value="${autoForm.name||''}" oninput="syncAF()" />
+        <input type="text" id="afGender" placeholder="성별 (예: 남자/여자)" value="${autoForm.gender||''}" oninput="syncAF()" />
+        <input type="text" id="afAge" placeholder="나이 (예: 47세)" value="${autoForm.age||''}" oninput="syncAF()" />
+        <input type="text" id="afJob" placeholder="직업 (예: 일반 사무직)" value="${autoForm.job||''}" oninput="syncAF()" />
+        <input type="text" id="afIncome" placeholder="연봉 (예: 7,500만원)" value="${autoForm.annual_income||''}" oninput="syncAF()" />
         <input type="text" id="afPhone" placeholder="휴대폰(경품 수신용)" value="${autoForm.phone||''}" oninput="syncAF()" />
+        <input type="text" id="afEmail" placeholder="이메일(이벤트 수신용)" value="${autoForm.email||''}" oninput="syncAF()" />
         <input type="text" id="afBlog" placeholder="블로그 또는 인스타 주소" value="${autoForm.blog||''}" oninput="syncAF()" />
-        <input type="text" id="afGender" placeholder="성별 (예: 남성)" value="${autoForm.gender||'남성'}" oninput="syncAF()" />
-        <input type="text" id="afAge" placeholder="연령대 (예: 40대)" value="${autoForm.age||'40대'}" oninput="syncAF()" />
-        <input type="text" id="afRegion" placeholder="사는 곳 (예: 서울/경기)" value="${autoForm.region||'서울/수도권'}" oninput="syncAF()" />
-        <input type="text" id="afFrom" placeholder="알게 된 경로 (예: 인스타그램)" value="${autoForm.channel_from||'SNS(인스타그램/블로그)'}" oninput="syncAF()" />
-        <input type="text" id="afJob" placeholder="직업 (예: 사업자/직장인)" value="${autoForm.job||'이커머스 사업자'}" oninput="syncAF()" />
-        <input type="text" id="afWish" placeholder="바라는 점 기본 성향" value="${autoForm.wish_style||'유익한 정보와 소통 확대 희망'}" oninput="syncAF()" />
+        <input type="text" id="afAddress" placeholder="주소 (예: 경기도 파주시 ...)" value="${autoForm.address||''}" oninput="syncAF()" style="grid-column:1/-1;" />
+      </div>
+    </div>
+
+    <div id="missingInfoBox" class="guide-block" style="display:none;background:#FEF2F2;border-color:#DC2626;">
+      <h4 style="color:#B91C1C;">🔔 모르는 새 질문이 발견되었습니다! (1회만 입력 → 자동 학습)</h4>
+      <div id="missingInfoLabel" style="font-size:13px;font-weight:800;margin-bottom:6px;"></div>
+      <div style="display:flex;gap:6px;">
+        <input type="text" id="missingInfoInput" placeholder="여기에 답변을 입력해 주세요..." style="flex:1;" />
+        <button class="cbtn sm green" onclick="submitMissingInfoAndResume('${it.id}')">💾 저장 &amp; 학습 후 이어서 진행</button>
       </div>
     </div>
 
@@ -1299,25 +1436,52 @@ async function runLiveGeminiAnalyze(id) {
   }
 }
 
+let pendingMissingKey = "";
+
 async function runSmartSurvey9222(id) {
   const it = allItems().find(x => x.id === id);
   const targetUrl = activeDirectUrl || (it && it.url) || "";
   if (!targetUrl) return;
   syncAF();
   const st = document.getElementById("afStatus");
-  st.textContent = "🧠 크롬 9222에서 설문지를 열고 Gemini가 문항을 읽으며 사람 속도로 자동 체크 중... (막히는 곳에서 자동 정지)";
+  const mBox = document.getElementById("missingInfoBox");
+  if (mBox) mBox.style.display = "none";
+  st.textContent = "🧠 크롬 9222에서 설문지를 열고 Gemini가 알고 있는 정보는 자동 입력, 모르는 질문만 알림 대기 중...";
   try {
     const r = await fetch("http://127.0.0.1:8777/api/ai-survey-run", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ url: targetUrl, profile: autoForm, max_steps: 12 })
+      body: JSON.stringify({ url: targetUrl, profile: autoForm, max_steps: 20 })
     });
     const d = await r.json();
     const logTxt = (d.logs && d.logs.length) ? "\n" + d.logs.join("\n") : "";
     st.textContent = (d.ok ? "✅ " : "⚠️ ") + (d.msg || "완료") + logTxt;
+    if (d.need_user_info && d.missing_info && mBox) {
+      pendingMissingKey = d.missing_info.key || "추가 정보";
+      document.getElementById("missingInfoLabel").textContent = `[${pendingMissingKey}] ${d.missing_info.label || ""}`;
+      document.getElementById("missingInfoInput").value = "";
+      mBox.style.display = "block";
+      document.getElementById("missingInfoInput").focus();
+    }
   } catch {
     st.textContent = "⚠️ PC 로컬 브릿지(8777)에 연결할 수 없습니다. PC에서 실행해 주세요!";
   }
+}
+
+async function submitMissingInfoAndResume(id) {
+  const val = (document.getElementById("missingInfoInput").value || "").trim();
+  if (!val) return alert("답변을 입력해 주세요.");
+  if (!autoForm.learned_answers) autoForm.learned_answers = {};
+  autoForm.learned_answers[pendingMissingKey] = val;
+  saveAutoForm(true);
+  try {
+    await fetch("http://127.0.0.1:8777/api/learn-answer", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ key: pendingMissingKey, value: val })
+    });
+  } catch {}
+  showToast(`🧠 '${pendingMissingKey}' 학습 완료! 다음부터는 묻지 않고 자동 진행합니다.`);
+  runSmartSurvey9222(id);
 }
 
 function syncAF() {
@@ -1327,11 +1491,13 @@ function syncAF() {
   autoForm.blog = document.getElementById("afBlog").value;
   if (document.getElementById("afGender")) autoForm.gender = document.getElementById("afGender").value;
   if (document.getElementById("afAge")) autoForm.age = document.getElementById("afAge").value;
-  if (document.getElementById("afRegion")) autoForm.region = document.getElementById("afRegion").value;
-  if (document.getElementById("afFrom")) autoForm.channel_from = document.getElementById("afFrom").value;
   if (document.getElementById("afJob")) autoForm.job = document.getElementById("afJob").value;
-  if (document.getElementById("afWish")) autoForm.wish_style = document.getElementById("afWish").value;
-  saveAutoForm();
+  if (document.getElementById("afIncome")) autoForm.annual_income = document.getElementById("afIncome").value;
+  if (document.getElementById("afAddress")) {
+    autoForm.address = document.getElementById("afAddress").value;
+    if (autoForm.address) autoForm.region = autoForm.address.split(" ").slice(0, 2).join(" ");
+  }
+  saveAutoForm(true);
 }
 function pickDraft(idx) {
   const el = document.getElementById("dr_" + idx);
@@ -1465,8 +1631,14 @@ function render() {
   const doneCnt = rawItems.filter(x => doneMap[x.id]).length;
   const totalWon = Object.values(memoMap).reduce((s, m) => s + (Number(m.won)||0), 0);
 
+  const pinnedAll = rawItems.filter(x => x.pinned_repeat);
+  const pinnedMeta = document.getElementById("pinnedMeta");
+  if (pinnedMeta) pinnedMeta.textContent = `매일/반복 적립 ${pinnedAll.length}곳 상단 고정 중`;
+  const pinnedListEl = document.getElementById("pinnedList");
+  if (pinnedListEl) pinnedListEl.innerHTML = pinnedAll.map(cardHTML).join("");
+
   const todayAll = visibleItems
-    .filter(x => x.priority_today && !x.is_hub)
+    .filter(x => x.priority_today && !x.is_hub && !x.pinned_repeat)
     .sort((a,b) => (doneMap[a.id]?1:0) - (doneMap[b.id]?1:0) || (b.is_direct?1:0) - (a.is_direct?1:0) || (a.auto_mode==='chrome9222_auto'?-1:0) - (b.auto_mode==='chrome9222_auto'?-1:0) || evalMatch(b).score - evalMatch(a).score);
   const todayRemain = todayAll.filter(x => !doneMap[x.id]);
   const remainMin = todayRemain.reduce((s, x) => s + (Number(x.est_min)||2), 0);
@@ -1509,7 +1681,29 @@ function render() {
 async function boot() {
   initPinGate();
   renderProfileUI();
+  renderMasterProfileUI();
   renderPrep();
+  // PC 로컬 브릿지(8777)가 실행 중이면 user_profile_local.json 자동 연동 (지인/타 기기에서는 빈 칸 유지)
+  try {
+    const pres = await fetch("http://127.0.0.1:8777/api/profile");
+    if (pres.ok) {
+      const pd = await pres.json();
+      if (pd.ok && pd.profile) {
+        const lp = pd.profile;
+        Object.keys(lp).forEach(k => {
+          if (k === "learned_answers" && lp[k] && typeof lp[k] === "object") {
+            autoForm.learned_answers = { ...(lp[k]), ...(autoForm.learned_answers || {}) };
+          } else if (!autoForm[k] && lp[k]) {
+            autoForm[k] = lp[k];
+          }
+        });
+        localStorage.setItem(LS_AUTOFORM, JSON.stringify(autoForm));
+        const b = document.getElementById("profileSyncBadge");
+        if (b) { b.textContent = "✅ 내 PC 로컬 DB 연동됨"; b.className = "tag auto"; }
+        renderMasterProfileUI();
+      }
+    }
+  } catch {}
   let logs = [];
   try {
     const res = await fetch("./events_data.json?t=" + Date.now());

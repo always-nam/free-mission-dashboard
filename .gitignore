@@ -3,4 +3,8 @@ __pycache__/
 *.log
 *.py
 *.csv
+HANDOFF_자동인수인계.md
+user_profile_local.json
+keys.json
+
 
