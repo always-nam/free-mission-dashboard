@@ -279,7 +279,9 @@
       border: 1.5px solid var(--ink);
       border-radius: 6px;
       background: var(--bg);
-      white-space: nowrap;
+      white-space: normal;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
     }
     .tag.web { background: var(--soft-blue); }
     .tag.mob { background: #F3E8FF; }
@@ -292,22 +294,28 @@
       font-size: 15px;
       font-weight: 800;
       word-break: keep-all;
+      overflow-wrap: anywhere;
+      line-height: 1.4;
     }
     .m-desc {
       font-size: 12px;
       color: var(--muted);
-      margin-top: 3px;
+      margin-top: 4px;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+      line-height: 1.45;
     }
     .m-metrics {
       display: flex;
       flex-direction: column;
-      gap: 3px;
+      gap: 4px;
       font-variant-numeric: tabular-nums;
       border-left: 2px dashed #CBD5E1;
       padding-left: 12px;
+      min-width: 0;
     }
-    .m-time { font-size: 12px; font-weight: 800; color: var(--ink); }
-    .m-money { font-size: 12px; font-weight: 800; color: var(--green); }
+    .m-time { font-size: 12px; font-weight: 800; color: var(--ink); word-break: keep-all; overflow-wrap: anywhere; }
+    .m-money { font-size: 12px; font-weight: 800; color: var(--green); word-break: keep-all; overflow-wrap: anywhere; line-height: 1.35; }
     .m-actions {
       display: flex;
       gap: 6px;
@@ -409,7 +417,7 @@
       padding-bottom: 10px;
       margin-bottom: 12px;
     }
-    .modal-title { margin: 0; font-size: 18px; font-weight: 900; }
+    .modal-title { margin: 0; font-size: 18px; font-weight: 900; word-break: keep-all; overflow-wrap: anywhere; }
     .guide-block {
       background: var(--bg);
       border: 2px solid var(--ink);
@@ -417,6 +425,8 @@
       padding: 12px;
       margin-bottom: 12px;
       font-size: 13px;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
     }
     .guide-block h4 { margin: 0 0 6px 0; font-size: 14px; font-weight: 900; }
     .copy-box {
@@ -427,7 +437,16 @@
       font-size: 13px;
       margin: 6px 0;
       white-space: pre-wrap;
+      word-break: break-word;
+      overflow-wrap: anywhere;
     }
+    #evPreviewBox {
+      word-break: break-word !important;
+      overflow-wrap: anywhere !important;
+    }
+    .cbtn { white-space: normal; text-align: center; word-break: keep-all; }
+    .m-card > div { min-width: 0; }
+    .hero-sub, .box-title, .prep-item span { word-break: keep-all; overflow-wrap: anywhere; }
     .memo-grid { display: grid; gap: 8px; }
     .memo-grid label { font-size: 12px; font-weight: 800; display: block; margin-bottom: 3px; }
 
