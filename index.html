@@ -402,12 +402,31 @@
       max-width: 560px;
       max-height: 90vh;
       overflow-y: auto;
+      overflow-x: hidden;
       background: var(--surface);
       border: 3px solid var(--ink);
       box-shadow: 6px 6px 0 var(--ink);
       border-radius: 16px;
       padding: 18px;
     }
+    .af-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+      margin-top: 6px;
+    }
+    .mp-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+      gap: 8px;
+    }
+    .af-grid input, .mp-grid input, .modal input, .modal textarea, .modal select {
+      width: 100%;
+      min-width: 0;
+      max-width: 100%;
+      box-sizing: border-box;
+    }
+    .af-full { grid-column: 1 / -1; }
     .modal-head {
       display: flex;
       justify-content: space-between;
@@ -454,6 +473,9 @@
     @media (max-width: 780px) {
       .hero h1 { font-size: 20px; }
       .kpi-row { grid-template-columns: repeat(2, 1fr); }
+      .modal { padding: 14px; }
+      .af-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .mp-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .m-card {
         grid-template-columns: 32px 1fr;
         gap: 10px;
@@ -472,6 +494,9 @@
         justify-content: stretch;
       }
       .m-actions .cbtn { flex: 1; padding: 10px; font-size: 13px; }
+    }
+    @media (max-width: 460px) {
+      .af-grid, .mp-grid { grid-template-columns: minmax(0, 1fr); }
     }
   </style>
 </head>
@@ -575,7 +600,7 @@
       설치하는 사람마다 빈 칸으로 시작합니다. 한 번 입력해 두면 설문/이벤트 자동 진행 시 알고 있는 정보는 자동 입력되고, 모르는 새 질문만 알림으로 물어보고 자동 학습합니다.
     </div>
     <div id="masterProfileBody" style="display:none;margin-top:10px;">
-      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;">
+      <div class="mp-grid">
         <input type="text" id="mpName" placeholder="이름 (예: 홍길동)" />
         <input type="text" id="mpGender" placeholder="성별 (예: 남자 / 여자)" />
         <input type="text" id="mpAge" placeholder="나이 (예: 47세)" />
@@ -584,7 +609,7 @@
         <input type="text" id="mpPhone" placeholder="전화번호 (예: 010-0000-0000)" />
         <input type="text" id="mpEmail" placeholder="이메일 (이벤트 수신용)" />
         <input type="text" id="mpBlog" placeholder="블로그 / 인스타 주소" />
-        <input type="text" id="mpAddress" placeholder="주소 (예: 경기도 파주시 ...)" style="grid-column:span 2;" />
+        <input type="text" id="mpAddress" class="af-full" placeholder="주소 (예: 경기도 파주시 ...)" />
       </div>
       <div style="margin-top:12px;padding-top:10px;border-top:2px dashed #CBD5E1;">
         <div style="font-size:13px;font-weight:900;margin-bottom:6px;">🧠 자가학습 DB (설문에서 새로 배운 정보 — 쌓일수록 자동화율 상승!)</div>
@@ -1357,7 +1382,7 @@ function openExecuteModal(id) {
 
     <div class="guide-block">
       <h4>1. 내 설문 자동응답 마스터 프로필 (비어 있으면 입력 · 저장 시 다음부터 자동!)</h4>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:6px;">
+      <div class="af-grid">
         <input type="text" id="afName" placeholder="이름" value="${autoForm.name||''}" oninput="syncAF()" />
         <input type="text" id="afGender" placeholder="성별 (예: 남자/여자)" value="${autoForm.gender||''}" oninput="syncAF()" />
         <input type="text" id="afAge" placeholder="나이 (예: 47세)" value="${autoForm.age||''}" oninput="syncAF()" />
@@ -1366,7 +1391,7 @@ function openExecuteModal(id) {
         <input type="text" id="afPhone" placeholder="휴대폰(경품 수신용)" value="${autoForm.phone||''}" oninput="syncAF()" />
         <input type="text" id="afEmail" placeholder="이메일(이벤트 수신용)" value="${autoForm.email||''}" oninput="syncAF()" />
         <input type="text" id="afBlog" placeholder="블로그 또는 인스타 주소" value="${autoForm.blog||''}" oninput="syncAF()" />
-        <input type="text" id="afAddress" placeholder="주소 (예: 경기도 파주시 ...)" value="${autoForm.address||''}" oninput="syncAF()" style="grid-column:1/-1;" />
+        <input type="text" id="afAddress" class="af-full" placeholder="주소 (예: 경기도 파주시 ...)" value="${autoForm.address||''}" oninput="syncAF()" />
       </div>
     </div>
 
