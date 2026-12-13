@@ -1,13 +1,13 @@
 {
-  "ran_at": "2026-12-13 12:56:04",
+  "ran_at": "2026-12-13 15:56:22",
   "mode": "bg-click",
   "run_done_cnt": 2,
   "run_krw": 350,
-  "today_auto_done_cnt": 12,
-  "today_auto_krw": 2100,
+  "today_auto_done_cnt": 14,
+  "today_auto_krw": 2450,
   "results": [
     {
-      "time": "12:55",
+      "time": "15:55",
       "name": "이토랜드 (3시간/매일 반복 출석 포인트)",
       "url": "https://www.etoland.co.kr/",
       "status": "자동완료",
@@ -15,7 +15,7 @@
       "detail": "'출석체크' 안전 클릭 완료 (+예상 200원)"
     },
     {
-      "time": "12:55",
+      "time": "15:55",
       "name": "키위서베이 (매일 출석체크 + 월 개근 보너스)",
       "url": "https://kiwisurvey.kr",
       "status": "자동완료",
@@ -23,7 +23,7 @@
       "detail": "'출석체크' 안전 클릭 완료 (+예상 150원)"
     },
     {
-      "time": "12:55",
+      "time": "15:55",
       "name": "래플판 (매일 출석 + 무료 고액 래플)",
       "url": "https://rafflepan.com",
       "status": "확인완료",
@@ -31,7 +31,7 @@
       "detail": "현재 클릭할 단순 출석 버튼 없음"
     },
     {
-      "time": "12:55",
+      "time": "15:55",
       "name": "네이버페이 혜택 (매일 클릭·출석 포인트)",
       "url": "https://new-m.pay.naver.com/benefit",
       "status": "확인완료",
@@ -39,7 +39,7 @@
       "detail": "현재 클릭할 단순 출석 버튼 없음"
     },
     {
-      "time": "12:55",
+      "time": "15:56",
       "name": "다나와 (매일 출석체크·룰렛 포인트)",
       "url": "https://www.danawa.com/",
       "status": "확인완료",
@@ -47,7 +47,7 @@
       "detail": "현재 클릭할 단순 출석 버튼 없음"
     },
     {
-      "time": "12:55",
+      "time": "15:56",
       "name": "퀘이사존 (매일 출석체크 + 연속출석 보너스)",
       "url": "https://quasarzone.com/users/attendance",
       "status": "확인완료",
@@ -55,7 +55,7 @@
       "detail": "현재 클릭할 단순 출석 버튼 없음"
     },
     {
-      "time": "12:56",
+      "time": "15:56",
       "name": "교보문고 · 예스24 (매일 출석 도장 + 만근 보너스)",
       "url": "https://www.kyobobook.co.kr/",
       "status": "확인완료",
