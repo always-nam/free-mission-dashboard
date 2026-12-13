@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 18:55:06",
+  "updated_at": "2026-12-13 21:55:06",
   "profile": {
     "carrier": "SKT",
     "finance": [
@@ -24,7 +24,7 @@
     "[성공] 줍줍 → 신규 0건 누적",
     "[중단] 모아픽 HTTP 403 (차단 방지 즉시 스킵)",
     "[성공] 이벤트코리아 → 신규 0건 누적",
-    "[성공] 래플판 → 신규 2건 누적"
+    "[성공] 래플판 → 신규 1건 누적"
   ],
   "items": [
     {
@@ -969,6 +969,27 @@
       "note": "평소엔 스킵, 출국 2주 전 집중 공략"
     },
     {
+      "id": "live_1797166506_1",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "실시간(래플판)",
+      "name": "[카카오톡딜] 아워홈 치킨가라...",
+      "method": "허브 상세 → AI 직통 추적",
+      "reward": "경품/기프티콘(상세확인)",
+      "cycle": "신규수집",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "is_direct": false,
+      "signup": "none",
+      "est_min": 2,
+      "est_krw": 400,
+      "est_label": "무료 추첨 기대값 약 400원",
+      "guide_type": "hub_raffle",
+      "is_new": true,
+      "url": "https://rafflepan.com/bbs/board.php?bo_table=hdeal&wr_id=72152",
+      "note": "12/13 21:54 3시간 자동 누적"
+    },
+    {
       "id": "live_1797155706_1",
       "platform": "웹(PC)",
       "track": "트랙2: 허브·웹출석",
@@ -985,7 +1006,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46208",
       "note": "12/13 18:54 3시간 자동 누적"
     },
@@ -1006,7 +1027,7 @@
       "est_krw": 500,
       "est_label": "SNS 추첨 기대값 약 500원",
       "guide_type": "sns_comment",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31404",
       "note": "12/13 18:54 3시간 자동 누적"
     },
