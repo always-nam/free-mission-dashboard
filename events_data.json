@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 00:55:08",
+  "updated_at": "2026-12-14 03:55:10",
   "profile": {
     "carrier": "SKT",
     "finance": [
@@ -17,14 +17,14 @@
     ]
   },
   "scrape_logs": [
-    "[전용수집] 콘테스트코리아 → 신규 2건 확보",
+    "[전용수집] 콘테스트코리아 → 신규 0건 확보",
     "[전용수집] 위비티(공모전) → 신규 0건 확보",
     "[전용수집] 알바단지(좌담회) → 신규 0건 확보",
-    "[성공] 이벤트하우스 → 신규 3건 누적",
+    "[성공] 이벤트하우스 → 신규 0건 누적",
     "[성공] 줍줍 → 신규 0건 누적",
     "[중단] 모아픽 HTTP 403 (차단 방지 즉시 스킵)",
     "[성공] 이벤트코리아 → 신규 0건 누적",
-    "[성공] 래플판 → 신규 6건 누적"
+    "[성공] 래플판 → 신규 0건 누적"
   ],
   "items": [
     {
@@ -996,9 +996,10 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 청년 상담수기의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 청년 상담수기!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611260045",
-      "note": "12/14 00:54 전용수집 + AI초안 10개 생성"
+      "note": "12/14 00:54 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797177285_2",
@@ -1028,9 +1029,10 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 푸슐랭 짧은의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 푸슐랭 짧은!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611290002",
-      "note": "12/14 00:54 전용수집 + AI초안 10개 생성"
+      "note": "12/14 00:54 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "live_1797177292_1",
@@ -1049,7 +1051,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322232-6b4f91a9&amp;go=2&amp;ban=2&amp;bkey=cde5d3b465d2f3a62d054f53cf5c757c",
       "note": "12/14 00:54 3시간 자동 누적"
     },
@@ -1070,7 +1072,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=321734-5621e030&amp;go=2&amp;ban=2&amp;bkey=d6fc728a6bcdfe6f59421726ae5ed66e",
       "note": "12/14 00:54 3시간 자동 누적"
     },
@@ -1091,7 +1093,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322631-cd327186&amp;go=2&amp;ban=1&amp;bkey=d48f08e83b96afb1a831c303bd309f77",
       "note": "12/14 00:54 3시간 자동 누적"
     },
@@ -1112,7 +1114,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46221",
       "note": "12/14 00:54 3시간 자동 누적"
     },
@@ -1133,7 +1135,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46220",
       "note": "12/14 00:54 3시간 자동 누적"
     },
@@ -1154,7 +1156,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46219",
       "note": "12/14 00:54 3시간 자동 누적"
     },
@@ -1175,7 +1177,7 @@
       "est_krw": 700,
       "est_label": "비회원 설문·퀴즈 기대값 약 700원",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31420",
       "note": "12/14 00:54 3시간 자동 누적"
     },
@@ -1196,7 +1198,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31419",
       "note": "12/14 00:54 3시간 자동 누적"
     },
@@ -1217,7 +1219,7 @@
       "est_krw": 700,
       "est_label": "비회원 설문·퀴즈 기대값 약 700원",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31412",
       "note": "12/14 00:54 3시간 자동 누적"
     },
