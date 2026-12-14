@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 08:31:27",
+  "updated_at": "2026-12-14 09:55:13",
   "profile": {
     "carrier": "SKT",
     "finance": [
@@ -18,9 +18,9 @@
   },
   "scrape_logs": [
     "[전용수집] 콘테스트코리아 → 신규 0건 확보",
-    "[전용수집] 위비티(공모전) → 신규 0건 확보",
-    "[전용수집] 알바단지(좌담회) → 신규 1건 확보",
-    "[성공] 이벤트하우스 → 신규 0건 누적",
+    "[오류] 위비티(공모전) → ReadTimeout: HTTPSConnectionPool(host='www.wevity.com', port=443): Read t",
+    "[전용수집] 알바단지(좌담회) → 신규 0건 확보",
+    "[성공] 이벤트하우스 → 신규 1건 누적",
     "[성공] 줍줍 → 신규 0건 누적",
     "[중단] 모아픽 HTTP 403 (차단 방지 즉시 스킵)",
     "[성공] 이벤트코리아 → 신규 0건 누적",
@@ -969,6 +969,27 @@
       "note": "평소엔 스킵, 출국 2주 전 집중 공략"
     },
     {
+      "id": "live_1797209697_1",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "실시간(이벤트하우스)",
+      "name": "성평등가족부 커피 및 제과 1만원 상... 12.01 ~ 12.20 (D-6)",
+      "method": "허브 상세 → AI 직통 추적",
+      "reward": "경품/기프티콘(상세확인)",
+      "cycle": "신규수집",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "is_direct": false,
+      "signup": "none",
+      "est_min": 2,
+      "est_krw": 400,
+      "est_label": "무료 추첨 기대값 약 400원",
+      "guide_type": "hub_raffle",
+      "is_new": true,
+      "url": "https://eventhouse.kr/sites/fgo.php?fnum=321854-b311b9c8&amp;go=2&amp;ban=1&amp;bkey=d1ae195393e05cf96579bb612f968069",
+      "note": "12/14 09:54 3시간 자동 누적"
+    },
+    {
       "id": "hv_f_1797204671_1",
       "platform": "웹(PC)",
       "track": "트랙1: 현금화·금융",
@@ -984,9 +1005,10 @@
       "est_krw": 15000,
       "est_label": "선정 시 현금 3~15만원 (기대 1.5만)",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://albabank.pe.kr/139484",
-      "note": "12/14 08:31 좌담회 전용수집"
+      "note": "12/14 08:31 좌담회 전용수집",
+      "is_direct": false
     },
     {
       "id": "live_1797198893_1",
