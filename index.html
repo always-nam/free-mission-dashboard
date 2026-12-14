@@ -1787,20 +1787,27 @@ async function boot() {
       const adata = await ares.json();
       document.getElementById("autoTime").textContent = "최근 9222 실행: " + (adata.ran_at || "-");
       const doneCnt = adata.today_auto_done_cnt || 0;
-      const autoKrw = adata.today_auto_krw || 0;
+      const vPts = adata.today_verified_points || 0;
       const badge = document.getElementById("autoKpiBadge");
-      if (badge) badge.textContent = `오늘 AI 자동 완료 ${doneCnt}건 · 예상 기대이익 +${fmtMoney(autoKrw)} (최근 ${adata.ran_at || '-'})`;
+      if (badge) badge.textContent = `실측 완료 ${doneCnt}곳 · 오늘 실측 적립 +${Number(vPts).toLocaleString("ko-KR")} P (최근 ${adata.ran_at || '-'})`;
       const board = document.getElementById("autoBoardList");
       if (board && Array.isArray(adata.results) && adata.results.length) {
         board.innerHTML = adata.results.map(r => {
-          const ok = r.status === "자동완료";
+          const ok = r.status === "실제적립" || r.status === "출석완료(유지)" || r.status === "자동완료";
           const bg = ok ? "#DCFCE7" : (r.status === "로그인필요" ? "#FFEDD5" : "#FFFFFF");
+          const loginBadge = r.login_ok === true ? '<span class="tag auto">🟢 로그인됨</span>' : (r.login_ok === false ? '<span class="tag req">🔴 미로그인</span>' : '');
+          const ptLine = (r.current_point !== null && r.current_point !== undefined)
+            ? `<div style="margin-top:5px;font-weight:900;color:var(--blue);">💎 현재 보유: ${Number(r.current_point).toLocaleString("ko-KR")} ${r.point_unit || 'P'}${r.gained_point > 0 ? ` <span style="color:var(--green);">(+${Number(r.gained_point).toLocaleString("ko-KR")} ${r.point_unit || 'P'} 적립!)</span>` : ''}</div>`
+            : '';
+          const usageLine = r.usage_guide ? `<div style="margin-top:3px;font-size:11px;color:#334155;">📌 ${r.usage_guide}</div>` : '';
           return `<div style="background:${bg};border:2px solid var(--ink);border-radius:10px;padding:9px 10px;">
-            <div style="display:flex;justify-content:space-between;gap:6px;font-weight:900;">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;font-weight:900;flex-wrap:wrap;">
               <span>${ok?'✅':'🔹'} ${r.name.slice(0,22)}</span>
-              <span class="tag">${r.status}</span>
+              <div style="display:flex;gap:4px;">${loginBadge}<span class="tag">${r.status}</span></div>
             </div>
+            ${ptLine}
             <div style="color:var(--muted);margin-top:4px;word-break:keep-all;">${r.time||''} · ${r.detail||''}</div>
+            ${usageLine}
           </div>`;
         }).join("");
       }
