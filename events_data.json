@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 00:55:08",
+  "updated_at": "2026-12-15 03:55:08",
   "profile": {
     "carrier": "SKT",
     "finance": [
@@ -17,14 +17,14 @@
     ]
   },
   "scrape_logs": [
-    "[전용수집] 콘테스트코리아 → 신규 3건 확보",
+    "[전용수집] 콘테스트코리아 → 신규 0건 확보",
     "[전용수집] 위비티(공모전) → 신규 0건 확보",
     "[전용수집] 알바단지(좌담회) → 신규 0건 확보",
-    "[성공] 이벤트하우스 → 신규 2건 누적",
+    "[성공] 이벤트하우스 → 신규 0건 누적",
     "[성공] 줍줍 → 신규 0건 누적",
     "[중단] 모아픽 HTTP 403 (차단 방지 즉시 스킵)",
     "[성공] 이벤트코리아 → 신규 0건 누적",
-    "[성공] 래플판 → 신규 5건 누적"
+    "[성공] 래플판 → 신규 0건 누적"
   ],
   "items": [
     {
@@ -996,9 +996,10 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 KRISS 60초의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, KRISS 60초!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612100032",
-      "note": "12/15 00:54 전용수집 + AI초안 10개 생성"
+      "note": "12/15 00:54 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797263688_2",
@@ -1028,9 +1029,10 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 생명과 돌봄의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 생명과 돌봄!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611270013",
-      "note": "12/15 00:54 전용수집 + AI초안 10개 생성"
+      "note": "12/15 00:54 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "hv_c_1797263688_3",
@@ -1060,9 +1062,10 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 가장 4적인의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 가장 4적인!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612020014",
-      "note": "12/15 00:54 전용수집 + AI초안 10개 생성"
+      "note": "12/15 00:54 전용수집 + AI초안 10개 생성",
+      "is_direct": true
     },
     {
       "id": "live_1797263694_1",
@@ -1081,7 +1084,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322692-5f39893d&amp;go=2&amp;ban=2&amp;bkey=0699cdebefd5046fa66c07fd1ef35108",
       "note": "12/15 00:54 3시간 자동 누적"
     },
@@ -1102,7 +1105,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322356-fdde1d65&amp;go=2&amp;ban=2&amp;bkey=f291705efa58a430f3c4cd1c2b0bbc4b",
       "note": "12/15 00:54 3시간 자동 누적"
     },
@@ -1123,7 +1126,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46242",
       "note": "12/15 00:54 3시간 자동 누적"
     },
@@ -1144,7 +1147,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46241",
       "note": "12/15 00:54 3시간 자동 누적"
     },
@@ -1165,7 +1168,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46240",
       "note": "12/15 00:54 3시간 자동 누적"
     },
@@ -1186,7 +1189,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31444",
       "note": "12/15 00:54 3시간 자동 누적"
     },
@@ -1207,7 +1210,7 @@
       "est_krw": 500,
       "est_label": "SNS 추첨 기대값 약 500원",
       "guide_type": "sns_comment",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31431",
       "note": "12/15 00:54 3시간 자동 누적"
     },
