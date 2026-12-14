@@ -1,7 +1,7 @@
 {
-  "ran_at": "2026-12-14 17:24:08",
+  "ran_at": "2026-12-14 18:56:24",
   "verified_mode": true,
-  "mode": "verified-live",
+  "mode": "bg-click",
   "run_done_cnt": 4,
   "run_krw": 0,
   "today_auto_done_cnt": 4,
@@ -9,34 +9,21 @@
   "today_verified_points": 4000,
   "results": [
     {
-      "time": "17:24",
+      "time": "18:55",
       "name": "이토랜드 (출석 4단계 자동 + 포인트 실측)",
       "url": "https://etoland.co.kr/attendance",
-      "status": "실제적립",
+      "status": "출석완료(유지)",
       "login_ok": true,
       "est_krw": 0,
       "current_point": 80522,
-      "gained_point": 4000,
-      "point_unit": "P",
-      "usage_guide": "출석 일 +4,000P+ · 포인트 경품응모·오징어랜드·eTo콘 사용",
-      "detail": "실제 적립 검증 완료! 76,522 P → 80,522 P (+4,000 P · 2020원더대디)"
-    },
-    {
-      "time": "17:24",
-      "name": "네이버페이 혜택 (실제 보유 잔액 실측)",
-      "url": "https://new-m.pay.naver.com/pointshistory/list",
-      "status": "잔액실측완료",
-      "login_ok": true,
-      "est_krw": 0,
-      "current_point": 6732,
       "gained_point": 0,
-      "point_unit": "원",
-      "usage_guide": "1원 단위 즉시 현금처럼 결제 (네이버쇼핑·배달·편의점)",
-      "detail": "로그인 정상(테란) · 실제 보유 네이버페이 6,732원 확인됨"
+      "point_unit": "P",
+      "usage_guide": "출석 1,000~2,000P + 추가2회(일 +4,000P+) · 포인트 경품응모·eTo콘·이벤트 사용",
+      "detail": "로그인 정상 · 오늘 출석 이미 완료됨 (현재 보유 80,522 P)"
     },
     {
-      "time": "17:24",
-      "name": "키위서베이 (잔액 실측 · 수동출석 안전모드)",
+      "time": "18:55",
+      "name": "키위서베이 (매일 출석체크 + 월 개근 보너스)",
       "url": "https://kiwisurvey.kr/attendance",
       "status": "잔액실측(수동출석)",
       "login_ok": true,
@@ -44,12 +31,37 @@
       "current_point": 0,
       "gained_point": 0,
       "point_unit": "P",
-      "usage_guide": "1,000P부터 20여개 브랜드 기프티콘 즉시 교환 (월 40,000P 한도)",
-      "detail": "로그인 정상(남대현님) · 보유 0 P (교환까지 1,000 P 남음 · 자동화 회수 공지로 수동 클릭 권장)"
+      "usage_guide": "1,000P부터 20여개 브랜드 기프티콘 즉시 교환 (월 한도 40,000P) · ⚠️ 자동클릭 금지(직접 출석)",
+      "detail": "로그인 정상 · 보유 0 P (기프티콘 교환까지 1,000 P 남음 · 자동화 회수 공지로 수동 클릭 안전 모드)"
     },
     {
-      "time": "17:24",
-      "name": "다나와 DPG (로그인·포인트마켓 확인)",
+      "time": "18:55",
+      "name": "래플판 (매일 출석 + 무료 고액 래플)",
+      "url": "https://rafflepan.com",
+      "status": "로그인필요",
+      "login_ok": false,
+      "est_krw": 0,
+      "current_point": null,
+      "gained_point": 0,
+      "point_unit": "P",
+      "detail": "미로그인 상태 — 크롬 9222에서 1회 로그인 후 전용 실측 파서 연결 필요 (허수 적립 차단됨)"
+    },
+    {
+      "time": "18:56",
+      "name": "네이버페이 혜택 (매일 클릭·출석 포인트)",
+      "url": "https://new-m.pay.naver.com/pointshistory/list",
+      "status": "잔액실측완료",
+      "login_ok": true,
+      "est_krw": 0,
+      "current_point": 6732,
+      "gained_point": 0,
+      "point_unit": "원",
+      "usage_guide": "1원 단위 즉시 현금처럼 결제 (네이버쇼핑·배달·편의점) · 혜택 탭 수동/안전 적립 권장",
+      "detail": "로그인 정상 · 실제 보유 네이버페이 6,732원 확인됨"
+    },
+    {
+      "time": "18:56",
+      "name": "다나와 (매일 출석체크·룰렛 포인트)",
       "url": "https://dpg.danawa.com/bbs/dasale/list?boardSeq=306",
       "status": "로그인정상(이벤트점검)",
       "login_ok": true,
@@ -57,8 +69,32 @@
       "current_point": null,
       "gained_point": 0,
       "point_unit": "P",
-      "usage_guide": "DPG 포인트마켓에서 기프티콘·특가 상품 교환",
-      "detail": "로그인 정상 · DPG 포인트마켓 확인 (event.danawa.com은 현재 점검중)"
+      "usage_guide": "다나와 DPG 포인트마켓에서 커피·편의점 기프티콘·특가 상품 교환 (현재 event.danawa.com 점검중)",
+      "detail": "로그인 정상 · DPG 포인트마켓 접속 확인 (event.danawa.com은 현재 공사/점검 페이지)"
+    },
+    {
+      "time": "18:56",
+      "name": "퀘이사존 (매일 출석체크 + 연속출석 보너스)",
+      "url": "https://quasarzone.com/users/attendance",
+      "status": "로그인필요",
+      "login_ok": false,
+      "est_krw": 0,
+      "current_point": null,
+      "gained_point": 0,
+      "point_unit": "P",
+      "detail": "미로그인 상태 — 크롬 9222에서 1회 로그인 후 전용 실측 파서 연결 필요 (허수 적립 차단됨)"
+    },
+    {
+      "time": "18:56",
+      "name": "교보문고 · 예스24 (매일 출석 도장 + 만근 보너스)",
+      "url": "https://www.kyobobook.co.kr/",
+      "status": "로그인필요",
+      "login_ok": false,
+      "est_krw": 0,
+      "current_point": null,
+      "gained_point": 0,
+      "point_unit": "P",
+      "detail": "미로그인 상태 — 크롬 9222에서 1회 로그인 후 전용 실측 파서 연결 필요 (허수 적립 차단됨)"
     }
   ]
 }

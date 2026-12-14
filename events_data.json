@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 15:55:07",
+  "updated_at": "2026-12-14 18:55:16",
   "profile": {
     "carrier": "SKT",
     "finance": [
@@ -20,11 +20,11 @@
     "[전용수집] 콘테스트코리아 → 신규 0건 확보",
     "[전용수집] 위비티(공모전) → 신규 0건 확보",
     "[전용수집] 알바단지(좌담회) → 신규 0건 확보",
-    "[성공] 이벤트하우스 → 신규 1건 누적",
+    "[성공] 이벤트하우스 → 신규 2건 누적",
     "[성공] 줍줍 → 신규 0건 누적",
     "[중단] 모아픽 HTTP 403 (차단 방지 즉시 스킵)",
-    "[성공] 이벤트코리아 → 신규 1건 누적",
-    "[성공] 래플판 → 신규 0건 누적"
+    "[성공] 이벤트코리아 → 신규 0건 누적",
+    "[성공] 래플판 → 신규 1건 누적"
   ],
   "items": [
     {
@@ -969,6 +969,69 @@
       "note": "평소엔 스킵, 출국 2주 전 집중 공략"
     },
     {
+      "id": "live_1797242101_1",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "실시간(이벤트하우스)",
+      "name": "평창관광문화재단 네이버페이 포인트쿠폰 ... 12.14 ~ 12.22 (D-8)",
+      "method": "허브 상세 → AI 직통 추적",
+      "reward": "경품/기프티콘(상세확인)",
+      "cycle": "신규수집",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "is_direct": false,
+      "signup": "none",
+      "est_min": 2,
+      "est_krw": 400,
+      "est_label": "무료 추첨 기대값 약 400원",
+      "guide_type": "hub_raffle",
+      "is_new": true,
+      "url": "https://eventhouse.kr/sites/fgo.php?fnum=322902-3b276304&amp;go=2&amp;ban=1&amp;bkey=d647f1d6aa78bcd820e948b45028e23f",
+      "note": "12/14 18:55 3시간 자동 누적"
+    },
+    {
+      "id": "live_1797242101_2",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "실시간(이벤트하우스)",
+      "name": "서울특별시의회 메가MGC커피 카페라떼-20명 12.14 ~ 12.18 (D-4)",
+      "method": "허브 상세 → AI 직통 추적",
+      "reward": "경품/기프티콘(상세확인)",
+      "cycle": "신규수집",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "is_direct": false,
+      "signup": "none",
+      "est_min": 2,
+      "est_krw": 400,
+      "est_label": "무료 추첨 기대값 약 400원",
+      "guide_type": "hub_raffle",
+      "is_new": true,
+      "url": "https://eventhouse.kr/sites/fgo.php?fnum=322905-378f7cdf&amp;go=2&amp;ban=1&amp;bkey=e7e0826def512a58619a8b50483e0718",
+      "note": "12/14 18:55 3시간 자동 누적"
+    },
+    {
+      "id": "live_1797242116_3",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "실시간(래플판)",
+      "name": "래플뉴스 컨버스 척테일러 스로우백 더스티 루바브 보러가기",
+      "method": "허브 상세 → AI 직통 추적",
+      "reward": "경품/기프티콘(상세확인)",
+      "cycle": "신규수집",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "is_direct": false,
+      "signup": "none",
+      "est_min": 2,
+      "est_krw": 400,
+      "est_label": "무료 추첨 기대값 약 400원",
+      "guide_type": "hub_raffle",
+      "is_new": true,
+      "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46228",
+      "note": "12/14 18:55 3시간 자동 누적"
+    },
+    {
       "id": "live_1797231293_1",
       "platform": "웹(PC)",
       "track": "트랙2: 허브·웹출석",
@@ -985,7 +1048,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=321113-408ecd67&amp;go=2&amp;ban=1&amp;bkey=dbae7efe99784cae5b9e21b78a3eeb62",
       "note": "12/14 15:54 3시간 자동 누적"
     },
@@ -1006,7 +1069,7 @@
       "est_krw": 700,
       "est_label": "비회원 설문·퀴즈 기대값 약 700원",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.events.kr/event.php?id=357",
       "note": "12/14 15:54 3시간 자동 누적"
     },
