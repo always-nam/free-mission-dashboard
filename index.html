@@ -1793,7 +1793,7 @@ async function boot() {
       const board = document.getElementById("autoBoardList");
       if (board && Array.isArray(adata.results) && adata.results.length) {
         board.innerHTML = adata.results.map(r => {
-          const ok = r.status === "실제적립" || r.status === "출석완료(유지)" || r.status === "자동완료";
+          const ok = r.login_ok === true || r.status === "실제적립" || r.status === "출석완료(유지)" || r.status === "자동완료";
           const bg = ok ? "#DCFCE7" : (r.status === "로그인필요" ? "#FFEDD5" : "#FFFFFF");
           const loginBadge = r.login_ok === true ? '<span class="tag auto">🟢 로그인됨</span>' : (r.login_ok === false ? '<span class="tag req">🔴 미로그인</span>' : '');
           const ptLine = (r.current_point !== null && r.current_point !== undefined)
