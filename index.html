@@ -1788,8 +1788,9 @@ async function boot() {
       document.getElementById("autoTime").textContent = "최근 9222 실행: " + (adata.ran_at || "-");
       const doneCnt = adata.today_auto_done_cnt || 0;
       const vPts = adata.today_verified_points || 0;
+      const vKrw = adata.today_auto_krw || 0;
       const badge = document.getElementById("autoKpiBadge");
-      if (badge) badge.textContent = `실측 완료 ${doneCnt}곳 · 오늘 실측 적립 +${Number(vPts).toLocaleString("ko-KR")} P (최근 ${adata.ran_at || '-'})`;
+      if (badge) badge.textContent = `실측 완료 ${doneCnt}곳 · 오늘 실측 +${fmtMoney(vKrw)} / +${Number(vPts).toLocaleString("ko-KR")} P (최근 ${adata.ran_at || '-'})`;
       const board = document.getElementById("autoBoardList");
       if (board && Array.isArray(adata.results) && adata.results.length) {
         board.innerHTML = adata.results.map(r => {

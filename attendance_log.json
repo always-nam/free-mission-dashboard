@@ -1,11 +1,11 @@
 {
-  "ran_at": "2026-12-15 12:47:26",
+  "ran_at": "2026-12-15 13:14:37",
   "verified_mode": true,
   "mode": "bg-click",
   "run_done_cnt": 3,
   "run_krw": 0,
   "today_auto_done_cnt": 3,
-  "today_auto_krw": 0,
+  "today_auto_krw": 30,
   "today_verified_points": 2000,
   "results": [
     {
@@ -47,17 +47,17 @@
       "detail": "미로그인 상태 — 크롬 9222에서 1회 로그인 후 전용 실측 파서 연결 필요 (허수 적립 차단됨)"
     },
     {
-      "time": "12:47",
+      "time": "13:14",
       "name": "네이버페이 혜택 (매일 클릭·출석 포인트)",
-      "url": "https://new-m.pay.naver.com/pointshistory/list",
-      "status": "잔액실측완료",
+      "url": "https://point.pay.naver.com/pc/main?from=npaypoint_point",
+      "status": "실제적립",
       "login_ok": true,
-      "est_krw": 0,
-      "current_point": 6732,
-      "gained_point": 0,
+      "est_krw": 30,
+      "current_point": 6762,
+      "gained_point": 30,
       "point_unit": "원",
-      "usage_guide": "1원 단위 즉시 현금처럼 결제 (네이버쇼핑·배달·편의점) · 혜택 탭 수동/안전 적립 권장",
-      "detail": "로그인 정상 · 실제 보유 네이버페이 6,732원 확인됨"
+      "usage_guide": "1원 단위 즉시 현금처럼 결제 (네이버쇼핑·배달·편의점) · 1회 3~5건 랜덤 분산 안전 적립",
+      "detail": "실제 적립 검증 완료! 6,732원 → 6,762원 (+30원 · 2건 6~8초 랜덤 체류)"
     },
     {
       "time": "12:47",
