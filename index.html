@@ -673,6 +673,11 @@
         <div style="font-size:18px;font-weight:900;color:var(--green);margin-top:2px;" id="vaultToday">+0원 · +0 P</div>
         <div style="font-size:11px;font-weight:700;color:#9A3412;" id="vaultLastRun">최근 실행 확인 중...</div>
       </div>
+      <div style="background:#EFF6FF;border:2px solid var(--ink);border-radius:10px;padding:10px 12px;">
+        <div style="font-size:11px;font-weight:800;color:#1E40AF;">⏱ 전체 토탈 소요시간 · 기대수익</div>
+        <div style="font-size:16px;font-weight:900;color:#1E3A8A;margin-top:2px;" id="vaultTotalSummary">계산 중...</div>
+        <div style="font-size:11px;font-weight:700;color:#1E40AF;" id="vaultAutoEst">자동 4곳: 본인 0분 · 무인 적립 중</div>
+      </div>
     </div>
     <div id="autoBoardList" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;font-size:12px;">
       <div style="color:var(--muted);font-weight:700;">자동 실행 기록을 불러오는 중...</div>
@@ -1732,6 +1737,16 @@ function render() {
   document.getElementById("kpiTime").textContent = `약 ${remainMin}분`;
   document.getElementById("kpiValue").textContent = `약 ${fmtMoney(remainKrw)}`;
   document.getElementById("kpiDone").textContent = `${doneCnt}건 · ${fmtMoney(totalWon)}`;
+
+  // 전체 토탈(맞춤 미완료 전체) 실제 소요시간 & 예상 기대수익 계산
+  const allUndone = visibleItems.filter(x => !doneMap[x.id] && !x.is_hub);
+  const totMin = allUndone.reduce((s, x) => s + (Number(x.est_min) || 0), 0);
+  const totKrw = allUndone.reduce((s, x) => s + (Number(x.est_krw) || 0), 0);
+  const totTimeStr = totMin >= 60 ? `${Math.floor(totMin/60)}시간 ${totMin%60}분` : `${totMin}분`;
+  const vTotEl = document.getElementById("vaultTotalSummary");
+  if (vTotEl) vTotEl.textContent = `총 ${totTimeStr} · ${fmtMoney(totKrw)}`;
+  const vAutoEl = document.getElementById("vaultAutoEst");
+  if (vAutoEl) vAutoEl.textContent = `전체 미완료 ${allUndone.length}건 기준 · 자동출석은 0분 무인!`;
 
   document.getElementById("todayMeta").textContent = `맞춤 미완료 ${todayRemain.length}건 · 약 ${remainMin}분 소요 · 기대이익 ${fmtMoney(remainKrw)}`;
   document.getElementById("todayList").innerHTML = todayAll.slice(0, 12).map(cardHTML).join("");

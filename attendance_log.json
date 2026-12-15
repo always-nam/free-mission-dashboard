@@ -1,12 +1,12 @@
 {
-  "ran_at": "2026-12-15 13:46:10",
+  "ran_at": "2026-12-15 13:55:40",
   "verified_mode": true,
   "mode": "bg-click",
   "run_done_cnt": 3,
   "run_krw": 0,
-  "today_auto_done_cnt": 4,
+  "today_auto_done_cnt": 5,
   "today_auto_krw": 30,
-  "today_verified_points": 2010,
+  "today_verified_points": 2020,
   "results": [
     {
       "time": "12:46",
@@ -73,16 +73,17 @@
       "detail": "로그인 정상 · DPG 포인트마켓 접속 확인 (event.danawa.com은 현재 공사/점검 페이지)"
     },
     {
-      "time": "12:47",
+      "time": "13:55",
       "name": "퀘이사존 (매일 출석체크 + 연속출석 보너스)",
       "url": "https://quasarzone.com/users/attendance",
-      "status": "로그인필요",
-      "login_ok": false,
+      "status": "실제적립",
+      "login_ok": true,
       "est_krw": 0,
-      "current_point": null,
-      "gained_point": 0,
+      "current_point": 20,
+      "gained_point": 10,
       "point_unit": "P",
-      "detail": "미로그인 상태 — 크롬 9222에서 1회 로그인 후 전용 실측 파서 연결 필요 (허수 적립 차단됨)"
+      "detail": "실제 적립 확인! 10 XP → 20 XP (+10 P · 닉네임 막국수)",
+      "usage_guide": "매일 +10P / 7일 +50P / 만근 +300P · PC부품·모니터·기프티콘 공식 경품 래플·특가 응모권 사용"
     },
     {
       "time": "12:47",
