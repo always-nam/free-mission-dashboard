@@ -529,23 +529,23 @@
       </div>
     </div>
     <div class="kpi-row">
-      <div class="kpi" onclick="jumpFilter('all')" title="전체 미션 보기">
-        <div class="kpi-label">전체 미션 (웹 / 앱)</div>
-        <div class="kpi-val blue" id="kpiTotal">0 / 0</div>
-        <div class="kpi-hint">클릭해서 전체 보기 ▾</div>
+      <div class="kpi" onclick="document.getElementById('autoBoardList').scrollIntoView({behavior:'smooth'})" title="실측 포인트 금고로 이동">
+        <div class="kpi-label">💵 실측 네이버페이 (현금성)</div>
+        <div class="kpi-val blue" id="kpiTotal">0원</div>
+        <div class="kpi-hint">1원부터 즉시 결제 · 금고 보기 ▾</div>
       </div>
-      <div class="kpi" onclick="jumpFilter('fast')" title="미완료 · 짧은 시간순 보기">
-        <div class="kpi-label">오늘 남은 예상시간</div>
-        <div class="kpi-val orange" id="kpiTime">0분</div>
+      <div class="kpi" onclick="document.getElementById('autoBoardList').scrollIntoView({behavior:'smooth'})" title="오늘 진짜 들어온 실측 적립">
+        <div class="kpi-label">📈 오늘 확정 실측 적립</div>
+        <div class="kpi-val green" id="kpiValue">+0원 · +0P</div>
+        <div class="kpi-hint">허수 제로 · 실제 증가분만 ▾</div>
+      </div>
+      <div class="kpi" onclick="jumpFilter('fast')" title="현실 15분 컷 TOP 5 보기">
+        <div class="kpi-label">🎯 오늘 추천 15분 컷 (TOP 5)</div>
+        <div class="kpi-val orange" id="kpiTime">5건 · 약 10분</div>
         <div class="kpi-hint">클릭해서 빠른순 보기 ▾</div>
       </div>
-      <div class="kpi" onclick="jumpFilter('high')" title="미완료 · 기대이익 높은순 보기">
-        <div class="kpi-label">오늘 예상 기대이익</div>
-        <div class="kpi-val green" id="kpiValue">0원</div>
-        <div class="kpi-hint">클릭해서 고수익순 보기 ▾</div>
-      </div>
       <div class="kpi" onclick="openDoneModal()" title="완료한 항목 확인 및 원복">
-        <div class="kpi-label">오늘 완료 / 누적 당첨금</div>
+        <div class="kpi-label">🏆 오늘 완료 / 실제 당첨금</div>
         <div class="kpi-val" id="kpiDone">0건 · 0원</div>
         <div class="kpi-hint">클릭해서 완료확인·원복 ↩️</div>
       </div>
@@ -1733,22 +1733,21 @@ function render() {
   const remainMin = todayRemain.reduce((s, x) => s + (Number(x.est_min)||2), 0);
   const remainKrw = todayRemain.reduce((s, x) => s + (Number(x.est_krw)||0), 0);
 
-  document.getElementById("kpiTotal").textContent = `${webCnt} / ${mobCnt}`;
-  document.getElementById("kpiTime").textContent = `약 ${remainMin}분`;
-  document.getElementById("kpiValue").textContent = `약 ${fmtMoney(remainKrw)}`;
+  const top5 = todayRemain.slice(0, 5);
+  const top5Min = top5.reduce((s, x) => s + (Number(x.est_min) || 2), 0);
+  document.getElementById("kpiTime").textContent = `${top5.length}건 · 약 ${top5Min}분`;
   document.getElementById("kpiDone").textContent = `${doneCnt}건 · ${fmtMoney(totalWon)}`;
 
   // 전체 토탈(맞춤 미완료 전체) 실제 소요시간 & 예상 기대수익 계산
   const allUndone = visibleItems.filter(x => !doneMap[x.id] && !x.is_hub);
   const totMin = allUndone.reduce((s, x) => s + (Number(x.est_min) || 0), 0);
-  const totKrw = allUndone.reduce((s, x) => s + (Number(x.est_krw) || 0), 0);
   const totTimeStr = totMin >= 60 ? `${Math.floor(totMin/60)}시간 ${totMin%60}분` : `${totMin}분`;
   const vTotEl = document.getElementById("vaultTotalSummary");
-  if (vTotEl) vTotEl.textContent = `총 ${totTimeStr} · ${fmtMoney(totKrw)}`;
+  if (vTotEl) vTotEl.textContent = `자동 0분 · 수동 TOP5 ${top5Min}분`;
   const vAutoEl = document.getElementById("vaultAutoEst");
-  if (vAutoEl) vAutoEl.textContent = `전체 미완료 ${allUndone.length}건 기준 · 자동출석은 0분 무인!`;
+  if (vAutoEl) vAutoEl.textContent = `전체 수집 ${allUndone.length}건(전부 시 ${totTimeStr}) · 필요한 것만 골라 참여!`;
 
-  document.getElementById("todayMeta").textContent = `맞춤 미완료 ${todayRemain.length}건 · 약 ${remainMin}분 소요 · 기대이익 ${fmtMoney(remainKrw)}`;
+  document.getElementById("todayMeta").textContent = `추천 TOP 5 약 ${top5Min}분 · 전체 미완료 ${todayRemain.length}건`;
   document.getElementById("todayList").innerHTML = todayAll.slice(0, 12).map(cardHTML).join("");
 
   const fTrack = document.getElementById("fTrack").value;
@@ -1837,6 +1836,11 @@ async function boot() {
       if (elPts) elPts.textContent = Number(sumPts).toLocaleString("ko-KR") + " P";
       if (elToday) elToday.textContent = `+${fmtMoney(vKrw)} · +${Number(vPts).toLocaleString("ko-KR")} P`;
       if (elLast) elLast.textContent = `최근 업데이트: ${adata.ran_at || '-'}`;
+      // 상단 노란 KPI도 정직한 실측 값으로 동기화
+      const kTot = document.getElementById("kpiTotal");
+      const kVal = document.getElementById("kpiValue");
+      if (kTot) kTot.textContent = fmtMoney(sumWon);
+      if (kVal) kVal.textContent = `+${fmtMoney(vKrw)} · +${Number(vPts).toLocaleString("ko-KR")}P`;
 
       const board = document.getElementById("autoBoardList");
       if (board && resArr.length) {
@@ -1844,9 +1848,26 @@ async function boot() {
           const ok = r.login_ok === true || r.status === "실제적립" || r.status === "출석완료(유지)" || r.status === "자동완료";
           const bg = ok ? "#DCFCE7" : (r.status === "로그인필요" ? "#FFEDD5" : "#FFFFFF");
           const loginBadge = r.login_ok === true ? '<span class="tag auto">🟢 로그인됨</span>' : (r.login_ok === false ? '<span class="tag req">🔴 미로그인</span>' : '');
-          const ptLine = (r.current_point !== null && r.current_point !== undefined)
-            ? `<div style="margin-top:6px;font-weight:900;font-size:13px;color:var(--blue);">💎 보유: ${Number(r.current_point).toLocaleString("ko-KR")}${r.point_unit || 'P'}${r.gained_point > 0 ? ` <span style="color:var(--green);">(+${Number(r.gained_point).toLocaleString("ko-KR")}${r.point_unit || 'P'} 적립!)</span>` : ''}</div>`
+          const unit = r.point_unit || "P";
+          const curPt = r.current_point;
+          const tgtPt = r.target_point;
+          const ptLine = (curPt !== null && curPt !== undefined)
+            ? `<div style="margin-top:6px;font-weight:900;font-size:13px;color:var(--blue);">💎 보유: ${Number(curPt).toLocaleString("ko-KR")}${unit}${r.gained_point > 0 ? ` <span style="color:var(--green);">(+${Number(r.gained_point).toLocaleString("ko-KR")}${unit} 적립!)</span>` : ''}</div>`
             : '';
+          let progLine = '';
+          if (curPt !== null && curPt !== undefined && tgtPt > 0) {
+            const pct = Math.min(100, Math.round((Number(curPt) / Number(tgtPt)) * 100));
+            const rem = Math.max(0, Number(tgtPt) - Number(curPt));
+            const remTxt = rem === 0
+              ? `✅ 목표 달성! 지금 바로 교환/사용 가능`
+              : `🎯 ${r.target_label || '교환'}까지 <b>${rem.toLocaleString("ko-KR")}${unit}</b> 남음 (${pct}%)`;
+            progLine = `<div style="margin-top:6px;">
+              <div style="font-size:11px;font-weight:800;color:#1E3A8A;margin-bottom:3px;">${remTxt}</div>
+              <div style="width:100%;height:8px;background:#E2E8F0;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden;">
+                <div style="width:${Math.max(pct, 3)}%;height:100%;background:${pct>=100?'var(--green)':'var(--blue)'};"></div>
+              </div>
+            </div>`;
+          }
           const usageLine = r.usage_guide ? `<div style="margin-top:5px;padding:5px 7px;background:#FEF9C3;border:1.5px solid var(--ink);border-radius:7px;font-size:11px;font-weight:700;color:#141414;">🛒 사용처: ${r.usage_guide}</div>` : '';
           return `<div style="background:${bg};border:2px solid var(--ink);border-radius:10px;padding:10px 11px;">
             <div style="display:flex;justify-content:space-between;align-items:center;gap:6px;font-weight:900;flex-wrap:wrap;">
@@ -1854,6 +1875,7 @@ async function boot() {
               <div style="display:flex;gap:4px;">${loginBadge}<span class="tag">${r.status}</span></div>
             </div>
             ${ptLine}
+            ${progLine}
             <div style="color:var(--muted);margin-top:4px;word-break:keep-all;">🕒 ${r.time||''} · ${r.detail||''}</div>
             ${usageLine}
           </div>`;
