@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15 08:31:25",
+  "updated_at": "2026-12-15 09:55:02",
   "profile": {
     "carrier": "SKT",
     "finance": [
@@ -23,8 +23,8 @@
     "[성공] 이벤트하우스 → 신규 0건 누적",
     "[성공] 줍줍 → 신규 0건 누적",
     "[중단] 모아픽 HTTP 403 (차단 방지 즉시 스킵)",
-    "[성공] 이벤트코리아 → 신규 0건 누적",
-    "[성공] 래플판 → 신규 0건 누적"
+    "[성공] 이벤트코리아 → 신규 1건 누적",
+    "[성공] 래플판 → 신규 1건 누적"
   ],
   "items": [
     {
@@ -967,6 +967,48 @@
       "guide_type": "walk_app",
       "url": "",
       "note": "평소엔 스킵, 출국 2주 전 집중 공략"
+    },
+    {
+      "id": "live_1797296099_1",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "실시간(이벤트코리아)",
+      "name": "광고 [전남광] 전남광주경제자유구역청 링크드인 팔로우 이벤트 인증샷 오늘마감 이벤트 보기",
+      "method": "허브 상세 → AI 직통 추적",
+      "reward": "경품/기프티콘(상세확인)",
+      "cycle": "신규수집",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "is_direct": false,
+      "signup": "owned",
+      "est_min": 2,
+      "est_krw": 500,
+      "est_label": "SNS 추첨 기대값 약 500원",
+      "guide_type": "sns_comment",
+      "is_new": true,
+      "url": "https://www.events.kr/ad_click.php?id=22",
+      "note": "12/15 09:54 3시간 자동 누적"
+    },
+    {
+      "id": "live_1797296102_2",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "실시간(래플판)",
+      "name": "[네이버페이 6천원] 디지털굿즈 사용후기 남기고 포인트 받아가세요",
+      "method": "허브 상세 → AI 직통 추적",
+      "reward": "경품/기프티콘(상세확인)",
+      "cycle": "신규수집",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "is_direct": false,
+      "signup": "none",
+      "est_min": 2,
+      "est_krw": 400,
+      "est_label": "무료 추첨 기대값 약 400원",
+      "guide_type": "hub_raffle",
+      "is_new": true,
+      "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31446",
+      "note": "12/15 09:54 3시간 자동 누적"
     },
     {
       "id": "live_1797285289_1",
