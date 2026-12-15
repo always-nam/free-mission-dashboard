@@ -552,6 +552,42 @@
     </div>
   </section>
 
+  <!-- 💰 나의 실측 포인트 금고 & 자동 실행 현황판 (최상단 1순위 · 로그인/미스 즉시 확인) -->
+  <section class="box" style="background:#ECFDF5;">
+    <div class="box-head">
+      <h2 class="box-title">💰 나의 실측 포인트 금고 &amp; 자동 실행 현황판 <span class="tag auto">08~22시 랜덤 활동</span></h2>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <span class="tag auto" id="autoKpiBadge">실측 기록 불러오는 중...</span>
+        <button class="cbtn sm green" onclick="run9222AttendanceNow()">⚡ 지금 바로 실측·적립 돌리기</button>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-bottom:12px;">
+      <div style="background:#FFFFFF;border:2px solid var(--ink);border-radius:10px;padding:10px 12px;">
+        <div style="font-size:11px;font-weight:800;color:var(--muted);">💵 실측 보유 현금성 (원)</div>
+        <div style="font-size:19px;font-weight:900;color:var(--blue);margin-top:2px;" id="vaultWon">0원</div>
+        <div style="font-size:11px;font-weight:700;color:var(--muted);">네이버페이 등 즉시 결제</div>
+      </div>
+      <div style="background:#FFFFFF;border:2px solid var(--ink);border-radius:10px;padding:10px 12px;">
+        <div style="font-size:11px;font-weight:800;color:var(--muted);">💎 실측 보유 포인트 (P)</div>
+        <div style="font-size:19px;font-weight:900;color:var(--ink);margin-top:2px;" id="vaultPts">0 P</div>
+        <div style="font-size:11px;font-weight:700;color:var(--muted);">이토랜드·설문·커뮤니티</div>
+      </div>
+      <div style="background:#FEF9C3;border:2px solid var(--ink);border-radius:10px;padding:10px 12px;">
+        <div style="font-size:11px;font-weight:800;color:#9A3412;">📈 오늘 실측 적립 (진짜 증가)</div>
+        <div style="font-size:18px;font-weight:900;color:var(--green);margin-top:2px;" id="vaultToday">+0원 · +0 P</div>
+        <div style="font-size:11px;font-weight:700;color:#9A3412;" id="vaultLastRun">최근 실행 확인 중...</div>
+      </div>
+      <div style="background:#EFF6FF;border:2px solid var(--ink);border-radius:10px;padding:10px 12px;">
+        <div style="font-size:11px;font-weight:800;color:#1E40AF;">🎯 전체 응모 시 기대수익 · 시간</div>
+        <div style="font-size:16px;font-weight:900;color:#1E3A8A;margin-top:2px;" id="vaultTotalSummary">계산 중...</div>
+        <div style="font-size:11px;font-weight:700;color:#1E40AF;" id="vaultAutoEst">자동 4곳: 본인 0분 · 무인 적립 중</div>
+      </div>
+    </div>
+    <div id="autoBoardList" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;font-size:12px;">
+      <div style="color:var(--muted);font-weight:700;">자동 실행 기록을 불러오는 중...</div>
+    </div>
+  </section>
+
   <!-- 내 상황 맞춤 프로필 (나한테 맞는 것만 추천!) -->
   <section class="profile-box">
     <div class="box-head" style="margin-bottom:8px;">
@@ -647,43 +683,6 @@
     <div class="prep-grid" id="prepGrid"></div>
   </section>
 
-  <!-- 💰 나의 실측 포인트 금고 & 자동 실행 현황판 (5시간 랜덤 주기) -->
-  <section class="box" style="background:#ECFDF5;">
-    <div class="box-head">
-      <h2 class="box-title">💰 나의 실측 포인트 금고 &amp; 자동 실행 현황판 <span class="tag auto">08~22시 랜덤 활동</span></h2>
-      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-        <span class="tag auto" id="autoKpiBadge">실측 기록 불러오는 중...</span>
-        <button class="cbtn sm green" onclick="run9222AttendanceNow()">⚡ 지금 바로 실측·적립 돌리기</button>
-      </div>
-    </div>
-    <!-- 모으는 재미 3칸 요약 금고 -->
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin-bottom:12px;">
-      <div style="background:#FFFFFF;border:2px solid var(--ink);border-radius:10px;padding:10px 12px;">
-        <div style="font-size:11px;font-weight:800;color:var(--muted);">💵 실측 보유 현금성 (원)</div>
-        <div style="font-size:19px;font-weight:900;color:var(--blue);margin-top:2px;" id="vaultWon">0원</div>
-        <div style="font-size:11px;font-weight:700;color:var(--muted);">네이버페이 등 즉시 결제</div>
-      </div>
-      <div style="background:#FFFFFF;border:2px solid var(--ink);border-radius:10px;padding:10px 12px;">
-        <div style="font-size:11px;font-weight:800;color:var(--muted);">💎 실측 보유 포인트 (P)</div>
-        <div style="font-size:19px;font-weight:900;color:var(--ink);margin-top:2px;" id="vaultPts">0 P</div>
-        <div style="font-size:11px;font-weight:700;color:var(--muted);">이토랜드·설문·커뮤니티</div>
-      </div>
-      <div style="background:#FEF9C3;border:2px solid var(--ink);border-radius:10px;padding:10px 12px;">
-        <div style="font-size:11px;font-weight:800;color:#9A3412;">📈 오늘 실측 적립 (진짜 증가)</div>
-        <div style="font-size:18px;font-weight:900;color:var(--green);margin-top:2px;" id="vaultToday">+0원 · +0 P</div>
-        <div style="font-size:11px;font-weight:700;color:#9A3412;" id="vaultLastRun">최근 실행 확인 중...</div>
-      </div>
-      <div style="background:#EFF6FF;border:2px solid var(--ink);border-radius:10px;padding:10px 12px;">
-        <div style="font-size:11px;font-weight:800;color:#1E40AF;">⏱ 전체 토탈 소요시간 · 기대수익</div>
-        <div style="font-size:16px;font-weight:900;color:#1E3A8A;margin-top:2px;" id="vaultTotalSummary">계산 중...</div>
-        <div style="font-size:11px;font-weight:700;color:#1E40AF;" id="vaultAutoEst">자동 4곳: 본인 0분 · 무인 적립 중</div>
-      </div>
-    </div>
-    <div id="autoBoardList" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;font-size:12px;">
-      <div style="color:var(--muted);font-weight:700;">자동 실행 기록을 불러오는 중...</div>
-    </div>
-  </section>
-
   <!-- 지금 바로 할 오늘의 최우선 미션 -->
   <section class="box">
     <div class="box-head">
@@ -693,7 +692,7 @@
     <div class="filter-bar" style="margin-bottom:12px;">
       <button class="cbtn sm green" onclick="run9222AttendanceNow()">🤖 크롬 9222 출석 한 번에 돌리기</button>
       <button class="cbtn sm yellow" onclick="quickFilter('attend')">📅 출석체크만 보기</button>
-      <button class="cbtn sm yellow" onclick="quickFilter('comment')">💬 단순 댓글·SNS 경품</button>
+      <button class="cbtn sm yellow" onclick="quickFilter('comment')" id="btnCommentFilter">💬 댓글·좋아요·SNS 경품</button>
       <button class="cbtn sm yellow" onclick="quickFilter('contest')">📝 5분 공모전(상세직통)</button>
       <button class="cbtn sm" onclick="quickFilter('hub')">📂 체험단·포털 모음</button>
     </div>
@@ -1741,11 +1740,15 @@ function render() {
   // 전체 토탈(맞춤 미완료 전체) 실제 소요시간 & 예상 기대수익 계산
   const allUndone = visibleItems.filter(x => !doneMap[x.id] && !x.is_hub);
   const totMin = allUndone.reduce((s, x) => s + (Number(x.est_min) || 0), 0);
+  const totKrw = allUndone.reduce((s, x) => s + (Number(x.est_krw) || 0), 0);
   const totTimeStr = totMin >= 60 ? `${Math.floor(totMin/60)}시간 ${totMin%60}분` : `${totMin}분`;
   const vTotEl = document.getElementById("vaultTotalSummary");
-  if (vTotEl) vTotEl.textContent = `자동 0분 · 수동 TOP5 ${top5Min}분`;
+  if (vTotEl) vTotEl.textContent = `${fmtMoney(totKrw)} · 총 ${totTimeStr}`;
   const vAutoEl = document.getElementById("vaultAutoEst");
-  if (vAutoEl) vAutoEl.textContent = `전체 수집 ${allUndone.length}건(전부 시 ${totTimeStr}) · 필요한 것만 골라 참여!`;
+  if (vAutoEl) vAutoEl.textContent = `전체 미완료 ${allUndone.length}건 응모 시 (추천 TOP5 ${top5Min}분 · 자동출석 0분)`;
+  const cmtCnt = allUndone.filter(it => it.guide_type === "sns_comment" || /댓글|인스타|좋아요|팔로우|SNS/.test(it.name)).length;
+  const cmtBtn = document.getElementById("btnCommentFilter");
+  if (cmtBtn) cmtBtn.textContent = `💬 댓글·좋아요·SNS (${cmtCnt}건)`;
 
   document.getElementById("todayMeta").textContent = `추천 TOP 5 약 ${top5Min}분 · 전체 미완료 ${todayRemain.length}건`;
   document.getElementById("todayList").innerHTML = todayAll.slice(0, 12).map(cardHTML).join("");
