@@ -2384,6 +2384,7 @@ function renderUrgentAlerts(list) {
     const isCrit = a.priority === 1;
     const bg = isCrit ? "#FFFFFF" : "#FFFBEB";
     const openBtn = a.url ? `<a class="cbtn sm red" href="${a.url}" target="_blank" rel="noopener" style="text-decoration:none;">🔗 바로 확인 ↗</a>` : "";
+    const login9222Btn = (a.category === "login_lost" && a.url) ? `<button class="cbtn sm blue" onclick="open9222Login('${a.url.replace(/'/g, "\\'")}')">🔑 9222 로그인창 열기</button>` : "";
     return `<div style="background:${bg};border:2px solid #141414;border-radius:10px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
       <div style="flex:1;min-width:220px;">
         <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:3px;">
@@ -2393,12 +2394,29 @@ function renderUrgentAlerts(list) {
         </div>
         <div style="font-size:12px;color:#334155;white-space:pre-line;line-height:1.45;">${a.body || ''}</div>
       </div>
-      <div style="display:flex;gap:6px;align-items:center;flex-shrink:0;">
+      <div style="display:flex;gap:6px;align-items:center;flex-shrink:0;flex-wrap:wrap;">
+        ${login9222Btn}
         ${openBtn}
         <button class="cbtn sm" onclick="dismissUrgent('${key}')">✓ 확인</button>
       </div>
     </div>`;
   }).join("");
+}
+async function open9222Login(url) {
+  try {
+    const r = await fetch("http://127.0.0.1:8777/api/open-login", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ url })
+    });
+    const d = await r.json();
+    if (d.ok) {
+      showToast("🔑 PC 크롬 9222에 로그인 창을 띄웠습니다! 원격 화면에서 원터치 로그인해 주세요.");
+      return;
+    }
+  } catch {}
+  showToast("📱 모바일에서는 Chrome 원격 데스크톱으로 PC 화면에 접속해 로그인해 주세요 (모바일 브라우저 로그인은 PC 9222와 별개입니다).");
+  window.open(url, "_blank", "noopener");
 }
 function dismissUrgent(key) {
   urgentDismissed[key] = true;
