@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17 13:56:00",
+  "updated_at": "2026-12-17 14:49:41",
   "days": [
     {
       "date": "2026-12-14",
@@ -27,10 +27,10 @@
     },
     {
       "date": "2026-12-17",
-      "won_gain": 30,
+      "won_gain": 60,
       "pts_gain": 2020,
-      "naverpay_bal": 6867,
-      "total_pts_bal": 89482,
+      "naverpay_bal": 6897,
+      "total_pts_bal": 89042,
       "note": "네이버페이 +30원 · 이토랜드 +2,000P · 퀘이사존 +10P · 키위 +10P"
     }
   ]
