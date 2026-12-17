@@ -10,9 +10,9 @@
       "method": "네이버폼 제출 완료 (정답 1, 54p)",
       "check_url": "https://www.instagram.com/historyseoul/",
       "note": "인스타그램(@historyseoul) 당첨자 발표 확인",
-      "ai_checked_at": "12/17 12:18",
+      "ai_checked_at": "12/17 17:44",
       "ai_check_status": "미게시(재확인예정)",
-      "ai_check_detail": "아직 당첨자 발표 글이 올라오지 않음 · 다음 오전/오후 주기 자동 재확인 (12/17 12:18 확인)"
+      "ai_check_detail": "아직 당첨자 발표 글이 올라오지 않음 · 다음 오전/오후 주기 자동 재확인 (12/17 17:44 확인)"
     },
     {
       "id": "app_kangwon_klacc_1215",
@@ -25,5 +25,5 @@
       "note": "인스타그램(@kangwonland_klacc) 당첨자 발표 확인"
     }
   ],
-  "last_winner_check": "2026-12-17 12:18:03"
+  "last_winner_check": "2026-12-17 17:44:31"
 }
