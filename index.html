@@ -584,6 +584,14 @@
         <div style="font-size:11px;font-weight:700;color:#1E40AF;" id="vaultAutoEst">자동 4곳: 본인 0분 · 무인 적립 중</div>
       </div>
     </div>
+    <!-- 📊 최근 7일 일별 실측 적립 추이 (하루에 얼마씩 모이나?) -->
+    <div style="background:#FFFFFF;border:2px solid var(--ink);border-radius:10px;padding:10px 12px;margin-bottom:12px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px;">
+        <div style="font-size:13px;font-weight:900;">📊 최근 7일 일별 실측 적립 추이 (하루에 얼마씩 모이나?)</div>
+        <div style="font-size:11.5px;font-weight:800;color:var(--blue);" id="weeklySummary">집계 중...</div>
+      </div>
+      <div id="weeklyChart" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:6px;"></div>
+    </div>
     <div id="autoBoardList" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:8px;font-size:12px;">
       <div style="color:var(--muted);font-weight:700;">자동 실행 기록을 불러오는 중...</div>
     </div>
@@ -2230,6 +2238,39 @@ async function boot() {
         }).join("");
       }
       logs.push("\n【크롬 9222 백그라운드 출석 로그】\n" + (adata.results || []).map(r => `- [${r.time||''}] ${r.name}: [${r.status}] ${r.detail}`).join("\n"));
+    }
+  } catch {}
+  try {
+    const hres = await fetch("./daily_history.json?t=" + Date.now());
+    if (hres.ok) {
+      const hdata = await hres.json();
+      const days = (hdata.days || []).slice(-7);
+      const sumW = days.reduce((s, d) => s + (Number(d.won_gain) || 0), 0);
+      const sumP = days.reduce((s, d) => s + (Number(d.pts_gain) || 0), 0);
+      const avgW = days.length ? Math.round(sumW / days.length) : 0;
+      const avgP = days.length ? Math.round(sumP / days.length) : 0;
+      const wSum = document.getElementById("weeklySummary");
+      if (wSum) wSum.textContent = `최근 ${days.length}일 합계 +${fmtMoney(sumW)} · +${sumP.toLocaleString("ko-KR")} P (일평균 +${fmtMoney(avgW)} · +${avgP.toLocaleString("ko-KR")} P)`;
+      const maxP = Math.max(1000, ...days.map(d => Number(d.pts_gain) || 0));
+      const wBox = document.getElementById("weeklyChart");
+      if (wBox && days.length) {
+        wBox.innerHTML = days.map((d, idx) => {
+          const isToday = idx === days.length - 1;
+          const pct = Math.min(100, Math.max(8, Math.round(((Number(d.pts_gain) || 0) / maxP) * 100)));
+          const md = String(d.date || "").slice(5);
+          return `<div style="background:${isToday?'#FEF9C3':'#F8FAFC'};border:1.5px solid var(--ink);border-radius:8px;padding:7px 8px;">
+            <div style="display:flex;justify-content:space-between;font-size:11px;font-weight:900;">
+              <span>${md}${isToday?' (오늘)':''}</span>
+              <span style="color:var(--blue);">+${fmtMoney(d.won_gain||0)}</span>
+            </div>
+            <div style="font-size:12px;font-weight:900;color:var(--green);margin-top:2px;">+${Number(d.pts_gain||0).toLocaleString("ko-KR")} P</div>
+            <div style="width:100%;height:6px;background:#E2E8F0;border-radius:999px;overflow:hidden;margin-top:4px;">
+              <div style="width:${pct}%;height:100%;background:var(--green);"></div>
+            </div>
+            <div style="font-size:10px;color:var(--muted);margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;" title="${d.note||''}">잔액 ${fmtMoney(d.naverpay_bal||0)}</div>
+          </div>`;
+        }).join("");
+      }
     }
   } catch {}
   try {
