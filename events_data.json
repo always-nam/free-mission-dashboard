@@ -70,7 +70,7 @@
       "track": "트랙1: 현금화·금융",
       "cat": "여론조사(현금)",
       "name": "한국리서치 마스터샘플 (카톡 고단가 설문·화상 좌담회)",
-      "method": "패널 전용 사이트(ms.hrcglobal.com) 가입 후 카톡 알림톡 응답",
+      "method": "패널 전용 사이트(hrc-ms.com) 가입 후 카톡 알림톡 응답",
       "reward": "100% 현금 계좌입금",
       "cycle": "수시",
       "auto_mode": "semi_auto",
@@ -80,7 +80,7 @@
       "est_krw": 5000,
       "est_label": "건당 1,500~5,000원 / 화상좌담회 5만+",
       "guide_type": "survey",
-      "url": "https://ms.hrcglobal.com/",
+      "url": "https://www.hrc-ms.com/",
       "note": "공신력 최상 · 패널 전용 마스터샘플 직통 주소"
     },
     {
