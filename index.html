@@ -588,6 +588,27 @@
     </div>
   </section>
 
+  <!-- 🏆 나의 응모 내역 & 당첨 발표 확인 (발표일 D-DAY 자동 알림 + 옆칸 당첨 여부 기록!) -->
+  <section class="box" style="background:#FFF7ED;">
+    <div class="box-head">
+      <h2 class="box-title">🏆 나의 응모 내역 &amp; 당첨 발표 확인 <span class="tag new" id="winAlertBadge" style="display:none;">🔔 오늘 발표 확인!</span></h2>
+      <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+        <span style="font-size:12px;font-weight:800;color:var(--orange);" id="appliedSummary">응모 0건</span>
+        <button class="cbtn sm yellow" onclick="toggleAddApplied()">+ 응모 내역 추가</button>
+      </div>
+    </div>
+    <div id="addAppliedPanel" class="add-panel">
+      <input type="text" id="apName" placeholder="응모한 이벤트명" />
+      <input type="text" id="apReward" placeholder="경품 (예: 네이버페이 1만원)" />
+      <input type="text" id="apAnnounce" placeholder="발표일 (예: 2026-12-20)" />
+      <input type="text" id="apUrl" placeholder="발표 확인 링크(인스타/공지 URL)" />
+      <button class="cbtn green" onclick="addAppliedCustom()">응모 기록 저장</button>
+    </div>
+    <div id="appliedList" style="display:flex;flex-direction:column;gap:8px;">
+      <div style="font-size:12px;color:var(--muted);font-weight:700;">응모 내역을 불러오는 중...</div>
+    </div>
+  </section>
+
   <!-- 내 상황 맞춤 프로필 (나한테 맞는 것만 추천!) -->
   <section class="profile-box">
     <div class="box-head" style="margin-bottom:8px;">
@@ -945,7 +966,121 @@ const LS_CUSTOM = "nam_mission_custom_v3";
 const LS_AUTH = "nam_mission_auth_v3";
 const LS_PROF = "nam_mission_prof_v3";
 const LS_AUTOFORM = "nam_mission_autoform_v3";
+const LS_APPLIED_STATE = "nam_mission_applied_state_v1";
+const LS_APPLIED_CUSTOM = "nam_mission_applied_custom_v1";
 const PIN_CODE = "1225";
+
+let serverApplied = [];
+let customApplied = JSON.parse(localStorage.getItem(LS_APPLIED_CUSTOM) || "[]");
+let appliedState = JSON.parse(localStorage.getItem(LS_APPLIED_STATE) || "{}"); // {id: {result: 'wait'|'win'|'lose', won: 0}}
+
+function allApplied() { return [...customApplied, ...serverApplied]; }
+function toggleAddApplied() { document.getElementById("addAppliedPanel").classList.toggle("open"); }
+function addAppliedCustom() {
+  const name = (document.getElementById("apName").value || "").trim();
+  if (!name) return alert("응모한 이벤트명을 입력해 주세요.");
+  const today = new Date().toISOString().slice(0, 10);
+  customApplied.unshift({
+    id: "app_custom_" + Date.now(),
+    name,
+    applied_date: today,
+    announce_date: (document.getElementById("apAnnounce").value || "").trim() || today,
+    reward: (document.getElementById("apReward").value || "").trim() || "경품",
+    method: "직접 응모 기록",
+    check_url: (document.getElementById("apUrl").value || "").trim(),
+    note: ""
+  });
+  localStorage.setItem(LS_APPLIED_CUSTOM, JSON.stringify(customApplied));
+  ["apName","apReward","apAnnounce","apUrl"].forEach(id => document.getElementById(id).value = "");
+  document.getElementById("addAppliedPanel").classList.remove("open");
+  renderApplied();
+  render();
+  showToast("🏆 응모 내역이 등록되었습니다! 발표일에 알림 배지가 뜹니다.");
+}
+function setAppliedResult(id, res) {
+  const cur = appliedState[id] || { result: "wait", won: 0 };
+  cur.result = res;
+  if (res === "win") {
+    const val = prompt("🎉 축하합니다! 실제 당첨 금액(원)을 숫자로 입력해 주세요 (예: 30000):", cur.won || "");
+    if (val !== null) cur.won = Number(String(val).replace(/[^0-9]/g, "")) || 0;
+  } else if (res === "lose") {
+    cur.won = 0;
+  }
+  appliedState[id] = cur;
+  localStorage.setItem(LS_APPLIED_STATE, JSON.stringify(appliedState));
+  renderApplied();
+  render();
+}
+function renderApplied() {
+  const list = allApplied();
+  const box = document.getElementById("appliedList");
+  const sumEl = document.getElementById("appliedSummary");
+  const alertEl = document.getElementById("winAlertBadge");
+  if (!box) return;
+
+  const now = new Date();
+  const todayMid = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+  let dueCount = 0;
+  let winCnt = 0;
+
+  // 발표일 임박/도래 미확인 건이 최상단에 오도록 정렬
+  const sorted = [...list].sort((a, b) => {
+    const sa = (appliedState[a.id] || {}).result || "wait";
+    const sb = (appliedState[b.id] || {}).result || "wait";
+    if ((sa === "wait") !== (sb === "wait")) return sa === "wait" ? -1 : 1;
+    return String(a.announce_date || "9999").localeCompare(String(b.announce_date || "9999"));
+  });
+
+  box.innerHTML = sorted.length ? sorted.map(it => {
+    const st = appliedState[it.id] || { result: "wait", won: 0 };
+    if (st.result === "win") winCnt++;
+    let dBadge = `<span class="tag">발표 ${it.announce_date || '미정'}</span>`;
+    let isDue = false;
+    if (it.announce_date && /^\d{4}-\d{2}-\d{2}$/.test(it.announce_date)) {
+      const [yy, mm, dd] = it.announce_date.split("-").map(Number);
+      const diff = Math.round((new Date(yy, mm - 1, dd).getTime() - todayMid) / 86400000);
+      if (st.result === "wait") {
+        if (diff === 0) {
+          isDue = true; dueCount++;
+          dBadge = `<span class="tag new">🔔 오늘 발표! 당첨 확인하세요</span>`;
+        } else if (diff < 0) {
+          isDue = true; dueCount++;
+          dBadge = `<span class="tag new">🔔 발표 ${Math.abs(diff)}일 지남 · 확인 필요!</span>`;
+        } else {
+          dBadge = `<span class="tag owned">⏳ 발표 D-${diff} (${it.announce_date})</span>`;
+        }
+      } else if (st.result === "win") {
+        dBadge = `<span class="tag auto">🎉 당첨 확정! ${st.won ? '+' + fmtMoney(st.won) : ''}</span>`;
+      } else {
+        dBadge = `<span class="tag">😢 미당첨 (${it.announce_date})</span>`;
+      }
+    }
+    const cardBg = st.result === "win" ? "#DCFCE7" : (isDue ? "#FEF2F2" : "#FFFFFF");
+    const borderCol = isDue ? "#DC2626" : "var(--ink)";
+    return `<div style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:11px 12px;background:${cardBg};border:2px solid ${borderCol};border-radius:11px;">
+      <div style="min-width:0;">
+        <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:4px;">
+          ${dBadge}
+          <span class="tag">응모 ${it.applied_date || '-'}</span>
+        </div>
+        <div style="font-size:14px;font-weight:900;word-break:keep-all;">${it.name}</div>
+        <div style="font-size:12px;color:var(--muted);margin-top:3px;">🎁 ${it.reward} · ${it.method || ''}</div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:5px;justify-content:flex-end;align-items:center;">
+        ${it.check_url ? `<a class="cbtn sm blue" href="${it.check_url}" target="_blank" rel="noopener">🔍 발표 확인 ↗</a>` : ''}
+        <button class="cbtn sm ${st.result==='wait'?'active':''}" onclick="setAppliedResult('${it.id}','wait')">대기</button>
+        <button class="cbtn sm ${st.result==='win'?'green':''}" onclick="setAppliedResult('${it.id}','win')">🎉 당첨</button>
+        <button class="cbtn sm ${st.result==='lose'?'active':''}" onclick="setAppliedResult('${it.id}','lose')">미당첨</button>
+      </div>
+    </div>`;
+  }).join("") : '<div style="font-size:12px;color:var(--muted);font-weight:700;">아직 등록된 응모 내역이 없습니다.</div>';
+
+  if (sumEl) sumEl.textContent = `총 응모 ${list.length}건 · 발표확인 필요 ${dueCount}건 · 당첨 ${winCnt}건`;
+  if (alertEl) {
+    alertEl.style.display = dueCount > 0 ? "inline-block" : "none";
+    alertEl.textContent = `🔔 발표 확인 ${dueCount}건!`;
+  }
+}
 
 let autoForm = JSON.parse(localStorage.getItem(LS_AUTOFORM) || "null") || {
   name: "", gender: "", age: "", age_group: "", job: "", annual_income: "",
@@ -1717,7 +1852,9 @@ function render() {
   const webCnt = visibleItems.filter(x => x.platform === "웹(PC)").length;
   const mobCnt = visibleItems.filter(x => x.platform === "모바일(앱)").length;
   const doneCnt = rawItems.filter(x => doneMap[x.id]).length;
-  const totalWon = Object.values(memoMap).reduce((s, m) => s + (Number(m.won)||0), 0);
+  const totalWonMemo = Object.values(memoMap).reduce((s, m) => s + (Number(m.won)||0), 0);
+  const totalWonApplied = Object.values(appliedState).reduce((s, a) => s + (a.result === "win" ? (Number(a.won)||0) : 0), 0);
+  const totalWon = totalWonMemo + totalWonApplied;
 
   const pinnedAll = rawItems.filter(x => x.pinned_repeat);
   const pinnedMeta = document.getElementById("pinnedMeta");
@@ -1887,6 +2024,14 @@ async function boot() {
       logs.push("\n【크롬 9222 백그라운드 출석 로그】\n" + (adata.results || []).map(r => `- [${r.time||''}] ${r.name}: [${r.status}] ${r.detail}`).join("\n"));
     }
   } catch {}
+  try {
+    const apres = await fetch("./applied_events.json?t=" + Date.now());
+    if (apres.ok) {
+      const apdata = await apres.json();
+      serverApplied = apdata.items || [];
+    }
+  } catch {}
+  renderApplied();
   document.getElementById("logBox").textContent = logs.join("\n") || "로그 없음";
   render();
 }
