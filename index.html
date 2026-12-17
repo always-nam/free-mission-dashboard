@@ -522,6 +522,7 @@
         <div class="hero-sub">최신 갱신: <span id="updatedAt">불러오는 중...</span> · SKT / 현대·신한·삼성·IBK·케이뱅크·토스·카카오페이 / 블로그·인스타</div>
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="cbtn sm blue" onclick="openLiveVoiceModal()">🎙️ 네온 라이브 음성</button>
         <button class="cbtn sm green" onclick="openIdeaStudio('')">✨ AI 아이디어 초안 뽑기</button>
         <button class="cbtn sm" onclick="resetToday()">오늘 체크 초기화</button>
         <button class="cbtn sm" onclick="exportCSV()">엑셀(CSV) 저장</button>
@@ -1812,7 +1813,213 @@ function openGuide(id) {
   `;
   document.getElementById("modalBg").classList.add("open");
 }
-function closeModal() { document.getElementById("modalBg").classList.remove("open"); }
+function closeModal() {
+  stopLiveVoice();
+  document.getElementById("modalBg").classList.remove("open");
+}
+
+/* ===== 🎙️ 네온 라이브 음성 (Gemini 4 Live · 독립 WebSocket 세션) ===== */
+let liveWs = null;
+let liveStream = null;
+let liveAudioCtx = null;
+let livePlayCtx = null;
+let liveProc = null;
+let liveNextPlayTime = 0;
+let liveActiveSources = [];
+
+function buildLiveSystemPrompt() {
+  const won = document.getElementById("vaultWon")?.textContent || "0원";
+  const pts = document.getElementById("vaultPts")?.textContent || "0 P";
+  const today = document.getElementById("vaultToday")?.textContent || "+0원 · +0 P";
+  const applied = allApplied().map(x => `${x.name} (발표일: ${x.announce_date}, 경품: ${x.reward})`).join(" / ");
+  const boardTxt = document.getElementById("autoBoardList")?.innerText?.slice(0, 700) || "";
+  return `너는 남대표님 전담 AI 비서 '네온'이다. 한국어 존댓말로 핵심만 간결하고 자연스럽게 음성으로 답변해라.
+[오늘 대시보드 실시간 현황]
+- 실측 보유 현금성(네이버페이 등): ${won}
+- 실측 보유 포인트(이토랜드·퀘이사존 등): ${pts}
+- 오늘 실측 적립: ${today}
+- 응모 및 당첨 발표 대기 목록: ${applied || "없음"}
+- 사이트별 최신 상태: ${boardTxt}
+남대표님이 포인트, 로그인 상태, 당첨 발표일, 오늘 할 만한 이벤트를 물으면 위 최신 수치를 근거로 정확히 브리핑해라.`;
+}
+
+function openLiveVoiceModal() {
+  activeModalId = null;
+  document.getElementById("mTitle").textContent = "🎙️ 네온 라이브 음성 (Gemini 4 Live)";
+  document.getElementById("mBody").innerHTML = `
+    <div class="guide-block" style="background:#EFF6FF;">
+      <h4>⚡ 독립 실시간 음성 세션 (Antigravity 대화방 컨텍스트 소모 0!)</h4>
+      <div style="font-size:12px;color:#1E3A8A;line-height:1.5;">
+        최신 <b>Gemini 4 Live</b> 모델과 초저지연 양방향 음성 대화를 합니다. 오늘 실측 포인트·당첨 발표·미로그인 현황이 자동 연동되어 있습니다.
+      </div>
+      <div id="liveStatus" style="margin-top:8px;padding:8px 10px;background:#fff;border:2px solid var(--ink);border-radius:8px;font-weight:900;font-size:13px;">
+        ⚪ 대기 중 — 아래 [통화 시작] 버튼을 누르고 말씀해 주세요.
+      </div>
+      <div style="display:flex;gap:8px;margin-top:10px;">
+        <button class="cbtn green" style="flex:1;" id="btnLiveStart" onclick="startLiveVoice()">📞 음성 통화 시작</button>
+        <button class="cbtn" style="flex:1;background:#FEE2E2;color:#991B1B;" id="btnLiveStop" onclick="stopLiveVoice()" disabled>📴 통화 종료</button>
+      </div>
+    </div>
+    <div class="guide-block">
+      <h4>💬 조용한 곳에서 텍스트로 질문하고 음성으로 듣기</h4>
+      <div style="display:flex;gap:6px;">
+        <input type="text" id="liveTextIn" placeholder="예: 오늘 포인트 얼마 쌓였고 발표 뭐 있어?" style="flex:1;" onkeydown="if(event.key==='Enter') sendLiveText()" />
+        <button class="cbtn sm blue" onclick="sendLiveText()">전송</button>
+      </div>
+    </div>
+    <div id="liveLog" style="font-size:12px;color:var(--muted);max-height:120px;overflow-y:auto;white-space:pre-line;"></div>
+  `;
+  document.getElementById("modalBg").classList.add("open");
+}
+
+function setLiveStatus(msg) {
+  const el = document.getElementById("liveStatus");
+  if (el) el.textContent = msg;
+}
+function appendLiveLog(line) {
+  const el = document.getElementById("liveLog");
+  if (el) { el.textContent = (el.textContent ? el.textContent + "\n" : "") + line; el.scrollTop = el.scrollHeight; }
+}
+
+function stopLivePlayback() {
+  liveActiveSources.forEach(s => { try { s.stop(); } catch {} });
+  liveActiveSources = [];
+  if (livePlayCtx) liveNextPlayTime = livePlayCtx.currentTime;
+}
+
+function playPcm24k(base64Str) {
+  if (!livePlayCtx) livePlayCtx = new (window.AudioContext || window.webkitAudioContext)({ sampleRate: 24000 });
+  if (livePlayCtx.state === "suspended") livePlayCtx.resume();
+  const bin = atob(base64Str);
+  const len = bin.length;
+  const bytes = new Uint8Array(len);
+  for (let i = 0; i < len; i++) bytes[i] = bin.charCodeAt(i);
+  const int16 = new Int16Array(bytes.buffer);
+  const float32 = new Float32Array(int16.length);
+  for (let i = 0; i < int16.length; i++) float32[i] = int16[i] / 32768;
+  const buf = livePlayCtx.createBuffer(1, float32.length, 24000);
+  buf.getChannelData(0).set(float32);
+  const src = livePlayCtx.createBufferSource();
+  src.buffer = buf;
+  src.connect(livePlayCtx.destination);
+  const startAt = Math.max(livePlayCtx.currentTime, liveNextPlayTime);
+  src.start(startAt);
+  liveNextPlayTime = startAt + buf.duration;
+  liveActiveSources.push(src);
+  src.onended = () => { liveActiveSources = liveActiveSources.filter(x => x !== src); };
+}
+
+function downsampleTo16kPcmBase64(float32, inRate) {
+  const ratio = inRate / 16000;
+  const newLen = Math.floor(float32.length / ratio);
+  const int16 = new Int16Array(newLen);
+  for (let i = 0; i < newLen; i++) {
+    const s = Math.max(-1, Math.min(1, float32[Math.floor(i * ratio)]));
+    int16[i] = s < 0 ? s * 0x8000 : s * 0x7FFF;
+  }
+  const bytes = new Uint8Array(int16.buffer);
+  let bin = "";
+  for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+  return btoa(bin);
+}
+
+async function startLiveVoice() {
+  stopLiveVoice();
+  setLiveStatus("⏳ 임시 보안 토큰 발급 중 (Gemini 4 Live)...");
+  try {
+    const tres = await fetch("/api/live-token", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ systemInstruction: buildLiveSystemPrompt() })
+    });
+    const td = await tres.json();
+    if (!td.ok || !td.token) {
+      setLiveStatus("⚠️ 토큰 발급 실패: " + (td.error || "Vercel 배포 확인 필요"));
+      return;
+    }
+    appendLiveLog(`✅ 연결 모델: ${td.model}`);
+    setLiveStatus("🎙️ 마이크 권한 확인 및 실시간 음성 연결 중...");
+
+    liveStream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
+    liveAudioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    livePlayCtx = new (window.AudioContext || window.webkitAudioContext)({ sampleRate: 24000 });
+    liveNextPlayTime = livePlayCtx.currentTime;
+
+    const wsUrl = "wss://generativelanguage.googleapis.com/ws/google.ai.generativelanguage.v1alpha.GenerativeService.BidiGenerateContentConstrained?access_token=" + encodeURIComponent(td.token);
+    liveWs = new WebSocket(wsUrl);
+
+    liveWs.onopen = () => {
+      liveWs.send(JSON.stringify({ setup: { model: td.model } }));
+    };
+
+    liveWs.onmessage = async (ev) => {
+      try {
+        const txt = ev.data instanceof Blob ? await ev.data.text() : String(ev.data);
+        const msg = JSON.parse(txt);
+        if (msg.setupComplete) {
+          setLiveStatus(`🟢 통화 연결됨 (${td.model.replace("models/", "")}) — 편하게 말씀하세요!`);
+          const bStart = document.getElementById("btnLiveStart");
+          const bStop = document.getElementById("btnLiveStop");
+          if (bStart) bStart.disabled = true;
+          if (bStop) bStop.disabled = false;
+          // 마이크 오디오 스트리밍 시작
+          const src = liveAudioCtx.createMediaStreamSource(liveStream);
+          liveProc = liveAudioCtx.createScriptProcessor(4096, 1, 1);
+          liveProc.onaudioprocess = (e) => {
+            if (!liveWs || liveWs.readyState !== 1) return;
+            const b64 = downsampleTo16kPcmBase64(e.inputBuffer.getChannelData(0), liveAudioCtx.sampleRate);
+            liveWs.send(JSON.stringify({ realtimeInput: { mediaChunks: [{ mimeType: "audio/pcm;rate=16000", data: b64 }] } }));
+          };
+          src.connect(liveProc);
+          liveProc.connect(liveAudioCtx.destination);
+        }
+        if (msg.serverContent?.interrupted) {
+          stopLivePlayback();
+        }
+        const parts = msg.serverContent?.modelTurn?.parts || [];
+        for (const pt of parts) {
+          if (pt.inlineData?.data && (pt.inlineData.mimeType || "").includes("audio/pcm")) {
+            playPcm24k(pt.inlineData.data);
+          }
+          if (pt.text) appendLiveLog("🧠 네온: " + pt.text);
+        }
+      } catch {}
+    };
+
+    liveWs.onerror = () => setLiveStatus("⚠️ 음성 연결 오류가 발생했습니다. 다시 시도해 주세요.");
+    liveWs.onclose = (e) => {
+      setLiveStatus(`⚪ 통화 종료됨 (코드 ${e.code})`);
+      stopLiveVoice(true);
+    };
+  } catch (e) {
+    setLiveStatus("⚠️ 마이크 권한 또는 연결 오류: " + String(e.message || e));
+    stopLiveVoice(true);
+  }
+}
+
+function sendLiveText() {
+  const inp = document.getElementById("liveTextIn");
+  const txt = (inp?.value || "").trim();
+  if (!txt) return;
+  if (!liveWs || liveWs.readyState !== 1) return alert("먼저 [📞 음성 통화 시작] 버튼을 눌러 연결해 주세요!");
+  liveWs.send(JSON.stringify({ clientContent: { turns: [{ role: "user", parts: [{ text: txt }] }], turnComplete: true } }));
+  appendLiveLog("👤 남대표님: " + txt);
+  inp.value = "";
+}
+
+function stopLiveVoice(keepStatus = false) {
+  stopLivePlayback();
+  if (liveProc) { try { liveProc.disconnect(); } catch {} liveProc = null; }
+  if (liveStream) { liveStream.getTracks().forEach(t => t.stop()); liveStream = null; }
+  if (liveAudioCtx) { try { liveAudioCtx.close(); } catch {} liveAudioCtx = null; }
+  if (livePlayCtx) { try { livePlayCtx.close(); } catch {} livePlayCtx = null; }
+  if (liveWs) { try { liveWs.close(); } catch {} liveWs = null; }
+  const bStart = document.getElementById("btnLiveStart");
+  const bStop = document.getElementById("btnLiveStop");
+  if (bStart) bStart.disabled = false;
+  if (bStop) bStop.disabled = true;
+  if (!keepStatus) setLiveStatus("⚪ 통화가 종료되었습니다.");
+}
 function copyTemplate() {
   const txt = document.getElementById("copyText").textContent;
   navigator.clipboard.writeText(txt).then(() => alert("추천 문구가 복사되었습니다! 바로 붙여넣기 하세요."));
