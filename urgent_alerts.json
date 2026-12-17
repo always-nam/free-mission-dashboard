@@ -1,0 +1,41 @@
+{
+  "updated_at": "2026-12-17 14:56:25",
+  "alerts": [
+    {
+      "id": "login_lost_quasarzone.com",
+      "category": "login_lost",
+      "emoji": "🔴",
+      "label": "로그인 풀림",
+      "priority": 1,
+      "title": "퀘이사존 로그인 풀림 — 재로그인 필요",
+      "body": "14:49 체크에서 세션이 끊겼습니다. 크롬 9222에서 1회 로그인해 주시면 매일 출석 +10P가 자동 재개됩니다.",
+      "url": "https://quasarzone.com/users/attendance",
+      "created_at": "2026-12-17 14:56",
+      "resolved": false
+    },
+    {
+      "id": "login_lost_okcashbag.com",
+      "category": "login_lost",
+      "emoji": "🔴",
+      "label": "로그인 풀림",
+      "priority": 1,
+      "title": "OK캐쉬백 로그인 풀림 — 재로그인 필요",
+      "body": "14:49 체크에서 세션이 끊겼습니다. 크롬 9222에서 1회 로그인해 주시면 자동 적립·실측이 즉시 재개됩니다.",
+      "url": "https://okcashbag.com/my/point",
+      "created_at": "2026-12-17 14:56",
+      "resolved": false
+    },
+    {
+      "id": "winner_seoul_history",
+      "category": "winner",
+      "emoji": "🏆",
+      "label": "당첨 발표",
+      "priority": 2,
+      "title": "[오늘 발표] 서울역사편찬원 역사 퀴즈 당첨자 확인",
+      "body": "응모 완료(정답 1, 54p) · 네이버페이 3만원(20명) / 메가커피(60명) · 오후 발표 자동 재확인 예정",
+      "url": "https://history.seoul.go.kr/",
+      "created_at": "2026-12-17 14:56",
+      "resolved": false
+    }
+  ]
+}
