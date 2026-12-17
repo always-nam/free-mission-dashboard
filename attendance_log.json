@@ -1,10 +1,10 @@
 {
-  "ran_at": "2026-12-17 12:19:45",
+  "ran_at": "2026-12-17 12:47:41",
   "verified_mode": true,
   "mode": "bg-click",
   "run_done_cnt": 3,
   "run_krw": 15,
-  "today_auto_done_cnt": 4,
+  "today_auto_done_cnt": 5,
   "today_auto_krw": 15,
   "today_verified_points": 2020,
   "results": [
@@ -39,16 +39,19 @@
       "detail": "실제 적립 확인! +10 P (보유 40 XP · 경품/특가 응모 가능)"
     },
     {
-      "time": "08:34",
+      "time": "12:47",
       "name": "래플판 (매일 출석 + 무료 고액 래플)",
-      "url": "https://rafflepan.com",
-      "status": "로그인필요",
-      "login_ok": false,
+      "url": "https://rafflepan.com/plugin/attendance/attendance.php",
+      "status": "출석완료(유지)",
+      "login_ok": true,
       "est_krw": 0,
-      "current_point": null,
+      "current_point": 500,
       "gained_point": 0,
       "point_unit": "P",
-      "detail": "미로그인 상태 — 크롬 9222에서 1회 로그인 후 전용 실측 파서 연결 필요 (허수 적립 차단됨)"
+      "detail": "로그인 정상 · 오늘 출석부 등록 확인됨 (보유 500 P · 닉네임 막국수)",
+      "target_point": 5000,
+      "target_label": "네이버페이 전환·캐시마켓 교환",
+      "usage_guide": "매일 출석 + 무료 드로우 응모 · 네이버페이 전환 및 캐시마켓 기프티콘 교환"
     },
     {
       "time": "08:34",
