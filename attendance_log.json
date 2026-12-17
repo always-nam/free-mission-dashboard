@@ -1,12 +1,12 @@
 {
-  "ran_at": "2026-12-17 08:35:03",
+  "ran_at": "2026-12-17 12:19:45",
   "verified_mode": true,
   "mode": "bg-click",
   "run_done_cnt": 3,
   "run_krw": 15,
-  "today_auto_done_cnt": 3,
+  "today_auto_done_cnt": 4,
   "today_auto_krw": 15,
-  "today_verified_points": 2010,
+  "today_verified_points": 2020,
   "results": [
     {
       "time": "08:32",
@@ -66,17 +66,19 @@
       "detail": "실제 적립 확인! +15원 (현재 보유 6,867원 · 1건 랜덤 체류 완료)"
     },
     {
-      "time": "08:34",
+      "time": "12:18",
       "name": "키위서베이 (매일 출석체크 + 월 개근 보너스)",
       "url": "https://kiwisurvey.kr/attendance",
-      "status": "로그인필요",
-      "login_ok": false,
+      "status": "실제적립",
+      "login_ok": true,
       "est_krw": 0,
-      "current_point": null,
-      "gained_point": 0,
+      "current_point": 20,
+      "gained_point": 10,
       "point_unit": "P",
       "usage_guide": "1,000P부터 20여개 브랜드 기프티콘 즉시 교환 (월 한도 40,000P) · 5~60초/5~30초 초랜덤 패턴",
-      "detail": "미로그인 상태 — 크롬 9222에서 로그인 필요"
+      "detail": "실제 적립 확인! +10 P (보유 20 P · 교환까지 980 P 남음 · 패턴 D_홈탐색, 대기 14초/체류 22초)",
+      "target_point": 1000,
+      "target_label": "기프티콘·상품권 즉시 교환"
     }
   ]
 }
