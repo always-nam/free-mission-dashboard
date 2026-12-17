@@ -657,7 +657,8 @@
   <section class="box" style="background:#FFFBEB;">
     <div class="box-head" style="margin-bottom:8px;">
       <h2 class="box-title">🪪 내 자동응모 프로필 &amp; 자가학습 DB <span class="tag" id="profileSyncBadge">기기별 개별 저장</span></h2>
-      <div style="display:flex;gap:6px;align-items:center;">
+      <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+        <button class="cbtn sm blue" onclick="pullLocalProfileNow()">🔄 PC 프로필 불러오기</button>
         <button class="cbtn sm green" onclick="saveMasterProfileUI()">💾 프로필 저장</button>
         <button class="cbtn sm" onclick="toggleMasterProfile()" id="masterProfBtn">펼치기 ▾</button>
       </div>
@@ -670,20 +671,32 @@
         <input type="text" id="mpName" placeholder="이름 (예: 홍길동)" />
         <input type="text" id="mpGender" placeholder="성별 (예: 남자 / 여자)" />
         <input type="text" id="mpAge" placeholder="나이 (예: 47세)" />
+        <input type="text" id="mpBirth" placeholder="생년월일 (예: 1980-05-04)" />
         <input type="text" id="mpJob" placeholder="직업 (예: 일반 사무직/유통업)" />
         <input type="text" id="mpIncome" placeholder="연봉 (예: 7,500만원)" />
         <input type="text" id="mpPhone" placeholder="전화번호 (예: 010-0000-0000)" />
         <input type="text" id="mpEmail" placeholder="이메일 (이벤트 수신용)" />
-        <input type="text" id="mpBlog" placeholder="블로그 / 인스타 주소" />
+        <input type="text" id="mpInsta" placeholder="인스타그램 아이디 (예: @id)" />
+        <input type="text" id="mpNick" placeholder="닉네임 (예: 막국수)" />
+        <input type="text" id="mpBlog" placeholder="블로그 / SNS 주소" />
+        <input type="text" id="mpZip" placeholder="우편번호 (예: 10907)" />
         <input type="text" id="mpAddress" class="af-full" placeholder="주소 (예: 경기도 파주시 ...)" />
+        <input type="text" id="mpFamily" placeholder="결혼/가족 (예: 기혼·4인가족)" />
+        <input type="text" id="mpHousing" placeholder="주거형태 (예: 자가 아파트)" />
+        <input type="text" id="mpEdu" placeholder="최종학력 (예: 전문대 졸업)" />
+        <input type="text" id="mpCar" placeholder="보유차량 (예: SUV GV80)" />
+        <input type="text" id="mpPet" placeholder="반려동물 (예: 없음)" />
+        <input type="text" id="mpSmokeDrink" placeholder="흡연/음주 (예: 비흡연/주2회)" />
+        <input type="text" id="mpOttShop" placeholder="주 이용 OTT·쇼핑몰" />
+        <input type="text" id="mpRewardPref" placeholder="선호 경품 (예: 1.네이버페이)" />
       </div>
       <div style="margin-top:12px;padding-top:10px;border-top:2px dashed #CBD5E1;">
-        <div style="font-size:13px;font-weight:900;margin-bottom:6px;">🧠 자가학습 DB (설문에서 새로 배운 정보 — 쌓일수록 자동화율 상승!)</div>
+        <div style="font-size:13px;font-weight:900;margin-bottom:6px;">🧠 자가학습 DB (클릭해서 바로 수정 가능 · 새 항목 무제한 추가!)</div>
         <div id="learnedList" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px;"></div>
         <div style="display:flex;gap:6px;flex-wrap:wrap;">
-          <input type="text" id="newLearnKey" placeholder="새 질문 항목 (예: 인스타그램 아이디)" style="flex:1;min-width:150px;" />
-          <input type="text" id="newLearnVal" placeholder="답변 내용 (예: @my_id)" style="flex:1;min-width:150px;" />
-          <button class="cbtn sm blue" onclick="addLearnedManual()">+ 학습 정보 추가</button>
+          <input type="text" id="newLearnKey" placeholder="새 질문 항목 (예: 유튜브 핸들)" style="flex:1;min-width:150px;" />
+          <input type="text" id="newLearnVal" placeholder="답변 내용 (예: @my_channel)" style="flex:1;min-width:150px;" />
+          <button class="cbtn sm blue" onclick="addLearnedManual()">+ 새 폼 항목 추가</button>
         </div>
       </div>
     </div>
@@ -1118,45 +1131,91 @@ function toggleMasterProfile() {
 }
 function renderMasterProfileUI() {
   const map = {
-    mpName: "name", mpGender: "gender", mpAge: "age", mpJob: "job",
-    mpIncome: "annual_income", mpPhone: "phone", mpEmail: "email",
-    mpBlog: "blog", mpAddress: "address"
+    mpName: "name", mpGender: "gender", mpAge: "age", mpBirth: "birthdate",
+    mpJob: "job", mpIncome: "annual_income", mpPhone: "phone", mpEmail: "email",
+    mpInsta: "insta", mpNick: "nicknames_str", mpBlog: "blog", mpZip: "zipcode",
+    mpAddress: "address", mpFamily: "family", mpHousing: "housing", mpEdu: "education",
+    mpCar: "car", mpPet: "pet", mpSmokeDrink: "smoke_drink", mpOttShop: "ott_shop",
+    mpRewardPref: "preferred_rewards_str"
   };
+  // 배열형 필드를 문자열로 자동 매핑
+  if (Array.isArray(autoForm.nicknames) && !autoForm.nicknames_str) autoForm.nicknames_str = autoForm.nicknames.join(", ");
+  if ((autoForm.smoking || autoForm.drinking) && !autoForm.smoke_drink) autoForm.smoke_drink = [autoForm.smoking, autoForm.drinking].filter(Boolean).join(" / ");
+  if ((Array.isArray(autoForm.ott) || Array.isArray(autoForm.shopping_platforms)) && !autoForm.ott_shop) {
+    autoForm.ott_shop = [...(autoForm.ott || []), ...(autoForm.shopping_platforms || [])].join(", ");
+  }
+  if (Array.isArray(autoForm.preferred_rewards) && !autoForm.preferred_rewards_str) autoForm.preferred_rewards_str = autoForm.preferred_rewards.join(", ");
+
   Object.entries(map).forEach(([id, key]) => {
     const el = document.getElementById(id);
     if (el && document.activeElement !== el) el.value = autoForm[key] || "";
   });
-  const filled = ["name","gender","age","job","annual_income","address","phone","email"].filter(k => (autoForm[k]||"").trim()).length;
+  const filled = Object.values(map).filter(k => String(autoForm[k] || "").trim()).length;
   const lKeys = Object.keys(autoForm.learned_answers || {});
   const sumEl = document.getElementById("masterProfSummary");
   if (sumEl) {
     sumEl.textContent = filled > 0
-      ? `✅ 등록된 기본 정보 ${filled}/8개 · 🧠 자가학습 누적 ${lKeys.length}건 (설문 자동 진행 시 알고 있는 정보는 자동 입력, 모르는 질문만 알림!)`
-      : `📝 아직 프로필이 비어 있습니다. [펼치기 ▾]를 눌러 본인 정보를 1회 입력해 두시면 설문/이벤트가 자동으로 채워집니다.`;
+      ? `✅ 등록된 프로필 ${filled}/${Object.keys(map).length}개 · 🧠 자가학습 누적 ${lKeys.length}건 (클릭해서 언제든 수정·추가 가능!)`
+      : `📝 아직 프로필이 비어 있습니다. PC에서는 [🔄 PC 프로필 불러오기]를 누르거나, 직접 입력 후 저장해 주세요.`;
   }
   const listEl = document.getElementById("learnedList");
   if (listEl) {
     listEl.innerHTML = lKeys.length
-      ? lKeys.map(k => `<span class="tag auto" style="display:inline-flex;align-items:center;gap:5px;">
+      ? lKeys.map(k => `<span class="tag auto" style="display:inline-flex;align-items:center;gap:5px;cursor:pointer;" onclick="editLearned('${k.replace(/'/g,"\\'")}')">
           <b>${k}:</b> ${String(autoForm.learned_answers[k]).slice(0,28)}
-          <button style="border:none;background:none;cursor:pointer;font-weight:900;padding:0 2px;" onclick="removeLearned('${k.replace(/'/g,"\\'")}')">✕</button>
+          <button style="border:none;background:none;cursor:pointer;font-weight:900;padding:0 2px;" onclick="event.stopPropagation();removeLearned('${k.replace(/'/g,"\\'")}')">✕</button>
         </span>`).join("")
-      : `<span style="font-size:12px;color:var(--muted);">아직 추가 학습된 질문이 없습니다. 설문 진행 중 새 질문이 나오면 자동 알림으로 학습됩니다.</span>`;
+      : `<span style="font-size:12px;color:var(--muted);">아직 추가 학습된 질문이 없습니다. 아래에서 새 항목을 바로 추가하거나 설문 중 자동 학습됩니다.</span>`;
   }
 }
+function editLearned(k) {
+  const cur = autoForm.learned_answers[k] || "";
+  const nv = prompt(`[${k}] 항목의 답변을 수정해 주세요:`, cur);
+  if (nv === null) return;
+  autoForm.learned_answers[k] = nv.trim();
+  saveAutoForm(true);
+  showToast(`✏️ '${k}' 항목이 수정되었습니다!`);
+}
+async function pullLocalProfileNow() {
+  try {
+    const pres = await fetch("http://127.0.0.1:8777/api/profile");
+    if (!pres.ok) throw new Error("HTTP " + pres.status);
+    const pd = await pres.json();
+    if (pd.ok && pd.profile) {
+      const lp = pd.profile;
+      Object.keys(lp).forEach(k => {
+        if (k === "learned_answers" && lp[k] && typeof lp[k] === "object") {
+          autoForm.learned_answers = { ...(autoForm.learned_answers || {}), ...(lp[k]) };
+        } else if (lp[k] !== undefined && lp[k] !== null && lp[k] !== "") {
+          autoForm[k] = lp[k];
+        }
+      });
+      localStorage.setItem(LS_AUTOFORM, JSON.stringify(autoForm));
+      const b = document.getElementById("profileSyncBadge");
+      if (b) { b.textContent = "✅ PC 로컬 DB 동기화됨"; b.className = "tag auto"; }
+      renderMasterProfileUI();
+      showToast("✅ PC에 저장된 최신 프로필 31개 항목을 모두 불러왔습니다!");
+      return;
+    }
+  } catch {}
+  showToast("⚠️ PC 로컬 브릿지(8777)에 연결할 수 없습니다. PC 크롬(localhost:8777 또는 동일 PC)에서 눌러주세요!");
+}
 function saveMasterProfileUI() {
-  autoForm.name = (document.getElementById("mpName").value || "").trim();
-  autoForm.gender = (document.getElementById("mpGender").value || "").trim();
-  autoForm.age = (document.getElementById("mpAge").value || "").trim();
-  autoForm.job = (document.getElementById("mpJob").value || "").trim();
-  autoForm.annual_income = (document.getElementById("mpIncome").value || "").trim();
-  autoForm.phone = (document.getElementById("mpPhone").value || "").trim();
-  autoForm.email = (document.getElementById("mpEmail").value || "").trim();
-  autoForm.blog = (document.getElementById("mpBlog").value || "").trim();
-  autoForm.address = (document.getElementById("mpAddress").value || "").trim();
+  const map = {
+    mpName: "name", mpGender: "gender", mpAge: "age", mpBirth: "birthdate",
+    mpJob: "job", mpIncome: "annual_income", mpPhone: "phone", mpEmail: "email",
+    mpInsta: "insta", mpNick: "nicknames_str", mpBlog: "blog", mpZip: "zipcode",
+    mpAddress: "address", mpFamily: "family", mpHousing: "housing", mpEdu: "education",
+    mpCar: "car", mpPet: "pet", mpSmokeDrink: "smoke_drink", mpOttShop: "ott_shop",
+    mpRewardPref: "preferred_rewards_str"
+  };
+  Object.entries(map).forEach(([id, key]) => {
+    const el = document.getElementById(id);
+    if (el) autoForm[key] = (el.value || "").trim();
+  });
   if (autoForm.address && !autoForm.region) autoForm.region = autoForm.address.split(" ").slice(0, 2).join(" ");
   saveAutoForm(true);
-  showToast("💾 내 자동응모 프로필이 저장되었습니다!");
+  showToast("💾 내 자동응모 프로필(21개 항목)이 저장되었습니다!");
 }
 function addLearnedManual() {
   const k = (document.getElementById("newLearnKey").value || "").trim();
