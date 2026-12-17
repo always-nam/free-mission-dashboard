@@ -1,10 +1,10 @@
 {
-  "ran_at": "2026-12-17 14:56:25",
+  "ran_at": "2026-12-17 15:09:43",
   "verified_mode": true,
   "mode": "bg-click",
   "run_done_cnt": 6,
   "run_krw": 30,
-  "today_auto_done_cnt": 12,
+  "today_auto_done_cnt": 13,
   "today_auto_krw": 45,
   "today_verified_points": 2020,
   "results": [
@@ -110,17 +110,17 @@
       "detail": "미로그인 상태 — 크롬 9222에서 okcashbag.com 로그인 필요"
     },
     {
-      "time": "14:49",
+      "time": "15:09",
       "name": "퀘이사존 (매일 출석체크 + 연속출석 보너스)",
       "url": "https://quasarzone.com/users/attendance",
-      "status": "로그인필요",
-      "login_ok": false,
+      "status": "로그인정상(복구)",
+      "login_ok": true,
       "est_krw": 0,
       "current_point": null,
       "gained_point": 0,
       "point_unit": "P",
       "usage_guide": "매일 +10P / 7일 +50P / 만근 +300P · PC부품·모니터·기프티콘 공식 경품 래플·특가 응모권 사용",
-      "detail": "미로그인 상태 — 크롬 9222에서 로그인 필요"
+      "detail": "로그인 복구 완료 — 다음 랜덤 스케줄에 매일 출석 +10P 자동 적립 예정"
     },
     {
       "time": "14:56",
