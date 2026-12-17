@@ -1,10 +1,10 @@
 {
-  "ran_at": "2026-12-17 12:47:41",
+  "ran_at": "2026-12-17 13:46:56",
   "verified_mode": true,
   "mode": "bg-click",
   "run_done_cnt": 3,
   "run_krw": 15,
-  "today_auto_done_cnt": 5,
+  "today_auto_done_cnt": 6,
   "today_auto_krw": 15,
   "today_verified_points": 2020,
   "results": [
@@ -82,6 +82,21 @@
       "detail": "실제 적립 확인! +10 P (보유 20 P · 교환까지 980 P 남음 · 패턴 D_홈탐색, 대기 14초/체류 22초)",
       "target_point": 1000,
       "target_label": "기프티콘·상품권 즉시 교환"
+    },
+    {
+      "time": "13:46",
+      "name": "엠브레인 패널파워 (고액 좌담회·온라인 설문)",
+      "url": "https://www.panel.co.kr/survey/survey",
+      "status": "잔액실측완료",
+      "login_ok": true,
+      "est_krw": 0,
+      "current_point": 0,
+      "gained_point": 0,
+      "point_unit": "원",
+      "target_point": 10000,
+      "target_label": "현금 출금·네이버페이 교환",
+      "usage_guide": "좌담회 3~40만원 · 설문 1~3천원 · 10,000원부터 본인 계좌 현금 출금·네이버페이 교환 (앱 신청)",
+      "detail": "로그인 정상(terran8784) · 보유 적립금 0원 (출금까지 10,000원 남음)"
     }
   ]
 }
