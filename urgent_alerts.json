@@ -1,6 +1,18 @@
 {
-  "updated_at": "2026-12-17 20:45:30",
+  "updated_at": "2026-12-18 08:35:53",
   "alerts": [
+    {
+      "id": "login_lost_ssg.com",
+      "category": "login_lost",
+      "emoji": "🔴",
+      "label": "로그인 풀림",
+      "priority": 1,
+      "title": "SSG닷컴 (매일 출석체크 룰렛 · SSG머니) 로그인 풀림!",
+      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
+      "url": "https://www.ssg.com/",
+      "created_at": "2026-12-18 08:35",
+      "resolved": false
+    },
     {
       "id": "login_lost_kiwisurvey.kr",
       "category": "login_lost",
@@ -10,7 +22,19 @@
       "title": "키위서베이 (매일 출석체크 + 월 개근 보너스) 로그인 풀림!",
       "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
       "url": "https://kiwisurvey.kr/attendance",
-      "created_at": "2026-12-17 20:45",
+      "created_at": "2026-12-18 08:35",
+      "resolved": false
+    },
+    {
+      "id": "login_lost_quasarzone.com",
+      "category": "login_lost",
+      "emoji": "🔴",
+      "label": "로그인 풀림",
+      "priority": 1,
+      "title": "퀘이사존 (매일 출석체크 + 연속출석 보너스) 로그인 풀림!",
+      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
+      "url": "https://quasarzone.com/users/attendance",
+      "created_at": "2026-12-18 08:35",
       "resolved": false
     },
     {
@@ -22,7 +46,7 @@
       "title": "OK캐쉬백 (보유 포인트 실측 · 네이버페이 1:1 전환) 로그인 풀림!",
       "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 okcashbag.com 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
       "url": "https://okcashbag.com/my/point",
-      "created_at": "2026-12-17 20:45",
+      "created_at": "2026-12-18 08:35",
       "resolved": false
     },
     {
@@ -47,6 +71,18 @@
       "body": "새로 수집된 직통/고액 이벤트가 도착했습니다:\n• 1. 2027년 1월 시인투데이 월간 작품상·신인상 공모",
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612160050",
       "created_at": "2026-12-17 20:42",
+      "resolved": false
+    },
+    {
+      "id": "new_event_20261218_08",
+      "category": "new_event",
+      "emoji": "🆕",
+      "label": "신규 이벤트",
+      "priority": 3,
+      "title": "신규 이벤트 5건 추가!",
+      "body": "새로 수집된 직통/고액 이벤트가 도착했습니다:\n• 7. AiM 크리스마스 캐롤 '대놓고 AI' 작곡 공모전\n• 10. 위티배너 현수막 디자인 공모전\n• ▶12/21, 22, 28, 29 )자녀계좌 개설 사용성 테스트 참여자 모집 &#\n• ▶~2월 까지]가전업체 관련 업무 (상담 관련업무자) 온라인 인터뷰 &#12817\n• ▶~2월까지 ]가전업체 관련 업무 (배송설치 관련업무자)온라인 인터뷰 &#1281",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612030015",
+      "created_at": "2026-12-18 08:31",
       "resolved": false
     }
   ]
