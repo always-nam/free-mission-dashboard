@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-18 15:15:47",
+  "updated_at": "2026-12-18 18:11:31",
   "alerts": [
     {
-      "id": "login_lost_rafflepan.com",
+      "id": "login_lost_quasarzone.com",
       "category": "login_lost",
       "emoji": "🔴",
       "label": "로그인 풀림",
       "priority": 1,
-      "title": "래플판 (매일 출석 + 무료 고액 래플) 로그인 풀림!",
+      "title": "퀘이사존 (매일 출석체크 + 연속출석 보너스) 로그인 풀림!",
       "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
-      "url": "https://rafflepan.com/plugin/attendance/attendance.php",
-      "created_at": "2026-12-18 15:15",
+      "url": "https://quasarzone.com/users/attendance",
+      "created_at": "2026-12-18 18:11",
       "resolved": false
     },
     {
@@ -22,7 +22,7 @@
       "title": "OK캐쉬백 (보유 포인트 실측 · 네이버페이 1:1 전환) 로그인 풀림!",
       "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 okcashbag.com 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
       "url": "https://okcashbag.com/my/point",
-      "created_at": "2026-12-18 15:15",
+      "created_at": "2026-12-18 18:11",
       "resolved": false
     },
     {
@@ -34,7 +34,7 @@
       "title": "키위서베이 (매일 출석체크 + 월 개근 보너스) 로그인 풀림!",
       "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
       "url": "https://kiwisurvey.kr/attendance",
-      "created_at": "2026-12-18 15:15",
+      "created_at": "2026-12-18 18:11",
       "resolved": false
     },
     {
@@ -46,19 +46,19 @@
       "title": "SSG닷컴 (매일 출석체크 룰렛 · SSG머니) 로그인 풀림!",
       "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
       "url": "https://www.ssg.com/",
-      "created_at": "2026-12-18 15:15",
+      "created_at": "2026-12-18 18:11",
       "resolved": false
     },
     {
-      "id": "login_lost_quasarzone.com",
+      "id": "login_lost_rafflepan.com",
       "category": "login_lost",
       "emoji": "🔴",
       "label": "로그인 풀림",
       "priority": 1,
-      "title": "퀘이사존 (매일 출석체크 + 연속출석 보너스) 로그인 풀림!",
+      "title": "래플판 (매일 출석 + 무료 고액 래플) 로그인 풀림!",
       "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
-      "url": "https://quasarzone.com/users/attendance",
-      "created_at": "2026-12-18 15:15",
+      "url": "https://rafflepan.com/plugin/attendance/attendance.php",
+      "created_at": "2026-12-18 18:11",
       "resolved": false
     },
     {
