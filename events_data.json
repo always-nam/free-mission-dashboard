@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 15:08:23",
+  "updated_at": "2026-12-19 21:08:25",
   "profile": {
     "carrier": "SKT",
     "finance": [
@@ -22,8 +22,8 @@
     "[전용수집] 알바단지(좌담회) → 신규 0건 확보",
     "[성공] 이벤트하우스 → 신규 0건 누적",
     "[성공] 줍줍 → 신규 0건 누적",
-    "[성공] 이벤트코리아 → 신규 1건 누적",
-    "[성공] 래플판 → 신규 3건 누적"
+    "[성공] 이벤트코리아 → 신규 0건 누적",
+    "[성공] 래플판 → 신규 1건 누적"
   ],
   "items": [
     {
@@ -1064,6 +1064,27 @@
       "note": "평소엔 스킵, 출국 2주 전 집중 공략"
     },
     {
+      "id": "live_1797682105_1",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "실시간(래플판)",
+      "name": "래플뉴스 아디다스 하이퍼부스트 ATR 오로라 오닉스 실버 블루 틴트 보러가기",
+      "method": "허브 상세 → AI 직통 추적",
+      "reward": "경품/기프티콘(상세확인)",
+      "cycle": "신규수집",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "is_direct": false,
+      "signup": "none",
+      "est_min": 2,
+      "est_krw": 400,
+      "est_label": "무료 추첨 기대값 약 400원",
+      "guide_type": "hub_raffle",
+      "is_new": true,
+      "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46333",
+      "note": "12/19 21:08 3시간 자동 누적"
+    },
+    {
       "id": "live_1797660499_1",
       "platform": "웹(PC)",
       "track": "트랙2: 허브·웹출석",
@@ -1080,7 +1101,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.events.kr/event.php?id=380",
       "note": "12/19 15:08 3시간 자동 누적"
     },
@@ -1101,7 +1122,7 @@
       "est_krw": 700,
       "est_label": "비회원 설문·퀴즈 기대값 약 700원",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&amp;wr_id=93164",
       "note": "12/19 15:08 3시간 자동 누적"
     },
@@ -1122,7 +1143,7 @@
       "est_krw": 700,
       "est_label": "비회원 설문·퀴즈 기대값 약 700원",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&amp;wr_id=93163",
       "note": "12/19 15:08 3시간 자동 누적"
     },
@@ -1143,7 +1164,7 @@
       "est_krw": 500,
       "est_label": "SNS 추첨 기대값 약 500원",
       "guide_type": "sns_comment",
-      "is_new": true,
+      "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&amp;wr_id=93162",
       "note": "12/19 15:08 3시간 자동 누적"
     },
@@ -5419,39 +5440,6 @@
       ],
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112568",
-      "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
-      "is_direct": false
-    },
-    {
-      "id": "hv_c_1797047009_26",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "네이밍/슬로건(위비티(공모전))",
-      "name": "2026년 서울교육 AI 활용 공모전",
-      "method": "AI 초안 10선 중 선택 → 5분 응모",
-      "reward": "상금 10만~300만원 / 상품권",
-      "cycle": "신규공모",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "signup": "none",
-      "est_min": 5,
-      "est_krw": 10000,
-      "est_label": "AI 5분 응모 · 당첨 시 10만~300만",
-      "guide_type": "contest_idea",
-      "idea_drafts": [
-        "① [임팩트형] 오늘을 바꾸는 서울교육 AI, 내일을 여는 우리의 약속!",
-        "② [공감형] 작은 실천이 만드는 큰 변화, 함께하는 서울교육 AI",
-        "③ [리듬형] 더 가깝게, 더 새롭게, 모두의 서울교육 AI!",
-        "④ [미래형] 상상이 현실이 되는 곳, 내일이 기대되는 서울교육 AI",
-        "⑤ [신뢰형] 기본에 충실하게, 미래에 당당하게 — 믿음으로 잇는 서울교육 AI",
-        "⑥ [감성형] 당신의 일상에 따뜻한 숨결을 더하다, 서울교육 AI",
-        "⑦ [참여형] 내가 만들고 우리가 누리는 행복한 서울교육 AI",
-        "⑧ [간결형] 내일을 켜다, 서울교육 AI로 빛나다!",
-        "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 서울교육 AI의 내일",
-        "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 서울교육 AI!"
-      ],
-      "is_new": false,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112438",
       "note": "12/12 12:43 전용수집 + AI초안 10개 생성",
       "is_direct": false
     }
