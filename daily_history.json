@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 11:48:17",
+  "updated_at": "2026-12-20 14:49:01",
   "days": [
     {
       "date": "2026-12-14",
@@ -51,9 +51,9 @@
     },
     {
       "date": "2026-12-20",
-      "won_gain": 15,
+      "won_gain": 30,
       "pts_gain": 0,
-      "naverpay_bal": 7077,
+      "naverpay_bal": 7092,
       "total_pts_bal": 94523,
       "note": ""
     }

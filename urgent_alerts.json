@@ -1,30 +1,6 @@
 {
-  "updated_at": "2026-12-20 11:48:17",
+  "updated_at": "2026-12-20 14:49:02",
   "alerts": [
-    {
-      "id": "login_lost_quasarzone.com",
-      "category": "login_lost",
-      "emoji": "🔴",
-      "label": "로그인 풀림",
-      "priority": 1,
-      "title": "퀘이사존 (매일 출석체크 + 연속출석 보너스) 로그인 풀림!",
-      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
-      "url": "https://quasarzone.com/users/attendance",
-      "created_at": "2026-12-20 11:48",
-      "resolved": false
-    },
-    {
-      "id": "login_lost_panelnow.co.kr",
-      "category": "login_lost",
-      "emoji": "🔴",
-      "label": "로그인 풀림",
-      "priority": 1,
-      "title": "패널나우 (매일 출석체크·빠른 현금 설문 · 2천원 출금) 로그인 풀림!",
-      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
-      "url": "https://www.panelnow.co.kr/home",
-      "created_at": "2026-12-20 11:48",
-      "resolved": false
-    },
     {
       "id": "login_lost_rafflepan.com",
       "category": "login_lost",
@@ -34,31 +10,7 @@
       "title": "래플판 (매일 출석 + 무료 고액 래플) 로그인 풀림!",
       "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
       "url": "https://rafflepan.com/plugin/attendance/attendance.php",
-      "created_at": "2026-12-20 11:48",
-      "resolved": false
-    },
-    {
-      "id": "login_lost_okcashbag.com",
-      "category": "login_lost",
-      "emoji": "🔴",
-      "label": "로그인 풀림",
-      "priority": 1,
-      "title": "OK캐쉬백 (보유 포인트 실측 · 네이버페이 1:1 전환) 로그인 풀림!",
-      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 okcashbag.com 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
-      "url": "https://okcashbag.com/my/point",
-      "created_at": "2026-12-20 11:48",
-      "resolved": false
-    },
-    {
-      "id": "login_lost_ssg.com",
-      "category": "login_lost",
-      "emoji": "🔴",
-      "label": "로그인 풀림",
-      "priority": 1,
-      "title": "SSG닷컴 (매일 출석체크 룰렛 · SSG머니) 로그인 풀림!",
-      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
-      "url": "https://www.ssg.com/",
-      "created_at": "2026-12-20 11:48",
+      "created_at": "2026-12-20 14:49",
       "resolved": false
     },
     {
@@ -70,7 +22,43 @@
       "title": "키위서베이 (매일 출석체크 + 월 개근 보너스) 로그인 풀림!",
       "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
       "url": "https://kiwisurvey.kr/attendance",
-      "created_at": "2026-12-20 11:48",
+      "created_at": "2026-12-20 14:49",
+      "resolved": false
+    },
+    {
+      "id": "login_lost_quasarzone.com",
+      "category": "login_lost",
+      "emoji": "🔴",
+      "label": "로그인 풀림",
+      "priority": 1,
+      "title": "퀘이사존 (매일 출석체크 + 연속출석 보너스) 로그인 풀림!",
+      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
+      "url": "https://quasarzone.com/users/attendance",
+      "created_at": "2026-12-20 14:49",
+      "resolved": false
+    },
+    {
+      "id": "login_lost_okcashbag.com",
+      "category": "login_lost",
+      "emoji": "🔴",
+      "label": "로그인 풀림",
+      "priority": 1,
+      "title": "OK캐쉬백 (보유 포인트 실측 · 네이버페이 1:1 전환) 로그인 풀림!",
+      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 okcashbag.com 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
+      "url": "https://okcashbag.com/my/point",
+      "created_at": "2026-12-20 14:49",
+      "resolved": false
+    },
+    {
+      "id": "login_lost_ssg.com",
+      "category": "login_lost",
+      "emoji": "🔴",
+      "label": "로그인 풀림",
+      "priority": 1,
+      "title": "SSG닷컴 (매일 출석체크 룰렛 · SSG머니) 로그인 풀림!",
+      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
+      "url": "https://www.ssg.com/",
+      "created_at": "2026-12-20 14:49",
       "resolved": false
     },
     {
@@ -82,7 +70,19 @@
       "title": "엠브레인 패널파워 (고액 좌담회·온라인 설문) 로그인 풀림!",
       "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
       "url": "https://www.panel.co.kr/survey/survey",
-      "created_at": "2026-12-20 11:48",
+      "created_at": "2026-12-20 14:49",
+      "resolved": false
+    },
+    {
+      "id": "login_lost_panelnow.co.kr",
+      "category": "login_lost",
+      "emoji": "🔴",
+      "label": "로그인 풀림",
+      "priority": 1,
+      "title": "패널나우 (매일 출석체크·빠른 현금 설문 · 2천원 출금) 로그인 풀림!",
+      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9222 세션이 끊겼습니다.\n상태: 미로그인 상태 — 크롬 9222에서 로그인 필요\n아래 버튼으로 9222 로그인 창을 열어 1회 로그인해 주세요.",
+      "url": "https://www.panelnow.co.kr/home",
+      "created_at": "2026-12-20 14:49",
       "resolved": false
     },
     {
@@ -143,6 +143,18 @@
       "body": "새로 수집된 직통/고액 이벤트가 도착했습니다:\n• 제안.문의하기 이벤트 게시물 2건 이미지 재전달",
       "url": "https://www.contestkorea.com/boad/bd_free/egoread.php?bd=4&seq=13443",
       "created_at": "2026-12-18 21:08",
+      "resolved": false
+    },
+    {
+      "id": "new_event_20261220_14",
+      "category": "new_event",
+      "emoji": "🆕",
+      "label": "신규 이벤트",
+      "priority": 3,
+      "title": "신규 이벤트 2건 추가!",
+      "body": "새로 수집된 직통/고액 이벤트가 도착했습니다:\n• 2026년 생성형 AI를 활용한 사학연금 ESG경영 콘텐츠 공모전\n• AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전",
+      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112601",
+      "created_at": "2026-12-20 14:44",
       "resolved": false
     }
   ]
