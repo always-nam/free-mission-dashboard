@@ -721,7 +721,7 @@
       <h2 class="box-title">📌 매일·반복 출석 &amp; 포인트 적립 (상단 고정)</h2>
       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
         <span style="font-size:12px;font-weight:800;color:var(--orange);" id="pinnedMeta">반복 적립 0곳</span>
-        <button class="cbtn sm green" onclick="run9222AttendanceNow()">🤖 9222 출석 한 번에 돌리기</button>
+        <button class="cbtn sm green" onclick="run9222AttendanceNow()">🤖 9223 출석 한 번에 돌리기</button>
       </div>
     </div>
     <div style="font-size:12px;font-weight:700;color:var(--muted);margin-bottom:10px;">
@@ -746,7 +746,7 @@
       <span style="font-size:12px;font-weight:800;color:var(--orange);" id="todayMeta"></span>
     </div>
     <div class="filter-bar" style="margin-bottom:12px;">
-      <button class="cbtn sm green" onclick="run9222AttendanceNow()">🤖 크롬 9222 출석 한 번에 돌리기</button>
+      <button class="cbtn sm green" onclick="run9222AttendanceNow()">🤖 크롬 9223 출석 한 번에 돌리기</button>
       <button class="cbtn sm yellow" onclick="quickFilter('attend')">📅 출석체크만 보기</button>
       <button class="cbtn sm yellow" onclick="quickFilter('comment')" id="btnCommentFilter">💬 댓글·좋아요·SNS 경품</button>
       <button class="cbtn sm yellow" onclick="quickFilter('contest')">📝 5분 공모전(상세직통)</button>
@@ -793,7 +793,7 @@
       </select>
       <select id="fAuto" onchange="render()">
         <option value="all">방식 전체</option>
-        <option value="chrome9222_auto">🤖 크롬9222 백그라운드</option>
+        <option value="chrome9222_auto">🤖 크롬9223 백그라운드</option>
         <option value="semi_auto">🖱️ 웹 반자동</option>
         <option value="manual_app">📱 모바일 앱</option>
       </select>
@@ -803,10 +803,10 @@
     <div class="mission-list" id="allList"></div>
   </section>
 
-  <!-- 수집 & 크롬 9222 로그 -->
+  <!-- 수집 & 크롬 9223 로그 -->
   <section class="box">
     <div class="box-head">
-      <h2 class="box-title">🤖 자동 수집 · 크롬 9222 백그라운드 출석 로그</h2>
+      <h2 class="box-title">🤖 자동 수집 · 크롬 9223 백그라운드 출석 로그</h2>
       <span style="font-size:12px;font-weight:700;color:var(--muted);" id="autoTime">-</span>
     </div>
     <div class="log-box" id="logBox">불러오는 중...</div>
@@ -835,7 +835,7 @@ const PREP_LIST = [
   {id:"p1", text:"이벤트 전용 무료 서브 이메일 준비 (스팸 분리용)"},
   {id:"p2", text:"인스타그램 공개 전환 + 네이버 블로그 주소 복사해두기"},
   {id:"p3", text:"보유 앱 로그인 확인 (SKT·모니모·토스·카카오페이·신한·케이뱅크·IBK·현대)"},
-  {id:"p4", text:"크롬 9222에서 PC 출석 사이트 1회 로그인 (키위서베이·래플판·네이버페이)"},
+  {id:"p4", text:"크롬 9223에서 PC 출석 사이트 1회 로그인 (키위서베이·래플판·네이버페이)"},
   {id:"p5", text:"응모 시 '선택 동의(제3자 마케팅 제공)' 체크 해제 습관화"}
 ];
 
@@ -850,10 +850,10 @@ const GUIDES = {
     template: "오늘 출석·퀴즈 완료 (현금화 가능 포인트 누적 중)"
   },
   web_attend: {
-    prep: "PC 크롬 9222 로그인 세션 (최초 1회 가입·자동로그인 유지)",
+    prep: "PC 크롬 9223 로그인 세션 (최초 1회 가입·자동로그인 유지)",
     steps: [
       "처음 방문한 사이트라면 1분 회원가입 후 '자동 로그인'을 체크해 둡니다.",
-      "이후부터는 크롬 9222 백그라운드 출석 스크립트가 사람 속도(2~4초)로 출석 버튼을 대신 눌러줍니다.",
+      "이후부터는 크롬 9223 백그라운드 출석 스크립트가 사람 속도(2~4초)로 출석 버튼을 대신 눌러줍니다.",
       "연속 출석 보너스(10일/30일)가 있는 날에는 대시보드에서 완료 여부를 한 번 확인합니다."
     ],
     template: "출석 체크 완료합니다! 오늘도 좋은 하루 되세요."
@@ -1404,7 +1404,7 @@ function signupTag(s) {
   return '<span class="tag req">🔑 가입 필요</span>';
 }
 function autoTag(m) {
-  if (m === "chrome9222_auto") return '<span class="tag auto">🤖 9222 백그라운드</span>';
+  if (m === "chrome9222_auto") return '<span class="tag auto">🤖 9223 백그라운드</span>';
   if (m === "semi_auto") return '<span class="tag">🖱️ 웹 참여</span>';
   return '<span class="tag mob">📱 앱 실행</span>';
 }
@@ -1499,7 +1499,7 @@ function quickFilter(mode) {
 }
 async function run9222AttendanceNow() {
   const el = document.getElementById("attendStatus");
-  el.textContent = "⏳ 크롬 9222 백그라운드 출석체크 실행 요청 중...";
+  el.textContent = "⏳ 크롬 9223 백그라운드 출석체크 실행 요청 중...";
   try {
     const r = await fetch("http://127.0.0.1:8777/api/run-attendance", { method: "POST" });
     const d = await r.json();
@@ -1659,8 +1659,8 @@ function openExecuteModal(id) {
         <button class="cbtn sm yellow" onclick="copyAndOpen('${it.id}')">📋 AI답변 복사+열기 ↗</button>
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px;">
-        <button class="cbtn green" style="flex:1;min-width:140px;" onclick="runSmartSurvey9222('${it.id}')">🧠 AI 설문 자동 진행 (PC 9222)</button>
-        <button class="cbtn yellow" style="flex:1;min-width:140px;" onclick="run9222Autofill('${it.id}')">⚡ 단순 폼·댓글 채우기 (PC 9222)</button>
+        <button class="cbtn green" style="flex:1;min-width:140px;" onclick="runSmartSurvey9222('${it.id}')">🧠 AI 설문 자동 진행 (PC 9223)</button>
+        <button class="cbtn yellow" style="flex:1;min-width:140px;" onclick="run9222Autofill('${it.id}')">⚡ 단순 폼·댓글 채우기 (PC 9223)</button>
       </div>
       <div id="afStatus" style="margin-top:8px;font-size:12px;font-weight:800;color:var(--ink);white-space:pre-line;"></div>
     </div>
@@ -1751,7 +1751,7 @@ async function runSmartSurvey9222(id) {
   const st = document.getElementById("afStatus");
   const mBox = document.getElementById("missingInfoBox");
   if (mBox) mBox.style.display = "none";
-  st.textContent = "🧠 크롬 9222에서 설문지를 열고 Gemini가 알고 있는 정보는 자동 입력, 모르는 질문만 알림 대기 중...";
+  st.textContent = "🧠 크롬 9223에서 설문지를 열고 Gemini가 알고 있는 정보는 자동 입력, 모르는 질문만 알림 대기 중...";
   try {
     const r = await fetch("http://127.0.0.1:8777/api/ai-survey-run", {
       method: "POST",
@@ -1815,7 +1815,7 @@ async function run9222Autofill(id) {
   syncAF();
   const content = document.getElementById("afContent").value.trim();
   const st = document.getElementById("afStatus");
-  st.textContent = "⏳ 크롬 9222에 최종 페이지 열고 사람 속도로 자동 입력 중...";
+  st.textContent = "⏳ 크롬 9223에 최종 페이지 열고 사람 속도로 자동 입력 중...";
   try {
     if (content) { try { await navigator.clipboard.writeText(content); } catch {} }
     const res = await fetch("http://127.0.0.1:8777/api/autofill", {
@@ -2245,7 +2245,7 @@ async function boot() {
     const ares = await fetch("./attendance_log.json?t=" + Date.now());
     if (ares.ok) {
       const adata = await ares.json();
-      document.getElementById("autoTime").textContent = "최근 9222 실행: " + (adata.ran_at || "-");
+      document.getElementById("autoTime").textContent = "최근 9223 실행: " + (adata.ran_at || "-");
       const doneCnt = adata.today_auto_done_cnt || 0;
       const vPts = adata.today_verified_points || 0;
       const vKrw = adata.today_auto_krw || 0;
@@ -2309,7 +2309,7 @@ async function boot() {
           </div>`;
         }).join("");
       }
-      logs.push("\n【크롬 9222 백그라운드 출석 로그】\n" + (adata.results || []).map(r => `- [${r.time||''}] ${r.name}: [${r.status}] ${r.detail}`).join("\n"));
+      logs.push("\n【크롬 9223 백그라운드 출석 로그】\n" + (adata.results || []).map(r => `- [${r.time||''}] ${r.name}: [${r.status}] ${r.detail}`).join("\n"));
     }
   } catch {}
   try {
