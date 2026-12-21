@@ -5,6 +5,7 @@ __pycache__/
 *.csv
 HANDOFF_자동인수인계.md
 user_profile_local.json
+내_로그인방식_수첩_비공개.md
 telegram_config_local.json
 telegram_dedupe_state.json
 apply_queue_state.json

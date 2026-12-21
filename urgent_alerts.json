@@ -1,18 +1,6 @@
 {
-  "updated_at": "2026-12-21 16:51:04",
+  "updated_at": "2026-12-21 17:06:29",
   "alerts": [
-    {
-      "id": "login_9223_kiwi",
-      "category": "login_lost",
-      "emoji": "🔴",
-      "label": "9223 로그인",
-      "priority": 1,
-      "title": "키위서베이 (출석·기프티콘) — 9223 로그인",
-      "body": "구글 비밀번호 저장해 두시면 이후 자동 재로그인 지원",
-      "url": "https://kiwisurvey.kr/",
-      "created_at": "2026-12-21 16:45",
-      "resolved": false
-    },
     {
       "id": "login_9223_quasar",
       "category": "login_lost",
