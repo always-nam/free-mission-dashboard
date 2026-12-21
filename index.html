@@ -558,6 +558,7 @@
     <div class="box-head" style="margin-bottom:8px;">
       <h2 class="box-title" style="color:#991B1B;">🚨 지금 바로 확인 필요 (급한 알림 우선 표시) <span class="tag req" id="urgentCountBadge">0건</span></h2>
       <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+        <button class="cbtn sm blue" id="openAllLoginBtn" style="display:none;" onclick="openAllLostLogins9223()">🚀 풀린 사이트 전체 9223에 한 번에 열기</button>
         <span style="font-size:11.5px;font-weight:800;color:#991B1B;">자동 완료 건은 숨김 · 수동 확인/로그인 풀림만 표시</span>
         <button class="cbtn sm" onclick="dismissAllUrgent()">모두 확인 처리</button>
       </div>
@@ -2379,12 +2380,22 @@ function renderUrgentAlerts(list) {
   }
   sec.style.display = "block";
   if (badge) badge.textContent = active.length + "건";
+  const lostUrls = active.filter(a => a.category === "login_lost" && a.url).map(a => a.url);
+  const allBtn = document.getElementById("openAllLoginBtn");
+  if (allBtn) {
+    if (lostUrls.length > 0) {
+      allBtn.style.display = "inline-block";
+      allBtn.textContent = `🚀 풀린 사이트 ${lostUrls.length}곳 9223에 한 번에 열기`;
+    } else {
+      allBtn.style.display = "none";
+    }
+  }
   box.innerHTML = active.map(a => {
     const key = (a.id + "_" + (a.created_at || "")).replace(/'/g, "\\'");
     const isCrit = a.priority === 1;
     const bg = isCrit ? "#FFFFFF" : "#FFFBEB";
     const openBtn = a.url ? `<a class="cbtn sm red" href="${a.url}" target="_blank" rel="noopener" style="text-decoration:none;">🔗 바로 확인 ↗</a>` : "";
-    const login9222Btn = (a.category === "login_lost" && a.url) ? `<button class="cbtn sm blue" onclick="open9222Login('${a.url.replace(/'/g, "\\'")}')">🔑 9222 로그인창 열기</button>` : "";
+    const login9222Btn = (a.category === "login_lost" && a.url) ? `<button class="cbtn sm blue" onclick="open9222Login('${a.url.replace(/'/g, "\\'")}')">🔑 9223 로그인창 열기</button>` : "";
     return `<div style="background:${bg};border:2px solid #141414;border-radius:10px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
       <div style="flex:1;min-width:220px;">
         <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:3px;">
@@ -2402,6 +2413,26 @@ function renderUrgentAlerts(list) {
     </div>`;
   }).join("");
 }
+async function openAllLostLogins9223() {
+  const active = latestUrgentList.filter(a => !a.resolved && a.category === "login_lost" && a.url && !urgentDismissed[a.id + "_" + (a.created_at || "")]);
+  const urls = [...new Set(active.map(a => a.url))];
+  if (!urls.length) return showToast("로그인 풀린 사이트가 없습니다!");
+  try {
+    const r = await fetch("http://127.0.0.1:8777/api/open-login-all", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ urls })
+    });
+    const d = await r.json();
+    if (d.ok) {
+      showToast(`🚀 초록 아이콘 '크롬 9223'에 풀린 사이트 ${d.opened}곳을 한 번에 띄웠습니다! 탭마다 자동완성으로 빠르게 로그인해 주세요.`);
+      return;
+    }
+    showToast("⚠️ 9223 일괄 열기 실패: " + (d.detail || "크롬 9223이 켜져 있는지 확인해 주세요."));
+    return;
+  } catch {}
+  showToast("⚠️ 로컬 브릿지(8777)가 꺼져 있습니다. PC에서 8777 브릿지 상태를 확인해 주세요.");
+}
 async function open9222Login(url) {
   try {
     const r = await fetch("http://127.0.0.1:8777/api/open-login", {
@@ -2411,13 +2442,13 @@ async function open9222Login(url) {
     });
     const d = await r.json();
     if (d.ok) {
-      showToast("🔑 진짜 크롬 9222(업무/자동화 크롬)에 로그인 창을 띄웠습니다! 그 창에서 로그인해 주세요.");
+      showToast("🔑 초록 아이콘 '크롬 9223'에 로그인 창을 띄웠습니다! 그 창에서 로그인해 주세요.");
       return;
     }
-    showToast("⚠️ 9222 열기 실패: " + (d.detail || "크롬 9222가 꺼져 있는지 확인해 주세요."));
+    showToast("⚠️ 9223 열기 실패: " + (d.detail || "크롬 9223이 꺼져 있는지 확인해 주세요."));
     return;
   } catch {}
-  showToast("⚠️ 로컬 브릿지(8777)가 꺼져 있어 9222에 열 수 없습니다. (일반 크롬에서 로그인하면 9222에 반영되지 않으므로 열지 않았습니다!)");
+  showToast("⚠️ 로컬 브릿지(8777)가 꺼져 있어 9223에 열 수 없습니다.");
 }
 function dismissUrgent(key) {
   urgentDismissed[key] = true;
