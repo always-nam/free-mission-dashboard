@@ -1,42 +1,6 @@
 {
-  "updated_at": "2026-12-21 16:45:00",
+  "updated_at": "2026-12-21 16:51:04",
   "alerts": [
-    {
-      "id": "login_9223_naver",
-      "category": "login_lost",
-      "emoji": "🔴",
-      "label": "9223 1순위",
-      "priority": 1,
-      "title": "[1순위] 네이버 메인 로그인 (9223)",
-      "body": "네이버페이 클릭 적립 + 네이버폼 응모 전체 연동 ([로그인 상태 유지] 체크!)",
-      "url": "https://nid.naver.com/nidlogin.login",
-      "created_at": "2026-12-21 16:45",
-      "resolved": false
-    },
-    {
-      "id": "login_9223_kakao",
-      "category": "login_lost",
-      "emoji": "🔴",
-      "label": "9223 2순위",
-      "priority": 1,
-      "title": "[2순위] 카카오 메인 로그인 (9223)",
-      "body": "패널나우·헤이폴·SSG·OK캐쉬백·예스24 5곳 자동 재로그인 연동 ([로그인 상태 유지] 체크!)",
-      "url": "https://accounts.kakao.com/login/?continue=https%3A%2F%2Faccounts.kakao.com%2Fweblogin%2Faccount%2Finfo",
-      "created_at": "2026-12-21 16:45",
-      "resolved": false
-    },
-    {
-      "id": "login_9223_etoland",
-      "category": "login_lost",
-      "emoji": "🔴",
-      "label": "9223 로그인",
-      "priority": 1,
-      "title": "이토랜드 (출석 일 +4,000P) — 9223 로그인",
-      "body": "구글 비밀번호 저장해 두시면 이후 자동 재로그인 지원",
-      "url": "https://etoland.co.kr/bbs/login.php",
-      "created_at": "2026-12-21 16:45",
-      "resolved": false
-    },
     {
       "id": "login_9223_kiwi",
       "category": "login_lost",
@@ -45,7 +9,7 @@
       "priority": 1,
       "title": "키위서베이 (출석·기프티콘) — 9223 로그인",
       "body": "구글 비밀번호 저장해 두시면 이후 자동 재로그인 지원",
-      "url": "https://kiwisurvey.kr/login",
+      "url": "https://kiwisurvey.kr/",
       "created_at": "2026-12-21 16:45",
       "resolved": false
     },
@@ -105,7 +69,7 @@
       "priority": 1,
       "title": "헤이폴 (출석·투표) — 9223 로그인",
       "body": "2순위 카카오 로그인 후 자동 재로그인 지원",
-      "url": "https://www.heypoll.co.kr/member/login",
+      "url": "https://www.heypoll.co.kr/",
       "created_at": "2026-12-21 16:45",
       "resolved": false
     },
@@ -141,7 +105,7 @@
       "priority": 1,
       "title": "컬쳐랜드 (컬쳐캐쉬) — 9223 로그인",
       "body": "구글 비밀번호 저장해 두시면 이후 자동 재로그인 지원",
-      "url": "https://www.cultureland.co.kr/mmb/loginMain.do",
+      "url": "https://www.cultureland.co.kr/main.do",
       "created_at": "2026-12-21 16:45",
       "resolved": false
     },
