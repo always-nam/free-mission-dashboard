@@ -2411,12 +2411,13 @@ async function open9222Login(url) {
     });
     const d = await r.json();
     if (d.ok) {
-      showToast("🔑 PC 크롬 9222에 로그인 창을 띄웠습니다! 원격 화면에서 원터치 로그인해 주세요.");
+      showToast("🔑 진짜 크롬 9222(업무/자동화 크롬)에 로그인 창을 띄웠습니다! 그 창에서 로그인해 주세요.");
       return;
     }
+    showToast("⚠️ 9222 열기 실패: " + (d.detail || "크롬 9222가 꺼져 있는지 확인해 주세요."));
+    return;
   } catch {}
-  showToast("📱 모바일에서는 Chrome 원격 데스크톱으로 PC 화면에 접속해 로그인해 주세요 (모바일 브라우저 로그인은 PC 9222와 별개입니다).");
-  window.open(url, "_blank", "noopener");
+  showToast("⚠️ 로컬 브릿지(8777)가 꺼져 있어 9222에 열 수 없습니다. (일반 크롬에서 로그인하면 9222에 반영되지 않으므로 열지 않았습니다!)");
 }
 function dismissUrgent(key) {
   urgentDismissed[key] = true;
