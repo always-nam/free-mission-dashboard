@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-22 19:07:15",
+  "updated_at": "2026-12-22 20:38:32",
   "items": [
+    {
+      "id": "app_auto_live_1797897293_7",
+      "name": "[스타필드] 스타필드 빌리지 청주 방문 인증 이벤트 +1",
+      "applied_date": "2026-12-22",
+      "announce_date": "",
+      "reward": "경품/기프티콘(상세확인)",
+      "method": "24시간 자동 워커 끝까지 제출 완주",
+      "check_url": "https://forms.gle/cq92VkDSRPNHCuM29",
+      "note": "자동 제출 완료 (12/22 20:38) · 스샷: auto_done_1797939511.png"
+    },
     {
       "id": "app_koreg_1222",
       "name": "[신용보증재단중앙회] 2026 SNS 만족도 조사",
