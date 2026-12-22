@@ -4,7 +4,7 @@
   "mode": "bg-click",
   "run_done_cnt": 9,
   "run_krw": 0,
-  "today_auto_done_cnt": 9,
+  "today_auto_done_cnt": 6,
   "today_auto_krw": 15,
   "today_verified_points": 2020,
   "results": [
@@ -37,49 +37,6 @@
       "target_label": "네이버페이 전환·캐시마켓 교환",
       "usage_guide": "매일 출석 + 무료 드로우 응모 · 네이버페이 전환 및 캐시마켓 기프티콘 교환",
       "detail": "로그인 정상 · 오늘 출석부 등록 확인됨 (보유 500 P · 닉네임 막국수)"
-    },
-    {
-      "time": "09:51",
-      "name": "SSG닷컴 (매일 출석체크 룰렛 · SSG머니)",
-      "url": "https://www.ssg.com/",
-      "status": "로그인정상(유지)",
-      "login_ok": true,
-      "est_krw": 0,
-      "current_point": null,
-      "gained_point": 0,
-      "point_unit": "원",
-      "target_point": 1000,
-      "target_label": "SSG머니 결제",
-      "usage_guide": "매일 출석 룰렛 → 이마트·신세계·스타벅스 1:1 SSG머니 결제",
-      "detail": "[자동재로그인 성공] 크롬 9223 로그인 세션 정상 유지 확인됨"
-    },
-    {
-      "time": "15:11",
-      "name": "예스24 (매일 출석 도장 + YES상품권/포인트)",
-      "url": "https://www.yes24.com/Main/default.aspx",
-      "status": "로그인정상(유지)",
-      "login_ok": true,
-      "est_krw": 0,
-      "current_point": null,
-      "gained_point": 0,
-      "point_unit": "원",
-      "target_point": 1000,
-      "target_label": "YES상품권 교환",
-      "usage_guide": "매일 출석 도장·연속출석 → YES상품권 도서/문구 결제",
-      "detail": "크롬 9223 로그인 세션 정상 유지 확인됨"
-    },
-    {
-      "time": "09:52",
-      "name": "엠브레인 패널파워 (고액 좌담회·온라인 설문)",
-      "url": "https://www.panel.co.kr/survey/survey",
-      "status": "로그인필요",
-      "login_ok": false,
-      "est_krw": 0,
-      "current_point": null,
-      "gained_point": 0,
-      "point_unit": "원",
-      "usage_guide": "좌담회 3~40만원 · 설문 1~3천원 · 10,000원부터 본인 계좌 현금 출금·네이버페이 교환 (앱 신청)",
-      "detail": "미로그인 상태 — 크롬 9223에서 로그인 필요"
     },
     {
       "time": "09:53",
@@ -140,21 +97,6 @@
       "detail": "실제 적립 확인! +10 P (보유 60 XP · 경품/특가 응모 가능)"
     },
     {
-      "time": "15:12",
-      "name": "컬쳐랜드 (매일 출석체크·이벤트 · 컬쳐캐쉬)",
-      "url": "https://www.cultureland.co.kr/main.do",
-      "status": "잔액실측완료",
-      "login_ok": true,
-      "est_krw": 0,
-      "current_point": 0,
-      "gained_point": 0,
-      "point_unit": "원",
-      "target_point": 5000,
-      "target_label": "컬쳐캐쉬 쇼핑·전환 목표",
-      "usage_guide": "컬쳐캐쉬(현금성) → 네이버페이·구글플레이·SSG PAY·GS SHOP 결제",
-      "detail": "로그인 정상(terran8784) · 보유 컬쳐캐쉬 0원 확인됨"
-    },
-    {
       "time": "09:52",
       "name": "이토랜드 (출석 4단계 자동 + 포인트 실측)",
       "url": "https://etoland.co.kr/attendance",
@@ -168,19 +110,6 @@
       "target_label": "10만P 경품 응모 목표",
       "usage_guide": "출석 1,000~2,000P + 추가2회(일 +4,000P+) · 포인트 경품응모·오징어랜드·eTo콘 사용",
       "detail": "실제 적립 확인! +2,000 P (현재 보유 100,522 P · 3단계 완료)"
-    },
-    {
-      "time": "15:12",
-      "name": "OK캐쉬백 (보유 포인트 실측 · 네이버페이 1:1 전환)",
-      "url": "https://okcashbag.com/my/point",
-      "status": "로그인필요",
-      "login_ok": false,
-      "est_krw": 0,
-      "current_point": null,
-      "gained_point": 0,
-      "point_unit": "P",
-      "usage_guide": "네이버페이 1:1 전환 · SK주유소/홈플러스 결제 · 본인 계좌 현금 상환",
-      "detail": "미로그인 상태 — 크롬 9223에서 okcashbag.com 로그인 필요"
     }
   ]
 }
