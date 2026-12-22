@@ -631,6 +631,23 @@
     </div>
   </section>
 
+  <!-- 📅 이달의 미션·마감·발표·실적 통합 캘린더 (놓치는 이벤트 0% 한눈에 체크!) -->
+  <section class="box" style="background:#F8FAFC;">
+    <div class="box-head" style="margin-bottom:10px;">
+      <h2 class="box-title">📅 미션·마감·발표·적립 통합 캘린더 <span class="tag auto" id="calMonthLabel">2026년 12월</span></h2>
+      <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+        <button class="cbtn sm" onclick="shiftCalendarMonth(-1)">◀ 이전달</button>
+        <button class="cbtn sm yellow" onclick="shiftCalendarMonth(0)">오늘</button>
+        <button class="cbtn sm" onclick="shiftCalendarMonth(1)">다음달 ▶</button>
+      </div>
+    </div>
+    <div style="font-size:11.5px;font-weight:800;color:var(--muted);margin-bottom:8px;">
+      날짜를 클릭하면 그날의 <b>💰 실측 적립 · 🏆 응모/발표 · ⏰ 마감 공고</b>를 바로 확인할 수 있습니다.
+    </div>
+    <div id="calendarGrid" style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;"></div>
+    <div id="calendarDetail" style="margin-top:10px;background:#FFFFFF;border:2px solid var(--ink);border-radius:10px;padding:10px 12px;display:none;"></div>
+  </section>
+
   <!-- 내 상황 맞춤 프로필 (나한테 맞는 것만 추천!) -->
   <section class="profile-box">
     <div class="box-head" style="margin-bottom:8px;">
@@ -2317,6 +2334,7 @@ async function boot() {
     const hres = await fetch("./daily_history.json?t=" + Date.now());
     if (hres.ok) {
       const hdata = await hres.json();
+      calendarDaysData = hdata.days || [];
       const days = (hdata.days || []).slice(-7);
       const sumW = days.reduce((s, d) => s + (Number(d.won_gain) || 0), 0);
       const sumP = days.reduce((s, d) => s + (Number(d.pts_gain) || 0), 0);
@@ -2361,6 +2379,7 @@ async function boot() {
     }
   } catch {}
   renderApplied();
+  renderCalendar();
   document.getElementById("logBox").textContent = logs.join("\n") || "로그 없음";
   render();
 }
@@ -2485,6 +2504,121 @@ function dismissAllUrgent() {
   latestUrgentList.forEach(a => { urgentDismissed[a.id + "_" + (a.created_at || "")] = true; });
   localStorage.setItem(LS_URGENT_DISMISSED, JSON.stringify(urgentDismissed));
   renderUrgentAlerts(latestUrgentList);
+}
+
+let calendarDaysData = [];
+let calViewYear = new Date().getFullYear();
+let calViewMonth = new Date().getMonth(); // 0-indexed
+let calSelectedYmd = "";
+
+function shiftCalendarMonth(delta) {
+  if (delta === 0) {
+    const n = new Date();
+    calViewYear = n.getFullYear();
+    calViewMonth = n.getMonth();
+  } else {
+    calViewMonth += delta;
+    if (calViewMonth < 0) { calViewMonth = 11; calViewYear -= 1; }
+    if (calViewMonth > 11) { calViewMonth = 0; calViewYear += 1; }
+  }
+  renderCalendar();
+}
+
+function parseDeadlineYmd(it) {
+  const txt = `${it.cycle || ""} ${it.name || ""}`;
+  let m = txt.match(/(\d{4})[-./](\d{1,2})[-./](\d{1,2})/);
+  if (m) return `${m[1]}-${String(m[2]).padStart(2,"0")}-${String(m[3]).padStart(2,"0")}`;
+  m = txt.match(/~\s*(\d{1,2})[-./](\d{1,2})/);
+  if (m) {
+    const mm = Number(m[1]), dd = Number(m[2]);
+    const yy = (mm === 1 && new Date().getMonth() === 11) ? new Date().getFullYear() + 1 : new Date().getFullYear();
+    return `${yy}-${String(mm).padStart(2,"0")}-${String(dd).padStart(2,"0")}`;
+  }
+  return "";
+}
+
+function renderCalendar() {
+  const grid = document.getElementById("calendarGrid");
+  const lbl = document.getElementById("calMonthLabel");
+  if (!grid) return;
+  if (lbl) lbl.textContent = `${calViewYear}년 ${calViewMonth + 1}월`;
+
+  const dayMap = {};
+  const ensure = (ymd) => {
+    if (!dayMap[ymd]) dayMap[ymd] = { won: 0, pts: 0, applied: [], announce: [], deadlines: [] };
+    return dayMap[ymd];
+  };
+
+  (calendarDaysData || []).forEach(d => {
+    if (d.date) {
+      const b = ensure(d.date);
+      b.won = Number(d.won_gain || 0);
+      b.pts = Number(d.pts_gain || 0);
+    }
+  });
+  allApplied().forEach(a => {
+    if (a.applied_date) ensure(a.applied_date).applied.push(a);
+    if (a.announce_date) ensure(a.announce_date).announce.push(a);
+  });
+  allItems().forEach(it => {
+    const dl = parseDeadlineYmd(it);
+    if (dl) ensure(dl).deadlines.push(it);
+  });
+
+  const firstDay = new Date(calViewYear, calViewMonth, 1).getDay();
+  const lastDate = new Date(calViewYear, calViewMonth + 1, 0).getDate();
+  const todayStr = new Date().toISOString().slice(0, 10);
+  const wdays = ["일","월","화","수","목","금","토"];
+
+  let html = wdays.map((w, idx) => `<div style="text-align:center;font-size:11px;font-weight:900;padding:4px 0;color:${idx===0?'#DC2626':(idx===6?'#2563EB':'#334155')};">${w}</div>`).join("");
+  for (let i = 0; i < firstDay; i++) html += `<div style="min-height:68px;background:#F1F5F9;border-radius:8px;"></div>`;
+
+  for (let d = 1; d <= lastDate; d++) {
+    const ymd = `${calViewYear}-${String(calViewMonth+1).padStart(2,"0")}-${String(d).padStart(2,"0")}`;
+    const info = dayMap[ymd] || { won: 0, pts: 0, applied: [], announce: [], deadlines: [] };
+    const isToday = ymd === todayStr;
+    const isSel = ymd === calSelectedYmd;
+    const bg = isSel ? "#DBEAFE" : (isToday ? "#FEF9C3" : "#FFFFFF");
+    const bd = isSel ? "2.5px solid #2563EB" : (isToday ? "2.5px solid #141414" : "1.5px solid #CBD5E1");
+    const badges = [];
+    if (info.won > 0 || info.pts > 0) badges.push(`<div style="font-size:9.5px;font-weight:900;color:#15803D;background:#DCFCE7;border-radius:4px;padding:1px 3px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">💰+${info.won}원</div>`);
+    if (info.applied.length) badges.push(`<div style="font-size:9.5px;font-weight:900;color:#1D4ED8;background:#DBEAFE;border-radius:4px;padding:1px 3px;margin-top:2px;">📝응모 ${info.applied.length}</div>`);
+    if (info.announce.length) badges.push(`<div style="font-size:9.5px;font-weight:900;color:#B91C1C;background:#FEE2E2;border-radius:4px;padding:1px 3px;margin-top:2px;">🔔발표 ${info.announce.length}</div>`);
+    if (info.deadlines.length) badges.push(`<div style="font-size:9.5px;font-weight:900;color:#9A3412;background:#FFEDD5;border-radius:4px;padding:1px 3px;margin-top:2px;">⏰마감 ${info.deadlines.length}</div>`);
+    html += `<div onclick="selectCalDay('${ymd}')" style="min-height:68px;background:${bg};border:${bd};border-radius:8px;padding:4px 5px;cursor:pointer;overflow:hidden;">
+      <div style="font-size:11px;font-weight:900;color:${isToday?'#141414':'#475569'};">${d}${isToday?'·오늘':''}</div>
+      ${badges.join("")}
+    </div>`;
+  }
+  grid.innerHTML = html;
+  window._calDayMap = dayMap;
+  if (!calSelectedYmd && dayMap[todayStr]) selectCalDay(todayStr);
+}
+
+function selectCalDay(ymd) {
+  calSelectedYmd = ymd;
+  const info = (window._calDayMap || {})[ymd] || { won: 0, pts: 0, applied: [], announce: [], deadlines: [] };
+  const det = document.getElementById("calendarDetail");
+  if (!det) return;
+  det.style.display = "block";
+  const parts = [`<div style="font-size:13px;font-weight:900;margin-bottom:6px;">📅 ${ymd} 상세 일정 &amp; 실적</div>`];
+  if (info.won > 0 || info.pts > 0) {
+    parts.push(`<div style="font-size:12px;font-weight:800;color:#15803D;margin-bottom:4px;">💰 실측 적립: +${fmtMoney(info.won)} · +${Number(info.pts).toLocaleString("ko-KR")} P</div>`);
+  }
+  if (info.announce.length) {
+    parts.push(`<div style="font-size:12px;font-weight:800;color:#B91C1C;margin-top:4px;">🔔 당첨 발표일 (${info.announce.length}건):</div>` +
+      info.announce.map(a => `<div style="font-size:11.5px;padding-left:8px;">• ${a.name} (${a.ai_check_status || '대기'})</div>`).join(""));
+  }
+  if (info.applied.length) {
+    parts.push(`<div style="font-size:12px;font-weight:800;color:#1D4ED8;margin-top:4px;">📝 응모 완료 (${info.applied.length}건):</div>` +
+      info.applied.map(a => `<div style="font-size:11.5px;padding-left:8px;">• ${a.name} — ${a.reward || ''}</div>`).join(""));
+  }
+  if (info.deadlines.length) {
+    parts.push(`<div style="font-size:12px;font-weight:800;color:#9A3412;margin-top:4px;">⏰ 마감 공고 (${info.deadlines.length}건):</div>` +
+      info.deadlines.slice(0, 8).map(it => `<div style="font-size:11.5px;padding-left:8px;display:flex;justify-content:space-between;gap:6px;margin-top:2px;"><span>• ${it.name}</span>${it.url ? `<a href="${it.url}" target="_blank" rel="noopener" style="font-weight:900;color:#2563EB;">열기 ↗</a>` : ''}</div>`).join(""));
+  }
+  if (parts.length === 1) parts.push(`<div style="font-size:12px;color:var(--muted);">이 날짜에 기록된 일정·마감 공고가 없습니다.</div>`);
+  det.innerHTML = parts.join("");
 }
 
 boot();
