@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 19:28:34",
+  "updated_at": "2026-12-22 19:41:18",
   "alerts": [
     {
       "id": "new_event_20261222_15",
@@ -8,8 +8,8 @@
       "label": "신규 이벤트",
       "priority": 3,
       "title": "신규 이벤트 1건 추가!",
-      "body": "새로 수집된 직통/고액 이벤트가 도착했습니다:\n• 7. 2027년 하반기 개관 예정 소사도서관 명칭 공모",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612210038",
+      "body": "진짜 네이버폼 직통 링크로 자동 연결 완료!\n• 2027년 하반기 개관 예정 소사도서관 명칭 공모 (바로 네이버폼 작성 가능)",
+      "url": "https://form.naver.com/response/4OQfBKxNLq5",
       "created_at": "2026-12-22 15:08",
       "resolved": false
     }

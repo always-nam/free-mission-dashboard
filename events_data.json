@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 18:39:39",
+  "updated_at": "2026-12-22 19:40:58",
   "profile": {
     "carrier": "SKT",
     "finance": [
@@ -1046,10 +1046,10 @@
       "track": "트랙2: 허브·웹출석",
       "cat": "네이밍/슬로건(콘테스트코리아)",
       "name": "7. 2027년 하반기 개관 예정 소사도서관 명칭 공모",
-      "method": "AI 초안 10선 중 선택 → 5분 응모",
+      "method": "🤖 AI 직통 폼 자동응모 (막히면 카톡 알림)",
       "reward": "상금 10만~300만원 / 상품권",
       "cycle": "신규공모",
-      "auto_mode": "semi_auto",
+      "auto_mode": "auto_apply_form",
       "priority_today": true,
       "signup": "none",
       "est_min": 5,
@@ -1069,8 +1069,11 @@
         "⑩ [프리미엄형] 더(하반기 개관) — 기본을 넘어 한 단계 높은 품격을 담은 네이밍"
       ],
       "is_new": true,
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612210038",
-      "note": "12/22 15:08 전용수집 + AI초안 10개 생성"
+      "url": "https://form.naver.com/response/4OQfBKxNLq5",
+      "note": "직통 폼 검증 완료 (12/22 19:39) 네이버 폼",
+      "form_scanned": true,
+      "source_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030210001&str_no=202612210038",
+      "is_direct": true
     },
     {
       "id": "live_1797919719_1",
@@ -1091,7 +1094,8 @@
       "guide_type": "hub_raffle",
       "is_new": true,
       "url": "https://eventhouse.kr/sites/index.php?giftcate=2&amp;view=4",
-      "note": "12/22 15:08 3시간 자동 누적"
+      "note": "12/22 15:08 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797919727_2",
@@ -1099,62 +1103,22 @@
       "track": "트랙2: 허브·웹출석",
       "cat": "실시간(이벤트코리아)",
       "name": "[주식회사 마제스타지] [충청남도] 당신의 일상에 태극기를 달아보세요!: 충남 마음배송💌 - 경품: 태극기 네임택 HOT",
-      "method": "허브 상세 → AI 직통 추적",
+      "method": "🤖 AI 직통 폼 자동응모 (막히면 카톡 알림)",
       "reward": "경품/기프티콘(상세확인)",
       "cycle": "신규수집",
-      "auto_mode": "semi_auto",
+      "auto_mode": "auto_apply_form",
       "priority_today": true,
-      "is_direct": false,
+      "is_direct": true,
       "signup": "none",
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
       "is_new": true,
-      "url": "https://www.events.kr/event.php?id=386",
-      "note": "12/22 15:08 3시간 자동 누적"
-    },
-    {
-      "id": "live_1797919727_3",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(이벤트코리아)",
-      "name": "[일산병원] 🎄 국민건강보험 일산병원 유튜브 연말 구독 이벤트 🎅 - 경품: [투썸플레이스] 뉴욕 치즈 피스 케이크 (20명) HOT",
-      "method": "허브 상세 → AI 직통 추적",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "신규수집",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "is_direct": false,
-      "signup": "none",
-      "est_min": 2,
-      "est_krw": 400,
-      "est_label": "무료 추첨 기대값 약 400원",
-      "guide_type": "hub_raffle",
-      "is_new": true,
-      "url": "https://www.events.kr/event.php?id=383",
-      "note": "12/22 15:08 3시간 자동 누적"
-    },
-    {
-      "id": "live_1797919730_4",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(래플판)",
-      "name": "[GIST] 2026 연말결산 이벤트 참여하고 메가커피 아이스 아... +1",
-      "method": "허브 상세 → AI 직통 추적",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "신규수집",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "is_direct": false,
-      "signup": "none",
-      "est_min": 2,
-      "est_krw": 400,
-      "est_label": "무료 추첨 기대값 약 400원",
-      "guide_type": "hub_raffle",
-      "is_new": true,
-      "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31577",
-      "note": "12/22 15:08 3시간 자동 누적"
+      "url": "https://form.naver.com/response/3hNQD1ZgMOa",
+      "note": "직통 폼 검증 완료 (12/22 19:39) 네이버 폼",
+      "form_scanned": true,
+      "source_url": "https://www.events.kr/event.php?id=386"
     },
     {
       "id": "hv_c_1797897274_1",
@@ -1187,7 +1151,8 @@
       "is_new": false,
       "url": "https://www.contestkorea.com/",
       "note": "12/22 08:54 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797897274_2",
@@ -1220,7 +1185,8 @@
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=031410001",
       "note": "12/22 08:54 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797897274_3",
@@ -1253,40 +1219,8 @@
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_code1[0]=98&Txt_code1[1]=27&Txt_code1[2]=28&Txt_code1[3]=29",
       "note": "12/22 08:54 전용수집 + AI초안 10개 생성",
-      "is_direct": false
-    },
-    {
-      "id": "hv_c_1797897274_4",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "네이밍/슬로건(콘테스트코리아)",
-      "name": "제1회 아트파이즈 아트토이 공모전",
-      "method": "AI 초안 10선 중 선택 → 5분 응모",
-      "reward": "상금 10만~300만원 / 상품권",
-      "cycle": "신규공모",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "signup": "none",
-      "est_min": 5,
-      "est_krw": 10000,
-      "est_label": "AI 5분 응모 · 당첨 시 10만~300만",
-      "guide_type": "contest_idea",
-      "idea_drafts": [
-        "① [임팩트형] 오늘을 바꾸는 아트파이즈 아트토이, 내일을 여는 우리의 약속!",
-        "② [공감형] 작은 실천이 만드는 큰 변화, 함께하는 아트파이즈 아트토이",
-        "③ [리듬형] 더 가깝게, 더 새롭게, 모두의 아트파이즈 아트토이!",
-        "④ [미래형] 상상이 현실이 되는 곳, 내일이 기대되는 아트파이즈 아트토이",
-        "⑤ [신뢰형] 기본에 충실하게, 미래에 당당하게 — 믿음으로 잇는 아트파이즈 아트토이",
-        "⑥ [감성형] 당신의 일상에 따뜻한 숨결을 더하다, 아트파이즈 아트토이",
-        "⑦ [참여형] 내가 만들고 우리가 누리는 행복한 아트파이즈 아트토이",
-        "⑧ [간결형] 내일을 켜다, 아트파이즈 아트토이로 빛나다!",
-        "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 아트파이즈 아트토이의 내일",
-        "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 아트파이즈 아트토이!"
-      ],
-      "is_new": false,
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611210002",
-      "note": "12/22 08:54 전용수집 + AI초안 10개 생성",
-      "is_direct": true
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797897274_5",
@@ -1294,10 +1228,10 @@
       "track": "트랙2: 허브·웹출석",
       "cat": "네이밍/슬로건(콘테스트코리아)",
       "name": "7. 봄날엔 4주년 기념 [봄날엔 Ai런 맛 어때?] 공모전",
-      "method": "AI 초안 10선 중 선택 → 5분 응모",
+      "method": "🤖 AI 직통 폼 자동응모 (막히면 카톡 알림)",
       "reward": "상금 10만~300만원 / 상품권",
       "cycle": "신규공모",
-      "auto_mode": "semi_auto",
+      "auto_mode": "auto_apply_form",
       "priority_today": true,
       "signup": "none",
       "est_min": 5,
@@ -1317,9 +1251,11 @@
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 봄날엔 4주년!"
       ],
       "is_new": false,
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612070059",
-      "note": "12/22 08:54 전용수집 + AI초안 10개 생성",
-      "is_direct": true
+      "url": "https://docs.google.com/forms/d/1H2bM69SiWAqEcrwGUfYUR5rCUge5iiE2X49j3bAEnto/viewform?edit_requested=true",
+      "note": "직통 폼 검증 완료 (12/22 19:39) [봄날엔, Ai런 맛은 처음이지?] 공모전 참여 신청폼",
+      "is_direct": true,
+      "form_scanned": true,
+      "source_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031610001&str_no=202612070059"
     },
     {
       "id": "hv_c_1797897274_6",
@@ -1352,7 +1288,8 @@
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612090035",
       "note": "12/22 08:54 전용수집 + AI초안 10개 생성",
-      "is_direct": true
+      "is_direct": true,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797897274_7",
@@ -1385,7 +1322,8 @@
       "is_new": false,
       "url": "https://www.contestkorea.com/boad/bd_iboad/egoread.php?bd=6&seq=13451",
       "note": "12/22 08:54 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "live_1797897280_1",
@@ -1406,7 +1344,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322902-3b276304&amp;go=2&amp;ban=2&amp;bkey=093bdf22e6ce0e1eabb0248e88f5ea65",
-      "note": "12/22 08:54 3시간 자동 누적"
+      "note": "12/22 08:54 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797897280_2",
@@ -1427,7 +1366,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=323582-1f4bd198&amp;go=2&amp;ban=1&amp;bkey=1c18fb255d0d57705054ea8e36dfbc89",
-      "note": "12/22 08:54 3시간 자동 누적"
+      "note": "12/22 08:54 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797897293_3",
@@ -1448,7 +1388,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://rafflepan.com/shop/list.php?ca_id=10",
-      "note": "12/22 08:54 3시간 자동 누적"
+      "note": "12/22 08:54 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797897293_4",
@@ -1469,7 +1410,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46375",
-      "note": "12/22 08:54 3시간 자동 누적"
+      "note": "12/22 08:54 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797897293_5",
@@ -1490,7 +1432,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46367",
-      "note": "12/22 08:54 3시간 자동 누적"
+      "note": "12/22 08:54 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797897293_6",
@@ -1511,7 +1454,8 @@
       "guide_type": "sns_comment",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31573",
-      "note": "12/22 08:54 3시간 자동 누적"
+      "note": "12/22 08:54 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797897293_7",
@@ -1519,20 +1463,22 @@
       "track": "트랙2: 허브·웹출석",
       "cat": "실시간(래플판)",
       "name": "[스타필드] 스타필드 빌리지 청주 방문 인증 이벤트 +1",
-      "method": "허브 상세 → AI 직통 추적",
+      "method": "🤖 AI 직통 폼 자동응모 (막히면 카톡 알림)",
       "reward": "경품/기프티콘(상세확인)",
       "cycle": "신규수집",
-      "auto_mode": "semi_auto",
+      "auto_mode": "auto_apply_form",
       "priority_today": true,
-      "is_direct": false,
+      "is_direct": true,
       "signup": "none",
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
       "is_new": false,
-      "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31571",
-      "note": "12/22 08:54 3시간 자동 누적"
+      "url": "https://forms.gle/cq92VkDSRPNHCuM29",
+      "note": "직통 폼 검증 완료 (12/22 19:40) [스타필드] 스타필드 빌리지 청주 방문 인증 이벤트",
+      "form_scanned": true,
+      "source_url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31571"
     },
     {
       "id": "live_1797897293_8",
@@ -1553,7 +1499,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31563",
-      "note": "12/22 08:54 3시간 자동 누적"
+      "note": "12/22 08:54 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797897293_9",
@@ -1574,7 +1521,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=free&wr_id=23466",
-      "note": "12/22 08:54 3시간 자동 누적"
+      "note": "12/22 08:54 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797831868_1",
@@ -1607,7 +1555,8 @@
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797831868_2",
@@ -1640,7 +1589,8 @@
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=030210001",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797831868_3",
@@ -1673,7 +1623,8 @@
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?Txt_bcode=030510001",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797831868_4",
@@ -1706,7 +1657,8 @@
       "is_new": false,
       "url": "https://www.contestkorea.com/boad/bd_qak/egoread.php?bd=24&seq=4761",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797831868_5",
@@ -1739,7 +1691,8 @@
       "is_new": false,
       "url": "https://www.contestkorea.com/boad/bd_qak/egoread.php?bd=24&seq=4649",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797831868_6",
@@ -1772,7 +1725,8 @@
       "is_new": false,
       "url": "https://www.contestkorea.com/boad/bd_qak/egoread.php?bd=24&seq=6321",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797831868_7",
@@ -1805,7 +1759,8 @@
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_code1[0]=30&Txt_code1[1]=76",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797831868_8",
@@ -1838,7 +1793,8 @@
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612040035",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
-      "is_direct": true
+      "is_direct": true,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797831868_9",
@@ -1846,10 +1802,10 @@
       "track": "트랙2: 허브·웹출석",
       "cat": "네이밍/슬로건(콘테스트코리아)",
       "name": "2027년도 서울특별시의회 청년 학술 논문 공모전 주제 제안",
-      "method": "AI 초안 10선 중 선택 → 5분 응모",
+      "method": "🤖 AI 직통 폼 자동응모 (막히면 카톡 알림)",
       "reward": "상금 10만~300만원 / 상품권",
       "cycle": "신규공모",
-      "auto_mode": "semi_auto",
+      "auto_mode": "auto_apply_form",
       "priority_today": true,
       "signup": "none",
       "est_min": 5,
@@ -1869,9 +1825,11 @@
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 서울특별시의회 청년!"
       ],
       "is_new": false,
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612030016",
-      "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
-      "is_direct": true
+      "url": "https://naver.me/56XWrvOh",
+      "note": "직통 폼 검증 완료 (12/22 19:40) 네이버 폼",
+      "is_direct": true,
+      "form_scanned": true,
+      "source_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612030016"
     },
     {
       "id": "hv_c_1797831868_10",
@@ -1904,7 +1862,8 @@
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612110018",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
-      "is_direct": true
+      "is_direct": true,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797831871_11",
@@ -1937,7 +1896,8 @@
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113011",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "live_1797831875_1",
@@ -1958,7 +1918,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=323041-b1595314&amp;go=2&amp;ban=2&amp;bkey=0e2fcad4a1b7ceed00f3d38c95763f6f",
-      "note": "12/21 14:44 3시간 자동 누적"
+      "note": "12/21 14:44 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797831883_2",
@@ -1979,7 +1940,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://www.events.kr/event.php?id=381",
-      "note": "12/21 14:44 3시간 자동 누적"
+      "note": "12/21 14:44 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797831886_3",
@@ -2000,7 +1962,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46360",
-      "note": "12/21 14:44 3시간 자동 누적"
+      "note": "12/21 14:44 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797809454_1",
@@ -2033,7 +1996,8 @@
       "is_new": false,
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612040009",
       "note": "12/21 08:30 전용수집 + AI초안 10개 생성",
-      "is_direct": true
+      "is_direct": true,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797809456_2",
@@ -2066,7 +2030,8 @@
       "is_new": false,
       "url": "https://www.wevity.com/?c=event&amp;s=1&gub=1&cidx=57",
       "note": "12/21 08:30 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797809456_3",
@@ -2099,40 +2064,8 @@
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112589",
       "note": "12/21 08:30 전용수집 + AI초안 10개 생성",
-      "is_direct": false
-    },
-    {
-      "id": "hv_c_1797809456_4",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "네이밍/슬로건(위비티(공모전))",
-      "name": "한국벤처투자 스타트업에 날개를 대국민 AI 영상 공모전",
-      "method": "AI 초안 10선 중 선택 → 5분 응모",
-      "reward": "상금 10만~300만원 / 상품권",
-      "cycle": "신규공모",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "signup": "none",
-      "est_min": 5,
-      "est_krw": 10000,
-      "est_label": "AI 5분 응모 · 당첨 시 10만~300만",
-      "guide_type": "contest_idea",
-      "idea_drafts": [
-        "① [임팩트형] 오늘을 바꾸는 한국벤처투자 스타트업에, 내일을 여는 우리의 약속!",
-        "② [공감형] 작은 실천이 만드는 큰 변화, 함께하는 한국벤처투자 스타트업에",
-        "③ [리듬형] 더 가깝게, 더 새롭게, 모두의 한국벤처투자 스타트업에!",
-        "④ [미래형] 상상이 현실이 되는 곳, 내일이 기대되는 한국벤처투자 스타트업에",
-        "⑤ [신뢰형] 기본에 충실하게, 미래에 당당하게 — 믿음으로 잇는 한국벤처투자 스타트업에",
-        "⑥ [감성형] 당신의 일상에 따뜻한 숨결을 더하다, 한국벤처투자 스타트업에",
-        "⑦ [참여형] 내가 만들고 우리가 누리는 행복한 한국벤처투자 스타트업에",
-        "⑧ [간결형] 내일을 켜다, 한국벤처투자 스타트업에로 빛나다!",
-        "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 한국벤처투자 스타트업에의 내일",
-        "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 한국벤처투자 스타트업에!"
-      ],
-      "is_new": false,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112682",
-      "note": "12/21 08:30 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797809456_5",
@@ -2165,7 +2098,8 @@
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
       "note": "12/21 08:30 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_f_1797809459_6",
@@ -2186,7 +2120,8 @@
       "is_new": false,
       "url": "https://cafe.naver.com/sk77lee/37000",
       "note": "12/21 08:30 좌담회 전용수집",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_f_1797809459_7",
@@ -2207,7 +2142,8 @@
       "is_new": false,
       "url": "https://cafe.naver.com/sk77lee/37003",
       "note": "12/21 08:30 좌담회 전용수집",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "live_1797809459_1",
@@ -2228,7 +2164,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=323123-2643366b&amp;go=2&amp;ban=1&amp;bkey=43140446d028d262a7f057f39b458c04",
-      "note": "12/21 08:30 3시간 자동 누적"
+      "note": "12/21 08:30 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797809459_2",
@@ -2249,7 +2186,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=320822-86df69de&amp;go=2&amp;ban=1&amp;bkey=962ac2ea6d28fe009cff5e4c9564ee37",
-      "note": "12/21 08:30 3시간 자동 누적"
+      "note": "12/21 08:30 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797809470_3",
@@ -2270,7 +2208,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46358",
-      "note": "12/21 08:30 3시간 자동 누적"
+      "note": "12/21 08:30 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797809470_4",
@@ -2291,7 +2230,8 @@
       "guide_type": "sns_comment",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31554",
-      "note": "12/21 08:30 3시간 자동 누적"
+      "note": "12/21 08:30 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797809470_5",
@@ -2312,7 +2252,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=hdeal&wr_id=72212",
-      "note": "12/21 08:30 3시간 자동 누적"
+      "note": "12/21 08:30 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797767070_1",
@@ -2345,40 +2286,8 @@
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112285",
       "note": "12/20 20:44 전용수집 + AI초안 10개 생성",
-      "is_direct": false
-    },
-    {
-      "id": "hv_c_1797767070_2",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "네이밍/슬로건(위비티(공모전))",
-      "name": "2026 AI 플레이 콘텐츠 제작 공모전",
-      "method": "AI 초안 10선 중 선택 → 5분 응모",
-      "reward": "상금 10만~300만원 / 상품권",
-      "cycle": "신규공모",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "signup": "none",
-      "est_min": 5,
-      "est_krw": 10000,
-      "est_label": "AI 5분 응모 · 당첨 시 10만~300만",
-      "guide_type": "contest_idea",
-      "idea_drafts": [
-        "① [임팩트형] 오늘을 바꾸는 AI 플레이, 내일을 여는 우리의 약속!",
-        "② [공감형] 작은 실천이 만드는 큰 변화, 함께하는 AI 플레이",
-        "③ [리듬형] 더 가깝게, 더 새롭게, 모두의 AI 플레이!",
-        "④ [미래형] 상상이 현실이 되는 곳, 내일이 기대되는 AI 플레이",
-        "⑤ [신뢰형] 기본에 충실하게, 미래에 당당하게 — 믿음으로 잇는 AI 플레이",
-        "⑥ [감성형] 당신의 일상에 따뜻한 숨결을 더하다, AI 플레이",
-        "⑦ [참여형] 내가 만들고 우리가 누리는 행복한 AI 플레이",
-        "⑧ [간결형] 내일을 켜다, AI 플레이로 빛나다!",
-        "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 AI 플레이의 내일",
-        "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, AI 플레이!"
-      ],
-      "is_new": false,
-      "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
-      "note": "12/20 20:44 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797767070_3",
@@ -2411,7 +2320,8 @@
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112732",
       "note": "12/20 20:44 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "live_1797767085_1",
@@ -2432,28 +2342,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46351",
-      "note": "12/20 20:44 3시간 자동 누적"
-    },
-    {
-      "id": "live_1797767085_2",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(래플판)",
-      "name": "포럼 사전등록 하고 경품 이벤트 +2",
-      "method": "허브 상세 → AI 직통 추적",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "신규수집",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "is_direct": false,
-      "signup": "none",
-      "est_min": 2,
-      "est_krw": 400,
-      "est_label": "무료 추첨 기대값 약 400원",
-      "guide_type": "hub_raffle",
-      "is_new": false,
-      "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31548",
-      "note": "12/20 20:44 3시간 자동 누적"
+      "note": "12/20 20:44 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797745467_1",
@@ -2486,7 +2376,8 @@
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112601",
       "note": "12/20 14:44 전용수집 + AI초안 10개 생성",
-      "is_direct": false
+      "is_direct": false,
+      "form_scanned": true
     },
     {
       "id": "hv_c_1797745467_2",
@@ -2519,28 +2410,8 @@
       "is_new": false,
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112568",
       "note": "12/20 14:44 전용수집 + AI초안 10개 생성",
-      "is_direct": false
-    },
-    {
-      "id": "live_1797745480_1",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(래플판)",
-      "name": "[신용보증재단중앙회] SNS 만족도 조사 참여하고 네이버페이 1만... +1",
-      "method": "허브 상세 → AI 직통 추적",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "신규수집",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
       "is_direct": false,
-      "signup": "owned",
-      "est_min": 2,
-      "est_krw": 500,
-      "est_label": "SNS 추첨 기대값 약 500원",
-      "guide_type": "sns_comment",
-      "is_new": false,
-      "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31546",
-      "note": "12/20 14:44 3시간 자동 누적"
+      "form_scanned": true
     },
     {
       "id": "live_1797723051_1",
@@ -2561,7 +2432,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46342",
-      "note": "12/20 08:30 3시간 자동 누적"
+      "note": "12/20 08:30 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797723051_2",
@@ -2582,7 +2454,8 @@
       "guide_type": "sns_comment",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31542",
-      "note": "12/20 08:30 3시간 자동 누적"
+      "note": "12/20 08:30 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797682105_1",
@@ -2603,7 +2476,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46333",
-      "note": "12/19 21:08 3시간 자동 누적"
+      "note": "12/19 21:08 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797660499_1",
@@ -2624,7 +2498,8 @@
       "guide_type": "hub_raffle",
       "is_new": false,
       "url": "https://www.events.kr/event.php?id=380",
-      "note": "12/19 15:08 3시간 자동 누적"
+      "note": "12/19 15:08 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797660503_2",
@@ -2645,7 +2520,8 @@
       "guide_type": "survey",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&amp;wr_id=93164",
-      "note": "12/19 15:08 3시간 자동 누적"
+      "note": "12/19 15:08 3시간 자동 누적",
+      "form_scanned": true
     },
     {
       "id": "live_1797660503_3",
