@@ -2395,7 +2395,7 @@ function renderUrgentAlerts(list) {
     const isCrit = a.priority === 1;
     const bg = isCrit ? "#FFFFFF" : "#FFFBEB";
     const openBtn = a.url ? `<a class="cbtn sm red" href="${a.url}" target="_blank" rel="noopener" style="text-decoration:none;">🔗 바로 확인 ↗</a>` : "";
-    const login9222Btn = (a.category === "login_lost" && a.url) ? `<button class="cbtn sm blue" onclick="open9222Login('${a.url.replace(/'/g, "\\'")}')">🔑 9223 로그인창 열기</button>` : "";
+    const login9222Btn = ((a.category === "login_lost" || a.category === "manual_action") && a.url) ? `<button class="cbtn sm blue" onclick="open9222Login('${a.url.replace(/'/g, "\\'")}')">🔑 9223 로그인창 열기</button>` : "";
     return `<div style="background:${bg};border:2px solid #141414;border-radius:10px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
       <div style="flex:1;min-width:220px;">
         <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:3px;">
