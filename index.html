@@ -2396,6 +2396,12 @@ function renderUrgentAlerts(list) {
     const bg = isCrit ? "#FFFFFF" : "#FFFBEB";
     const openBtn = a.url ? `<a class="cbtn sm red" href="${a.url}" target="_blank" rel="noopener" style="text-decoration:none;">🔗 바로 확인 ↗</a>` : "";
     const login9222Btn = ((a.category === "login_lost" || a.category === "manual_action") && a.url) ? `<button class="cbtn sm blue" onclick="open9222Login('${a.url.replace(/'/g, "\\'")}')">🔑 9223 로그인창 열기</button>` : "";
+    const isNewQ = String(a.title || "").includes("[새 질문]");
+    const qHint = isNewQ ? ((String(a.body || "").match(/•\s*([^\n]+)/) || [])[1] || "새 질문 항목").trim() : "";
+    const quickLearnBar = isNewQ ? `<div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;">
+      <input type="text" id="ql_${key}" placeholder="여기에 [${qHint.slice(0,22)}] 답변 입력..." style="flex:1;min-width:180px;padding:6px 10px;border:2px solid #141414;border-radius:8px;font-size:12px;font-weight:700;" />
+      <button class="cbtn sm green" onclick="quickLearnAndRetry('${key}', '${qHint.replace(/'/g, "\\'")}', '${String(a.id || '').replace(/^newq_/, '')}')">💾 저장 후 설문 이어하기</button>
+    </div>` : "";
     return `<div style="background:${bg};border:2px solid #141414;border-radius:10px;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
       <div style="flex:1;min-width:220px;">
         <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:3px;">
@@ -2404,6 +2410,7 @@ function renderUrgentAlerts(list) {
           <span style="font-size:11px;color:var(--muted);">${a.created_at || ''}</span>
         </div>
         <div style="font-size:12px;color:#334155;white-space:pre-line;line-height:1.45;">${a.body || ''}</div>
+        ${quickLearnBar}
       </div>
       <div style="display:flex;gap:6px;align-items:center;flex-shrink:0;flex-wrap:wrap;">
         ${login9222Btn}
@@ -2412,6 +2419,24 @@ function renderUrgentAlerts(list) {
       </div>
     </div>`;
   }).join("");
+}
+async function quickLearnAndRetry(key, qHint, retryId) {
+  const inp = document.getElementById("ql_" + key);
+  const val = (inp ? inp.value : "").trim();
+  if (!val) return showToast("답변 내용을 먼저 입력해 주세요!");
+  autoForm.learned_answers = autoForm.learned_answers || {};
+  autoForm.learned_answers[qHint] = val;
+  localStorage.setItem(LS_AUTOFORM, JSON.stringify(autoForm));
+  renderMasterProfileUI();
+  try {
+    await fetch("http://127.0.0.1:8777/api/learn-answer", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ key: qHint, value: val, retry_id: retryId })
+    });
+  } catch {}
+  dismissUrgent(key);
+  showToast(`🧠 '${qHint}' 프로필 자동 저장 완료! 다음 워커 사이클에서 해당 설문을 자동으로 이어서 진행합니다.`);
 }
 async function openAllLostLogins9223() {
   const active = latestUrgentList.filter(a => !a.resolved && a.category === "login_lost" && a.url && !urgentDismissed[a.id + "_" + (a.created_at || "")]);
