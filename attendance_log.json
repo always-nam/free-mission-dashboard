@@ -1,10 +1,10 @@
 {
-  "ran_at": "2026-12-22 15:13:25",
+  "ran_at": "2026-12-22 18:43:11",
   "verified_mode": true,
   "mode": "bg-click",
   "run_done_cnt": 9,
   "run_krw": 0,
-  "today_auto_done_cnt": 6,
+  "today_auto_done_cnt": 7,
   "today_auto_krw": 15,
   "today_verified_points": 2020,
   "results": [
@@ -69,17 +69,19 @@
       "detail": "실제 적립 확인! +15원 (현재 보유 7,137원 · 1건 랜덤 체류 완료)"
     },
     {
-      "time": "15:12",
+      "time": "18:42",
       "name": "패널나우 (매일 출석체크·빠른 현금 설문 · 2천원 출금)",
-      "url": "https://www.panelnow.co.kr/home",
-      "status": "수동확인(캡차)",
-      "login_ok": false,
+      "url": "https://panelnow.co.kr/home",
+      "status": "출석완료(유지)",
+      "login_ok": true,
       "est_krw": 0,
-      "current_point": null,
+      "current_point": 3,
       "gained_point": 0,
       "point_unit": "P",
+      "target_point": 2000,
+      "target_label": "수수료 무료 현금 출금",
       "usage_guide": "매일 출석·퀵서베이·설문 → 2,000P부터 수수료 무료 현금 출금",
-      "detail": "캡차 감지 중단 — 로그인 화면에 캡차/보안(captcha_widget) 감지 — 수동 로그인 필요"
+      "detail": "로그인 정상(막국수) · 보유 3 P (출금까지 1,997 P 남음)"
     },
     {
       "time": "09:54",
