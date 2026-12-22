@@ -125,19 +125,6 @@
       "detail": "캡차 감지 중단 — 로그인 화면에 캡차/보안(captcha_widget) 감지 — 수동 로그인 필요"
     },
     {
-      "time": "09:55",
-      "name": "쿨엔조이 (매일 출석체크 + IT 경품 래플)",
-      "url": "https://coolenjoy.net/",
-      "status": "로그인필요",
-      "login_ok": false,
-      "est_krw": 0,
-      "current_point": null,
-      "gained_point": 0,
-      "point_unit": "P",
-      "usage_guide": "PC 커뮤니티 매일 출석·활동 포인트 → 경품 응모",
-      "detail": "미로그인 상태 — 크롬 9223에서 로그인 필요 (자동재로그인 시도: 크롬 9223에 저장된 자동완성 비밀번호 없음 (1회 로그인 후 비밀번호 저장 필요))"
-    },
-    {
       "time": "09:54",
       "name": "퀘이사존 (매일 출석체크 + 연속출석 보너스)",
       "url": "https://quasarzone.com/users/attendance",

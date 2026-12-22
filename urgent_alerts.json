@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 18:12:47",
+  "updated_at": "2026-12-22 18:30:31",
   "alerts": [
     {
       "id": "login_lost_okcashbag.com",
@@ -10,18 +10,6 @@
       "title": "OK캐쉬백 (보유 포인트 실측 · 네이버페이 1:1 전환) 로그인 풀림!",
       "body": "💡 로그인 방식: 🟡 카카오 간편로그인 (akrrnrtn@naver.com)\n오늘 미션을 아직 완료하지 못했는데 크롬 9223 세션이 끊겼고 자동 재로그인도 통과하지 못했습니다.\n상태: 미로그인 상태 — 크롬 9223에서 okcashbag.com 로그인 필요\n아래 버튼으로 9223 로그인 창을 열어 1회 로그인(비밀번호 저장)해 주세요.",
       "url": "https://okcashbag.com/my/point",
-      "created_at": "2026-12-22 15:13",
-      "resolved": false
-    },
-    {
-      "id": "login_lost_coolenjoy.net",
-      "category": "login_lost",
-      "emoji": "🔴",
-      "label": "로그인 풀림",
-      "priority": 1,
-      "title": "쿨엔조이 (매일 출석체크 + IT 경품 래플) 로그인 풀림!",
-      "body": "💡 로그인 방식: 🔑 일반 ID: akrrnrtn (닉네임 미카쭈앙)\n오늘 미션을 아직 완료하지 못했는데 크롬 9223 세션이 끊겼고 자동 재로그인도 통과하지 못했습니다.\n상태: 미로그인 상태 — 크롬 9223에서 로그인 필요 (자동재로그인 시도: 크롬 9223에 저장된 자동완성 비밀번호 없음 (1회 로그인 후 비밀번호 저장 필요))\n아래 버튼으로 9223 로그인 창을 열어 1회 로그인(비밀번호 저장)해 주세요.",
-      "url": "https://coolenjoy.net/",
       "created_at": "2026-12-22 15:13",
       "resolved": false
     },
