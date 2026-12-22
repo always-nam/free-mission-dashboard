@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 21:59:28",
+  "updated_at": "2026-12-23 00:02:08",
   "profile": {
     "carrier": "SKT",
     "finance": [
@@ -4096,31 +4096,6 @@
       "note": "12/16 08:31 3시간 자동 누적",
       "form_scanned": true,
       "blog_decoded": true
-    },
-    {
-      "id": "live_1797377474_2",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(이벤트하우스)",
-      "name": "인천시사회서비스원 메가MGC커피 쿠폰 5천원... 12.15 ~ 12.22 (D-6)",
-      "method": "🤖 AI 직통 폼 자동응모 (막히면 위 공란 알림)",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "신규수집",
-      "auto_mode": "auto_apply_form",
-      "priority_today": true,
-      "is_direct": true,
-      "signup": "required",
-      "est_min": 4,
-      "est_krw": 2500,
-      "est_label": "선정 시 1~3만원 (기대 2,500원)",
-      "guide_type": "review_trial",
-      "is_new": false,
-      "url": "https://naver.me/GUT4Axdo",
-      "note": "직통 폼 검증 완료 (12/22 20:23) 네이버 폼",
-      "form_scanned": true,
-      "blog_decoded": true,
-      "source_url": "https://eventhouse.kr/sites/fgo.php?fnum=323045-8c513a20&go=2&ban=1&bkey=8c4c4b404952e1f76ba8d5ac3ad159b8",
-      "deadline": "2026-12-22"
     },
     {
       "id": "live_1797377474_3",
