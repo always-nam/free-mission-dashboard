@@ -1,6 +1,32 @@
 {
-  "updated_at": "2026-12-22 21:03:13",
+  "updated_at": "2026-12-22 21:16:56",
   "items": [
+    {
+      "id": "app_auto_live_1797306371_1",
+      "name": "[사이버한국외대] [EVENT] 사이버한국외대 NO.1 대학 소문내기 이벤트 - 경품: 배달의민족 상품권 1만 원권 HOT",
+      "applied_date": "2026-12-22",
+      "announce_date": "",
+      "reward": "경품/기프티콘(상세확인)",
+      "method": "24시간 자동 워커 끝까지 제출 완주",
+      "check_url": "https://forms.gle/jvm3e1oViFP8cCGe7",
+      "before_shot": "auto_before_1797941811.png",
+      "done_shot": "auto_done_1797941816.png",
+      "filled_qa": [
+        {
+          "q": "블로그 닉네임",
+          "a": "막국수"
+        },
+        {
+          "q": "이름",
+          "a": "남대현"
+        },
+        {
+          "q": "연락처",
+          "a": "010-****-8781"
+        }
+      ],
+      "note": "자동 제출 완료 (12/22 21:16) · 스샷: auto_done_1797941816.png"
+    },
     {
       "id": "app_auto_live_1797421330_4",
       "name": "[베리타스커넥트] 🎬 남서울대 랜선 캠퍼스투어 EVENT 💙 - 경품: 네이버페이 포인트 20,000원권 5명 HOT",
