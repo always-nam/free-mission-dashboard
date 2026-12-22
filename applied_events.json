@@ -1,6 +1,16 @@
 {
-  "updated_at": "2026-12-17 09:24:00",
+  "updated_at": "2026-12-22 19:07:15",
   "items": [
+    {
+      "id": "app_koreg_1222",
+      "name": "[신용보증재단중앙회] 2026 SNS 만족도 조사",
+      "applied_date": "2026-12-22",
+      "announce_date": "2026-12-29",
+      "reward": "네이버페이 포인트 1만원권 (500명 추첨)",
+      "method": "구글폼 1~9p 38문항 + 유튜브 구독·인스타 팔로우 인증 첨부 100% 완주",
+      "check_url": "https://www.instagram.com/koreg_official/",
+      "note": "조사 종료 후 개별 문자 안내 예정 · 완료 스샷(koreg_submitted_final.png)"
+    },
     {
       "id": "app_seoul_history_1215",
       "name": "[서울역사편찬원] 서울근현대사자료집 10권 역사 퀴즈",
