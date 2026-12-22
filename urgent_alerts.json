@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 18:43:11",
+  "updated_at": "2026-12-22 18:56:33",
   "alerts": [
     {
       "id": "newq_hv_c_1797897274_4",
@@ -11,6 +11,18 @@
       "body": "프로필에 없는 항목이 있어 멈췄습니다:\n• 제1회 서울국제AI광고영상제 SIADAFF  Txt_w\n대시보드 프로필에 추가하거나 링크에서 직접 입력해 주세요.",
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202611210002",
       "created_at": "2026-12-22 18:39",
+      "resolved": false
+    },
+    {
+      "id": "submit_ready_koreg_1222",
+      "category": "manual_action",
+      "emoji": "✋",
+      "label": "수동 확인 필요",
+      "priority": 1,
+      "title": "[제출직전 97% 완료!] 신용보증재단중앙회 네이버페이 1만원 (500명 추첨 · 오늘 마감)",
+      "body": "1~9페이지 37개 문항(성별·40대·직장인·주관식·남대현·010-4527-8781) 전부 자동 입력·임시저장 완료!\n딱 마지막 38번(유튜브 구독·인스타 팔로우 캡처 첨부) 후 [제출]만 누르시면 됩니다.",
+      "url": "https://forms.gle/Dq1HSZrZS29YW9qcA",
+      "created_at": "2026-12-22 18:56",
       "resolved": false
     },
     {
