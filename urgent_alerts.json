@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 08:58:10",
+  "updated_at": "2026-12-22 09:00:35",
   "alerts": [
     {
       "id": "login_9223_quasar",
@@ -122,54 +122,6 @@
       "resolved": false
     },
     {
-      "id": "login_lost_panelnow.co.kr",
-      "category": "login_lost",
-      "emoji": "🔴",
-      "label": "로그인 풀림",
-      "priority": 1,
-      "title": "패널나우 (매일 출석체크·빠른 현금 설문 · 2천원 출금) 로그인 풀림!",
-      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9223 세션이 끊겼고 자동 재로그인도 통과하지 못했습니다.\n상태: 미로그인 상태 — 크롬 9223에서 로그인 필요\n아래 버튼으로 9223 로그인 창을 열어 1회 로그인(비밀번호 저장)해 주세요.",
-      "url": "https://www.panelnow.co.kr/home",
-      "created_at": "2026-12-21 17:50",
-      "resolved": false
-    },
-    {
-      "id": "login_lost_ssg.com",
-      "category": "login_lost",
-      "emoji": "🔴",
-      "label": "로그인 풀림",
-      "priority": 1,
-      "title": "SSG닷컴 (매일 출석체크 룰렛 · SSG머니) 로그인 풀림!",
-      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9223 세션이 끊겼고 자동 재로그인도 통과하지 못했습니다.\n상태: Page.inner_text: Target page, context or browser has been closed\nCall log:\n  - w\n아래 버튼으로 9223 로그인 창을 열어 1회 로그인(비밀번호 저장)해 주세요.",
-      "url": "https://www.ssg.com/",
-      "created_at": "2026-12-22 08:58",
-      "resolved": false
-    },
-    {
-      "id": "login_lost_pay.naver.com",
-      "category": "login_lost",
-      "emoji": "🔴",
-      "label": "로그인 풀림",
-      "priority": 1,
-      "title": "네이버페이 클릭 적립 (랜덤 분산 자동 + 원 실측) 로그인 풀림!",
-      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9223 세션이 끊겼고 자동 재로그인도 통과하지 못했습니다.\n상태: Page.inner_text: Target page, context or browser has been closed\n아래 버튼으로 9223 로그인 창을 열어 1회 로그인(비밀번호 저장)해 주세요.",
-      "url": "https://point.pay.naver.com/pc/main?from=npaypoint_point",
-      "created_at": "2026-12-22 08:58",
-      "resolved": false
-    },
-    {
-      "id": "login_lost_etoland.co.kr",
-      "category": "login_lost",
-      "emoji": "🔴",
-      "label": "로그인 풀림",
-      "priority": 1,
-      "title": "이토랜드 (출석 4단계 자동 + 포인트 실측) 로그인 풀림!",
-      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9223 세션이 끊겼고 자동 재로그인도 통과하지 못했습니다.\n상태: 미로그인 상태 — 크롬 9223에서 1회 로그인(로그인 유지) 필요 (자동재로그인 시도: 자동 재로그인 오류: Page.inner_text: Target page, context or browser has been cl)\n아래 버튼으로 9223 로그인 창을 열어 1회 로그인(비밀번호 저장)해 주세요.",
-      "url": "https://etoland.co.kr/attendance",
-      "created_at": "2026-12-22 08:58",
-      "resolved": false
-    },
-    {
       "id": "captcha_panelnow.co.kr",
       "category": "manual_action",
       "emoji": "✋",
@@ -179,6 +131,54 @@
       "body": "자동 재로그인 중 캡차/보안인증이 감지되어 안전하게 중단했습니다.\n상태: 캡차 감지 중단 — 로그인 화면에 캡차/보안(captcha_widget) 감지 — 수동 로그인 필요\n크롬 9223에서 직접 확인해 주세요.",
       "url": "https://www.panelnow.co.kr/home",
       "created_at": "2026-12-22 08:58",
+      "resolved": false
+    },
+    {
+      "id": "login_lost_ssg.com",
+      "category": "login_lost",
+      "emoji": "🔴",
+      "label": "로그인 풀림",
+      "priority": 1,
+      "title": "SSG닷컴 (매일 출석체크 룰렛 · SSG머니) 로그인 풀림!",
+      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9223 세션이 끊겼고 자동 재로그인도 통과하지 못했습니다.\n상태: 미로그인 상태 — 크롬 9223에서 로그인 필요\n아래 버튼으로 9223 로그인 창을 열어 1회 로그인(비밀번호 저장)해 주세요.",
+      "url": "https://www.ssg.com/",
+      "created_at": "2026-12-22 09:00",
+      "resolved": false
+    },
+    {
+      "id": "login_lost_okcashbag.com",
+      "category": "login_lost",
+      "emoji": "🔴",
+      "label": "로그인 풀림",
+      "priority": 1,
+      "title": "OK캐쉬백 (보유 포인트 실측 · 네이버페이 1:1 전환) 로그인 풀림!",
+      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9223 세션이 끊겼고 자동 재로그인도 통과하지 못했습니다.\n상태: 미로그인 상태 — 크롬 9223에서 okcashbag.com 로그인 필요\n아래 버튼으로 9223 로그인 창을 열어 1회 로그인(비밀번호 저장)해 주세요.",
+      "url": "https://okcashbag.com/my/point",
+      "created_at": "2026-12-22 09:00",
+      "resolved": false
+    },
+    {
+      "id": "login_lost_pay.naver.com",
+      "category": "login_lost",
+      "emoji": "🔴",
+      "label": "로그인 풀림",
+      "priority": 1,
+      "title": "네이버페이 클릭 적립 (랜덤 분산 자동 + 원 실측) 로그인 풀림!",
+      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9223 세션이 끊겼고 자동 재로그인도 통과하지 못했습니다.\n상태: 미로그인 상태 — 크롬 9223에서 네이버 로그인(상태 유지) 필요\n아래 버튼으로 9223 로그인 창을 열어 1회 로그인(비밀번호 저장)해 주세요.",
+      "url": "https://point.pay.naver.com/pc/main?from=npaypoint_point",
+      "created_at": "2026-12-22 09:00",
+      "resolved": false
+    },
+    {
+      "id": "login_lost_yes24.com",
+      "category": "login_lost",
+      "emoji": "🔴",
+      "label": "로그인 풀림",
+      "priority": 1,
+      "title": "예스24 (매일 출석 도장 + YES상품권/포인트) 로그인 풀림!",
+      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9223 세션이 끊겼고 자동 재로그인도 통과하지 못했습니다.\n상태: 미로그인 상태 — 크롬 9223에서 로그인 필요 (자동재로그인 시도: 크롬 9223 카카오 메인 세션 만료 — 카카오 1회 로그인 필요)\n아래 버튼으로 9223 로그인 창을 열어 1회 로그인(비밀번호 저장)해 주세요.",
+      "url": "https://www.yes24.com/Main/default.aspx",
+      "created_at": "2026-12-22 09:00",
       "resolved": false
     }
   ]
