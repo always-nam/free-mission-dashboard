@@ -566,6 +566,27 @@
     <div id="urgentAlertList" style="display:flex;flex-direction:column;gap:8px;"></div>
   </section>
 
+  <!-- 🔥 오늘 마감 임박 공고 (D-0 최우선 자동 상단 노출!) -->
+  <section class="box" id="todayDeadlineBox" style="background:#FFF1F2;border-color:#DC2626;display:none;">
+    <div class="box-head" style="margin-bottom:8px;">
+      <h2 class="box-title" style="color:#B91C1C;">🔥 오늘 마감 임박! (D-DAY) <span class="tag new" id="todayDeadlineCount">0건</span></h2>
+      <span style="font-size:11.5px;font-weight:800;color:#991B1B;">오늘 자정 마감 공고 자동 상단 고정 · 블로그형은 [AI 분석·실행]으로 참여 방법 확인</span>
+    </div>
+    <div id="todayDeadlineList" style="display:flex;flex-direction:column;gap:8px;"></div>
+  </section>
+
+  <!-- 🤖 AI 직통 폼 자동응모 대기열 (발굴된 살아있는 구글폼·네이버폼 한눈에 보기) -->
+  <section class="box" id="autoFormsBox" style="background:#F0FDF4;border-color:#15803D;">
+    <div class="box-head" style="margin-bottom:8px;">
+      <h2 class="box-title" style="color:#166534;">🤖 AI 직통 폼 자동응모 대기열 <span class="tag auto" id="autoFormsCount">0건</span></h2>
+      <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+        <span style="font-size:11.5px;font-weight:800;color:#166534;">24시간 워커(고니 생각)가 순차 응모 중 · 직접 열기도 가능</span>
+        <button class="cbtn sm" id="autoFormsToggleBtn" onclick="toggleAutoFormsBox()">접기 ▴</button>
+      </div>
+    </div>
+    <div id="autoFormsList" style="display:flex;flex-direction:column;gap:7px;"></div>
+  </section>
+
   <!-- 💰 나의 실측 포인트 금고 & 자동 실행 현황판 (최상단 1순위 · 로그인/미스 즉시 확인) -->
   <section class="box" style="background:#ECFDF5;">
     <div class="box-head">
@@ -810,6 +831,7 @@
       </select>
       <select id="fAuto" onchange="render()">
         <option value="all">방식 전체</option>
+        <option value="auto_apply_form">🤖 AI 직통 폼 자동응모</option>
         <option value="chrome9222_auto">🤖 크롬9223 백그라운드</option>
         <option value="semi_auto">🖱️ 웹 반자동</option>
         <option value="manual_app">📱 모바일 앱</option>
@@ -2593,6 +2615,84 @@ function renderCalendar() {
   grid.innerHTML = html;
   window._calDayMap = dayMap;
   if (!calSelectedYmd && dayMap[todayStr]) selectCalDay(todayStr);
+  renderTopPriorityBoards(todayStr);
+}
+
+function toggleAutoFormsBox() {
+  const el = document.getElementById("autoFormsList");
+  const btn = document.getElementById("autoFormsToggleBtn");
+  if (!el) return;
+  const hidden = el.style.display === "none";
+  el.style.display = hidden ? "flex" : "none";
+  if (btn) btn.textContent = hidden ? "접기 ▴" : "펼치기 ▾";
+}
+
+function renderTopPriorityBoards(todayStr) {
+  const items = allItems();
+  // 1) 오늘 마감 임박 (D-0) 최상단 자동 노출
+  const dlBox = document.getElementById("todayDeadlineBox");
+  const dlList = document.getElementById("todayDeadlineList");
+  const dlCnt = document.getElementById("todayDeadlineCount");
+  const todayDls = items.filter(it => !doneMap[it.id] && parseDeadlineYmd(it) === todayStr);
+  if (dlBox && dlList) {
+    if (todayDls.length) {
+      dlBox.style.display = "block";
+      if (dlCnt) dlCnt.textContent = todayDls.length + "건";
+      dlList.innerHTML = todayDls.map(it => {
+        const isDirect = it.auto_mode === "auto_apply_form";
+        const kindBadge = isDirect
+          ? '<span class="tag auto">📝 직통 폼</span>'
+          : '<span class="tag req">📄 블로그/안내글</span>';
+        return `<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:#FFFFFF;border:2px solid #DC2626;border-radius:10px;padding:9px 11px;">
+          <div style="flex:1;min-width:220px;">
+            <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:3px;">
+              <span class="tag new">🔥 오늘 마감</span>${kindBadge}
+              <span style="font-size:13px;font-weight:900;">${it.name}</span>
+            </div>
+            <div style="font-size:11.5px;color:#475569;">${it.cat || ''} · ${it.reward || it.est_label || ''}</div>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="cbtn sm blue" onclick="openExecuteModal('${it.id}')">🚀 AI 분석·실행</button>
+            ${it.url ? `<a class="cbtn sm" href="${it.url}" target="_blank" rel="noopener">🌐 열기 ↗</a>` : ''}
+          </div>
+        </div>`;
+      }).join("");
+    } else {
+      dlBox.style.display = "none";
+    }
+  }
+
+  // 2) AI 직통 폼 자동응모 대기열 (17건) 최상단 전용 리스트
+  const afList = document.getElementById("autoFormsList");
+  const afCnt = document.getElementById("autoFormsCount");
+  const afItems = items.filter(it => it.auto_mode === "auto_apply_form");
+  if (afCnt) afCnt.textContent = afItems.length + "건";
+  if (afList) {
+    if (!afItems.length) {
+      afList.innerHTML = `<div style="font-size:12px;color:var(--muted);">현재 대기 중인 직통 폼이 없습니다.</div>`;
+    } else {
+      afList.innerHTML = afItems.map((it, idx) => {
+        const isDone = !!doneMap[it.id];
+        const formKind = /naver\.me|form\.naver\.com/i.test(it.url || "") ? "🟢 네이버폼" : (/forms\.gle|docs\.google\.com/i.test(it.url || "") ? "🟣 구글폼" : "📝 직통폼");
+        return `<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;background:${isDone?'#F1F5F9':'#FFFFFF'};opacity:${isDone?'0.6':'1'};border:2px solid var(--ink);border-radius:10px;padding:8px 11px;">
+          <div style="display:flex;align-items:center;gap:8px;flex:1;min-width:230px;">
+            <input type="checkbox" class="m-chk" style="margin:0;width:20px;height:20px;" ${isDone?'checked':''} onchange="toggleDone('${it.id}')" />
+            <div>
+              <div style="display:flex;align-items:center;gap:5px;flex-wrap:wrap;">
+                <span class="tag auto">${idx+1}. ${formKind}</span>
+                <span style="font-size:13px;font-weight:900;${isDone?'text-decoration:line-through;':''}">${it.name}</span>
+              </div>
+              <div style="font-size:11px;color:#475569;margin-top:2px;">${it.cat || ''} · ${it.url ? it.url.slice(0, 60) : ''}</div>
+            </div>
+          </div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;">
+            <button class="cbtn sm blue" onclick="openExecuteModal('${it.id}')">🧠 고니 AI 실행</button>
+            ${it.url ? `<a class="cbtn sm green" href="${it.url}" target="_blank" rel="noopener">📝 폼 열기 ↗</a>` : ''}
+          </div>
+        </div>`;
+      }).join("");
+    }
+  }
 }
 
 function selectCalDay(ymd) {
