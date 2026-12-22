@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 20:03:24",
+  "updated_at": "2026-12-22 20:24:36",
   "profile": {
     "carrier": "SKT",
     "finance": [
@@ -1095,7 +1095,8 @@
       "is_new": true,
       "url": "https://eventhouse.kr/sites/index.php?giftcate=2&view=4",
       "note": "12/22 15:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797919727_2",
@@ -1118,7 +1119,8 @@
       "url": "https://form.naver.com/response/3hNQD1ZgMOa",
       "note": "직통 폼 검증 완료 (12/22 19:39) 네이버 폼",
       "form_scanned": true,
-      "source_url": "https://www.events.kr/event.php?id=386"
+      "source_url": "https://www.events.kr/event.php?id=386",
+      "deadline": "2026-12-28"
     },
     {
       "id": "hv_c_1797897274_1",
@@ -1152,7 +1154,8 @@
       "url": "https://www.contestkorea.com/",
       "note": "12/22 08:54 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797897274_2",
@@ -1186,7 +1189,8 @@
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=031410001",
       "note": "12/22 08:54 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797897274_3",
@@ -1220,7 +1224,8 @@
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_code1[0]=98&Txt_code1[1]=27&Txt_code1[2]=28&Txt_code1[3]=29",
       "note": "12/22 08:54 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797897274_5",
@@ -1289,7 +1294,8 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612090035",
       "note": "12/22 08:54 전용수집 + AI초안 10개 생성",
       "is_direct": true,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797897274_7",
@@ -1323,7 +1329,8 @@
       "url": "https://www.contestkorea.com/boad/bd_iboad/egoread.php?bd=6&seq=13451",
       "note": "12/22 08:54 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797897280_1",
@@ -1345,7 +1352,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322902-3b276304&go=2&ban=2&bkey=093bdf22e6ce0e1eabb0248e88f5ea65",
       "note": "12/22 08:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797897280_2",
@@ -1367,7 +1375,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=323582-1f4bd198&go=2&ban=1&bkey=1c18fb255d0d57705054ea8e36dfbc89",
       "note": "12/22 08:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797897293_3",
@@ -1389,7 +1398,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/shop/list.php?ca_id=10",
       "note": "12/22 08:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797897293_4",
@@ -1411,7 +1421,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46375",
       "note": "12/22 08:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797897293_5",
@@ -1433,7 +1444,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46367",
       "note": "12/22 08:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797897293_6",
@@ -1455,7 +1467,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31573",
       "note": "12/22 08:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797897293_7",
@@ -1500,7 +1513,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31563",
       "note": "12/22 08:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797897293_9",
@@ -1522,7 +1536,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=free&wr_id=23466",
       "note": "12/22 08:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797831868_1",
@@ -1556,7 +1571,8 @@
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797831868_2",
@@ -1590,7 +1606,8 @@
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_bcode=030210001",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797831868_3",
@@ -1624,7 +1641,8 @@
       "url": "https://www.contestkorea.com/sub/list.php?Txt_bcode=030510001",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797831868_4",
@@ -1658,7 +1676,8 @@
       "url": "https://www.contestkorea.com/boad/bd_qak/egoread.php?bd=24&seq=4761",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797831868_5",
@@ -1692,7 +1711,8 @@
       "url": "https://www.contestkorea.com/boad/bd_qak/egoread.php?bd=24&seq=4649",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797831868_6",
@@ -1726,7 +1746,8 @@
       "url": "https://www.contestkorea.com/boad/bd_qak/egoread.php?bd=24&seq=6321",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797831868_7",
@@ -1760,7 +1781,8 @@
       "url": "https://www.contestkorea.com/sub/list.php?int_gbn=1&Txt_code1[0]=30&Txt_code1[1]=76",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797831868_8",
@@ -1794,7 +1816,8 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612040035",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
       "is_direct": true,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797831868_9",
@@ -1863,7 +1886,8 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612110018",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
       "is_direct": true,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797831871_11",
@@ -1897,7 +1921,8 @@
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=113011",
       "note": "12/21 14:44 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797831875_1",
@@ -1919,7 +1944,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=323041-b1595314&go=2&ban=2&bkey=0e2fcad4a1b7ceed00f3d38c95763f6f",
       "note": "12/21 14:44 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797831883_2",
@@ -1941,7 +1967,8 @@
       "is_new": false,
       "url": "https://www.events.kr/event.php?id=381",
       "note": "12/21 14:44 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797831886_3",
@@ -1963,7 +1990,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46360",
       "note": "12/21 14:44 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797809454_1",
@@ -1997,7 +2025,8 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612040009",
       "note": "12/21 08:30 전용수집 + AI초안 10개 생성",
       "is_direct": true,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797809456_2",
@@ -2031,7 +2060,8 @@
       "url": "https://www.wevity.com/?c=event&s=1&gub=1&cidx=57",
       "note": "12/21 08:30 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797809456_3",
@@ -2065,7 +2095,8 @@
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112589",
       "note": "12/21 08:30 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797809456_5",
@@ -2099,7 +2130,8 @@
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
       "note": "12/21 08:30 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_f_1797809459_6",
@@ -2121,7 +2153,8 @@
       "url": "https://cafe.naver.com/sk77lee/37000",
       "note": "12/21 08:30 좌담회 전용수집",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_f_1797809459_7",
@@ -2143,7 +2176,8 @@
       "url": "https://cafe.naver.com/sk77lee/37003",
       "note": "12/21 08:30 좌담회 전용수집",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797809459_1",
@@ -2165,7 +2199,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=323123-2643366b&go=2&ban=1&bkey=43140446d028d262a7f057f39b458c04",
       "note": "12/21 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797809459_2",
@@ -2187,7 +2222,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=320822-86df69de&go=2&ban=1&bkey=962ac2ea6d28fe009cff5e4c9564ee37",
       "note": "12/21 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797809470_3",
@@ -2209,7 +2245,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46358",
       "note": "12/21 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797809470_4",
@@ -2231,7 +2268,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31554",
       "note": "12/21 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797809470_5",
@@ -2253,7 +2291,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=hdeal&wr_id=72212",
       "note": "12/21 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797767070_1",
@@ -2287,7 +2326,8 @@
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112285",
       "note": "12/20 20:44 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797767070_3",
@@ -2321,7 +2361,8 @@
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112732",
       "note": "12/20 20:44 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797767085_1",
@@ -2343,7 +2384,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46351",
       "note": "12/20 20:44 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797745467_1",
@@ -2377,7 +2419,8 @@
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112601",
       "note": "12/20 14:44 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797745467_2",
@@ -2411,7 +2454,8 @@
       "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112568",
       "note": "12/20 14:44 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797723051_1",
@@ -2433,7 +2477,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46342",
       "note": "12/20 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797723051_2",
@@ -2455,7 +2500,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31542",
       "note": "12/20 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797682105_1",
@@ -2477,7 +2523,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46333",
       "note": "12/19 21:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797660499_1",
@@ -2499,7 +2546,8 @@
       "is_new": false,
       "url": "https://www.events.kr/event.php?id=380",
       "note": "12/19 15:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797660503_2",
@@ -2521,7 +2569,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&wr_id=93164",
       "note": "12/19 15:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797660503_3",
@@ -2543,7 +2592,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&wr_id=93163",
       "note": "12/19 15:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797660503_4",
@@ -2565,7 +2615,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&wr_id=93162",
       "note": "12/19 15:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797636644_1",
@@ -2587,7 +2638,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/",
       "note": "12/19 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797636644_2",
@@ -2609,7 +2661,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/index.php?giftcate=2&view=1",
       "note": "12/19 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797636644_3",
@@ -2631,7 +2684,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/index.php?view=1",
       "note": "12/19 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797636644_4",
@@ -2653,7 +2707,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/index.php?view=2",
       "note": "12/19 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797636644_5",
@@ -2675,7 +2730,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/index.php?view=3",
       "note": "12/19 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797636644_6",
@@ -2697,7 +2753,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/index.php?giftcate=2",
       "note": "12/19 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797636655_7",
@@ -2719,7 +2776,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46325",
       "note": "12/19 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797636655_8",
@@ -2741,7 +2799,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31522",
       "note": "12/19 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797636655_9",
@@ -2763,7 +2822,8 @@
       "is_new": false,
       "url": "https://pf.kakao.com/_xcMXaxj",
       "note": "12/19 08:30 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797595687_1",
@@ -2797,7 +2857,8 @@
       "url": "https://www.contestkorea.com/boad/bd_free/egoread.php?bd=4&seq=13443",
       "note": "12/18 21:08 전용수집 + AI초안 10개 생성",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797595694_1",
@@ -2819,7 +2880,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/index.php?giftcate=8",
       "note": "12/18 21:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797595694_2",
@@ -2827,21 +2889,24 @@
       "track": "트랙2: 허브·웹출석",
       "cat": "실시간(이벤트하우스)",
       "name": "GKL 그랜드코리아레저 메가MGC커피 모바일금액... 12.18 ~ 12.27 (D-9)",
-      "method": "허브 상세 → AI 직통 추적",
+      "method": "🤖 AI 직통 폼 자동응모 (막히면 위 공란 알림)",
       "reward": "경품/기프티콘(상세확인)",
       "cycle": "신규수집",
-      "auto_mode": "semi_auto",
+      "auto_mode": "auto_apply_form",
       "priority_today": true,
-      "is_direct": false,
+      "is_direct": true,
       "signup": "none",
       "est_min": 2,
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
       "is_new": false,
-      "url": "https://eventhouse.kr/sites/fgo.php?fnum=323443-9103da9d&go=2&ban=1&bkey=8a51f8b7b29c4d381609a5029e4b32e2",
-      "note": "12/18 21:08 3시간 자동 누적",
-      "form_scanned": true
+      "url": "https://forms.gle/YJfsMkdXS6jdNa2w5",
+      "note": "직통 폼 검증 완료 (12/22 20:22) 카지노에 대한 당신의 생각이 궁금합니다!",
+      "form_scanned": true,
+      "blog_decoded": true,
+      "source_url": "https://eventhouse.kr/sites/fgo.php?fnum=323443-9103da9d&go=2&ban=1&bkey=8a51f8b7b29c4d381609a5029e4b32e2",
+      "deadline": "2026-12-27"
     },
     {
       "id": "live_1797595699_3",
@@ -2863,7 +2928,8 @@
       "is_new": false,
       "url": "https://jupjup.app/g/naver-blog-stsky80-222685882324",
       "note": "12/18 21:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797595699_4",
@@ -2908,7 +2974,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46317",
       "note": "12/18 21:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797595706_6",
@@ -2930,7 +2997,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31514",
       "note": "12/18 21:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797574089_1",
@@ -2964,7 +3032,8 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612180016",
       "note": "12/18 15:08 전용수집 + AI초안 10개 생성",
       "is_direct": true,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797574100_1",
@@ -2986,7 +3055,8 @@
       "is_new": false,
       "url": "https://jupjup.app/g/youtube-MMppq-G6VkA",
       "note": "12/18 15:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797574100_2",
@@ -3008,7 +3078,8 @@
       "is_new": false,
       "url": "https://jupjup.app/g/external-a46effb547cf8897",
       "note": "12/18 15:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797574100_3",
@@ -3030,7 +3101,8 @@
       "is_new": false,
       "url": "https://jupjup.app/g/youtube-9R3mg-T5T00",
       "note": "12/18 15:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797574100_4",
@@ -3052,7 +3124,8 @@
       "is_new": false,
       "url": "https://jupjup.app/g/instagram-d576f6e1609dfeb9",
       "note": "12/18 15:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797574103_5",
@@ -3074,7 +3147,8 @@
       "is_new": false,
       "url": "https://www.events.kr/",
       "note": "12/18 15:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797574103_6",
@@ -3097,7 +3171,8 @@
       "url": "https://naver.me/FYrZ3iEG",
       "note": "직통 폼 검증 완료 (12/22 19:46) 네이버 폼",
       "form_scanned": true,
-      "source_url": "https://www.events.kr/event.php?id=376"
+      "source_url": "https://www.events.kr/event.php?id=376",
+      "deadline": "2026-12-27"
     },
     {
       "id": "live_1797574103_7",
@@ -3119,7 +3194,8 @@
       "is_new": false,
       "url": "https://www.events.kr/event.php?id=377",
       "note": "12/18 15:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797574103_8",
@@ -3141,7 +3217,8 @@
       "is_new": false,
       "url": "https://www.events.kr/event.php?id=375",
       "note": "12/18 15:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797574103_9",
@@ -3163,7 +3240,8 @@
       "is_new": false,
       "url": "https://www.events.kr/event.php?id=349",
       "note": "12/18 15:08 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797550273_1",
@@ -3197,7 +3275,8 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030910001&str_no=202612030015",
       "note": "12/18 08:31 전용수집 + AI초안 10개 생성",
       "is_direct": true,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797550273_2",
@@ -3231,7 +3310,8 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612150001",
       "note": "12/18 08:31 전용수집 + AI초안 10개 생성",
       "is_direct": true,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_f_1797550281_3",
@@ -3253,7 +3333,8 @@
       "url": "https://cafe.naver.com/sk77lee/36987",
       "note": "12/18 08:31 좌담회 전용수집",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_f_1797550281_4",
@@ -3275,7 +3356,8 @@
       "url": "https://cafe.naver.com/sk77lee/36992",
       "note": "12/18 08:31 좌담회 전용수집",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_f_1797550281_5",
@@ -3297,7 +3379,8 @@
       "url": "https://cafe.naver.com/sk77lee/36993",
       "note": "12/18 08:31 좌담회 전용수집",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797550282_1",
@@ -3319,7 +3402,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322905-378f7cdf&go=2&ban=2&bkey=dacac628945d85c8b6fb4b8dccf3eead",
       "note": "12/18 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797550290_2",
@@ -3341,7 +3425,8 @@
       "is_new": false,
       "url": "https://www.events.kr/event.php?id=343",
       "note": "12/18 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797550290_3",
@@ -3363,7 +3448,8 @@
       "is_new": false,
       "url": "https://www.events.kr/event.php?id=342",
       "note": "12/18 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797550295_4",
@@ -3385,7 +3471,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46310",
       "note": "12/18 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797507714_1",
@@ -3419,7 +3506,8 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612160050",
       "note": "12/17 20:41 전용수집 + AI초안 10개 생성",
       "is_direct": true,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797507722_1",
@@ -3441,7 +3529,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=323329-300ccff5&go=2&ban=1&bkey=90da497bf1d51a8590ca1f2941ae5df3",
       "note": "12/17 20:42 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797507734_2",
@@ -3463,7 +3552,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46302",
       "note": "12/17 20:42 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797507734_3",
@@ -3485,7 +3575,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31499",
       "note": "12/17 20:42 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797486137_1",
@@ -3507,7 +3598,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46295",
       "note": "12/17 14:42 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_f_1797463882_1",
@@ -3529,7 +3621,8 @@
       "url": "https://m.cafe.naver.com/togetheralba/132012",
       "note": "12/17 08:31 좌담회 전용수집",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797463893_1",
@@ -3551,7 +3644,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46288",
       "note": "12/17 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797463893_2",
@@ -3573,7 +3667,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46287",
       "note": "12/17 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797463893_3",
@@ -3595,7 +3690,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46286",
       "note": "12/17 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797463893_4",
@@ -3617,7 +3713,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&wr_id=48037",
       "note": "12/17 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797463893_5",
@@ -3639,7 +3736,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon",
       "note": "12/17 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797463893_6",
@@ -3661,7 +3759,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&wr_id=93166",
       "note": "12/17 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797463893_7",
@@ -3683,29 +3782,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&wr_id=93165",
       "note": "12/17 08:31 3시간 자동 누적",
-      "form_scanned": true
-    },
-    {
-      "id": "live_1797421321_1",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(이벤트하우스)",
-      "name": "키움증권 치킨 상품권-200명,배달... 12.07 ~ 12.20 (D-4)",
-      "method": "허브 상세 → AI 직통 추적",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "신규수집",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "is_direct": false,
-      "signup": "none",
-      "est_min": 2,
-      "est_krw": 400,
-      "est_label": "무료 추첨 기대값 약 400원",
-      "guide_type": "hub_raffle",
-      "is_new": false,
-      "url": "https://eventhouse.kr/sites/fgo.php?fnum=322278-1de9615b&go=2&ban=1&bkey=1d6f3c998a8028e780bd5f27905e0180",
-      "note": "12/16 20:42 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797421321_2",
@@ -3727,7 +3805,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=321670-b09f10d3&go=2&ban=1&bkey=60057e8850236ed3422e70b00c4d1210",
       "note": "12/16 20:42 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797421321_3",
@@ -3749,7 +3828,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322521-2462882e&go=2&ban=1&bkey=0bc6df1e082053f8820806671471a23b",
       "note": "12/16 20:42 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797421330_4",
@@ -3772,7 +3852,8 @@
       "url": "https://forms.gle/wRnF9pZQN7WKaLey5",
       "note": "직통 폼 검증 완료 (12/22 19:46) 로그인 필요 직통 폼 (9223 정상 오픈)",
       "form_scanned": true,
-      "source_url": "https://www.events.kr/event.php?id=371"
+      "source_url": "https://www.events.kr/event.php?id=371",
+      "deadline": "2026-12-27"
     },
     {
       "id": "live_1797421330_5",
@@ -3794,7 +3875,8 @@
       "is_new": false,
       "url": "https://www.events.kr/event.php?id=370",
       "note": "12/16 20:42 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797421333_6",
@@ -3816,7 +3898,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46280",
       "note": "12/16 20:42 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797421333_7",
@@ -3838,7 +3921,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46270",
       "note": "12/16 20:42 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797421333_8",
@@ -3860,7 +3944,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31479",
       "note": "12/16 20:42 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797399715_1",
@@ -3894,7 +3979,8 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612150012",
       "note": "12/16 14:41 전용수집 + AI초안 10개 생성",
       "is_direct": true,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797399723_1",
@@ -3916,7 +4002,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322696-23e81ef3&go=2&ban=1&bkey=ba2fdb726d74ae49e30fce6ff8885176",
       "note": "12/16 14:42 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797399723_2",
@@ -3938,7 +4025,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322354-466d4da3&go=2&ban=1&bkey=5081addd1c4d1d74bfe047eb9730504f",
       "note": "12/16 14:42 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797399732_3",
@@ -3960,7 +4048,8 @@
       "is_new": false,
       "url": "https://www.events.kr/event.php?id=366",
       "note": "12/16 14:42 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797399735_4",
@@ -3982,7 +4071,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31477",
       "note": "12/16 14:42 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797377474_1",
@@ -4004,7 +4094,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322546-4e76c4e5&go=2&ban=2&bkey=bd5904affe12a02d85cf559813a2a3c5",
       "note": "12/16 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797377474_2",
@@ -4012,21 +4103,24 @@
       "track": "트랙2: 허브·웹출석",
       "cat": "실시간(이벤트하우스)",
       "name": "인천시사회서비스원 메가MGC커피 쿠폰 5천원... 12.15 ~ 12.22 (D-6)",
-      "method": "허브 상세 → AI 직통 추적",
+      "method": "🤖 AI 직통 폼 자동응모 (막히면 위 공란 알림)",
       "reward": "경품/기프티콘(상세확인)",
       "cycle": "신규수집",
-      "auto_mode": "semi_auto",
+      "auto_mode": "auto_apply_form",
       "priority_today": true,
-      "is_direct": false,
+      "is_direct": true,
       "signup": "required",
       "est_min": 4,
       "est_krw": 2500,
       "est_label": "선정 시 1~3만원 (기대 2,500원)",
       "guide_type": "review_trial",
       "is_new": false,
-      "url": "https://eventhouse.kr/sites/fgo.php?fnum=323045-8c513a20&go=2&ban=1&bkey=8c4c4b404952e1f76ba8d5ac3ad159b8",
-      "note": "12/16 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "url": "https://naver.me/GUT4Axdo",
+      "note": "직통 폼 검증 완료 (12/22 20:23) 네이버 폼",
+      "form_scanned": true,
+      "blog_decoded": true,
+      "source_url": "https://eventhouse.kr/sites/fgo.php?fnum=323045-8c513a20&go=2&ban=1&bkey=8c4c4b404952e1f76ba8d5ac3ad159b8",
+      "deadline": "2026-12-22"
     },
     {
       "id": "live_1797377474_3",
@@ -4048,7 +4142,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322209-d47ce686&go=2&ban=1&bkey=8041d9fd046c70cc49bea1c5aafa8f1c",
       "note": "12/16 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797377482_4",
@@ -4070,7 +4165,8 @@
       "is_new": false,
       "url": "https://www.events.kr/event.php?id=305",
       "note": "12/16 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797377488_5",
@@ -4092,7 +4188,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46269",
       "note": "12/16 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797377488_6",
@@ -4114,7 +4211,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31463",
       "note": "12/16 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797377488_7",
@@ -4136,7 +4234,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31461",
       "note": "12/16 08:31 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797327952_1",
@@ -4170,7 +4269,8 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202612140031",
       "note": "12/15 18:45 전용수집 + AI초안 10개 생성",
       "is_direct": true,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797327960_1",
@@ -4192,7 +4292,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=323041-b1595314&go=2&ban=1&bkey=bc090a5c45d3dc1e6f76dbff62e95094",
       "note": "12/15 18:46 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797327970_2",
@@ -4214,30 +4315,8 @@
       "is_new": false,
       "url": "https://www.events.kr/event.php?id=364",
       "note": "12/15 18:46 3시간 자동 누적",
-      "form_scanned": true
-    },
-    {
-      "id": "live_1797327970_3",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(이벤트코리아)",
-      "name": "[연구개발특구진흥재단] 「2026 우수기업 인터뷰 EP.3 블루타일랩편」 ✨유튜브 시청 &amp; 응원 댓글 이벤트✨ HOT",
-      "method": "🤖 AI 직통 폼 자동응모 (막히면 카톡 알림)",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "신규수집",
-      "auto_mode": "auto_apply_form",
-      "priority_today": true,
-      "is_direct": true,
-      "signup": "owned",
-      "est_min": 2,
-      "est_krw": 500,
-      "est_label": "SNS 추첨 기대값 약 500원",
-      "guide_type": "sns_comment",
-      "is_new": false,
-      "url": "https://forms.gle/1YEzTuftyLtQGEhp8",
-      "note": "직통 폼 검증 완료 (12/22 19:47) 우수기업 인터뷰 [블루타일랩] 편 응원 댓글 이벤트 신청",
       "form_scanned": true,
-      "source_url": "https://www.events.kr/event.php?id=363"
+      "blog_decoded": true
     },
     {
       "id": "live_1797327973_4",
@@ -4259,7 +4338,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46259",
       "note": "12/15 18:46 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797327973_5",
@@ -4281,7 +4361,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46252",
       "note": "12/15 18:46 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797327973_6",
@@ -4303,7 +4384,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46251",
       "note": "12/15 18:46 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797327973_7",
@@ -4325,7 +4407,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31459",
       "note": "12/15 18:46 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797327973_8",
@@ -4347,7 +4430,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31450",
       "note": "12/15 18:46 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797327973_9",
@@ -4369,7 +4453,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31448",
       "note": "12/15 18:46 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797306371_1",
@@ -4392,7 +4477,8 @@
       "url": "https://forms.gle/jvm3e1oViFP8cCGe7",
       "note": "직통 폼 검증 완료 (12/22 19:47) ✨[12월 이벤트] 소문내기 EVENT✨",
       "form_scanned": true,
-      "source_url": "https://www.events.kr/event.php?id=362"
+      "source_url": "https://www.events.kr/event.php?id=362",
+      "deadline": "2026-12-27"
     },
     {
       "id": "live_1797306371_2",
@@ -4415,30 +4501,8 @@
       "url": "https://forms.gle/HfThQhwsMsHRSeAV8",
       "note": "직통 폼 검증 완료 (12/22 19:47) ✨[12월 이벤트] 복권 긁기✨",
       "form_scanned": true,
-      "source_url": "https://www.events.kr/event.php?id=361"
-    },
-    {
-      "id": "live_1797306371_3",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(이벤트코리아)",
-      "name": "[주식회사 위더] 📢 힙스토어 또갈집 시청 인증 이벤트! 🎉 HOT",
-      "method": "🤖 AI 직통 폼 자동응모 (막히면 카톡 알림)",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "신규수집",
-      "auto_mode": "auto_apply_form",
-      "priority_today": true,
-      "is_direct": true,
-      "signup": "none",
-      "est_min": 2,
-      "est_krw": 400,
-      "est_label": "무료 추첨 기대값 약 400원",
-      "guide_type": "hub_raffle",
-      "is_new": false,
-      "url": "https://forms.gle/1qM8E1faDiA88aKeA",
-      "note": "직통 폼 검증 완료 (12/22 19:47) 📢 힙스토어 또갈집 시청 인증 EVENT! 🎉",
-      "form_scanned": true,
-      "source_url": "https://www.events.kr/event.php?id=360"
+      "source_url": "https://www.events.kr/event.php?id=361",
+      "deadline": "2026-12-27"
     },
     {
       "id": "live_1797306374_4",
@@ -4460,7 +4524,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46244",
       "note": "12/15 12:45 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797296099_1",
@@ -4482,7 +4547,8 @@
       "is_new": false,
       "url": "https://www.events.kr/ad_click.php?id=22",
       "note": "12/15 09:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797296102_2",
@@ -4527,7 +4593,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322626-93eef4e4&go=2&ban=1&bkey=33f713fe39dd9a7bac953cc9cbb3b942",
       "note": "12/15 06:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797263688_1",
@@ -4561,7 +4628,8 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=031210001&str_no=202612100032",
       "note": "12/15 00:54 전용수집 + AI초안 10개 생성",
       "is_direct": true,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797263688_2",
@@ -4595,7 +4663,8 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611270013",
       "note": "12/15 00:54 전용수집 + AI초안 10개 생성",
       "is_direct": true,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797263688_3",
@@ -4633,28 +4702,6 @@
       "source_url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030610001&str_no=202612020014"
     },
     {
-      "id": "live_1797263694_1",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(이벤트하우스)",
-      "name": "서울역사편찬원 네이버페이 3만원-20명 오늘 마감 · 12.15 (오늘)",
-      "method": "허브 상세 → AI 직통 추적",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "신규수집",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "is_direct": false,
-      "signup": "none",
-      "est_min": 2,
-      "est_krw": 400,
-      "est_label": "무료 추첨 기대값 약 400원",
-      "guide_type": "hub_raffle",
-      "is_new": false,
-      "url": "https://eventhouse.kr/sites/fgo.php?fnum=322692-5f39893d&go=2&ban=2&bkey=0699cdebefd5046fa66c07fd1ef35108",
-      "note": "12/15 00:54 3시간 자동 누적",
-      "form_scanned": true
-    },
-    {
       "id": "live_1797263694_2",
       "platform": "웹(PC)",
       "track": "트랙2: 허브·웹출석",
@@ -4674,7 +4721,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322356-fdde1d65&go=2&ban=2&bkey=f291705efa58a430f3c4cd1c2b0bbc4b",
       "note": "12/15 00:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797263708_3",
@@ -4696,7 +4744,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46242",
       "note": "12/15 00:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797263708_4",
@@ -4718,7 +4767,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46241",
       "note": "12/15 00:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797263708_5",
@@ -4740,7 +4790,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46240",
       "note": "12/15 00:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797263708_6",
@@ -4762,7 +4813,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31444",
       "note": "12/15 00:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797263708_7",
@@ -4784,53 +4836,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31431",
       "note": "12/15 00:54 3시간 자동 누적",
-      "form_scanned": true
-    },
-    {
-      "id": "live_1797252904_1",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(이벤트코리아)",
-      "name": "[전남광주경제자유구역청] 전남광주경제자유구역청 블로그 이웃추가 이벤트[~12.15] HOT",
-      "method": "🤖 AI 직통 폼 자동응모 (막히면 카톡 알림)",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "신규수집",
-      "auto_mode": "auto_apply_form",
-      "priority_today": true,
-      "is_direct": true,
-      "signup": "owned",
-      "est_min": 2,
-      "est_krw": 500,
-      "est_label": "SNS 추첨 기대값 약 500원",
-      "guide_type": "sns_comment",
-      "is_new": false,
-      "url": "https://forms.gle/HdvEDiShihUQUNmz6",
-      "note": "직통 폼 검증 완료 (12/22 19:47) 전남광주경제자유구역청 블로그 이웃추가 이벤트(~12.15.)",
       "form_scanned": true,
-      "source_url": "https://www.events.kr/event.php?id=359"
-    },
-    {
-      "id": "live_1797252904_2",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(이벤트코리아)",
-      "name": "[전남광] 전남광주경제자유구역청 링크드인 팔로우 이벤트",
-      "method": "🤖 AI 직통 폼 자동응모 (막히면 카톡 알림)",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "신규수집",
-      "auto_mode": "auto_apply_form",
-      "priority_today": true,
-      "is_direct": true,
-      "signup": "owned",
-      "est_min": 2,
-      "est_krw": 500,
-      "est_label": "SNS 추첨 기대값 약 500원",
-      "guide_type": "sns_comment",
-      "is_new": false,
-      "url": "https://forms.gle/uQUheKjNhE9PH8ad7",
-      "note": "직통 폼 검증 완료 (12/22 19:47) 전남광주경제자유구역청 링크드인 팔로우이벤트(~12.15.)",
-      "form_scanned": true,
-      "source_url": "https://www.events.kr/event.php?id=358"
+      "blog_decoded": true
     },
     {
       "id": "live_1797242101_2",
@@ -4852,7 +4859,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322905-378f7cdf&go=2&ban=1&bkey=e7e0826def512a58619a8b50483e0718",
       "note": "12/14 18:55 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797242116_3",
@@ -4874,7 +4882,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46228",
       "note": "12/14 18:55 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797231293_1",
@@ -4896,7 +4905,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=321113-408ecd67&go=2&ban=1&bkey=dbae7efe99784cae5b9e21b78a3eeb62",
       "note": "12/14 15:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797231304_2",
@@ -4918,7 +4928,8 @@
       "is_new": false,
       "url": "https://www.events.kr/event.php?id=357",
       "note": "12/14 15:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797220492_1",
@@ -4940,7 +4951,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=321834-1c532dc6&go=2&ban=1&bkey=d9bfde73bc72603c436ef4fdba36dd4c",
       "note": "12/14 12:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797220503_2",
@@ -4962,7 +4974,8 @@
       "is_new": false,
       "url": "https://www.events.kr/event.php?id=356",
       "note": "12/14 12:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797220506_3",
@@ -4984,7 +4997,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31423",
       "note": "12/14 12:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797209697_1",
@@ -5006,7 +5020,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=321854-b311b9c8&go=2&ban=1&bkey=d1ae195393e05cf96579bb612f968069",
       "note": "12/14 09:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_f_1797204671_1",
@@ -5028,7 +5043,8 @@
       "url": "https://albabank.pe.kr/139484",
       "note": "12/14 08:31 좌담회 전용수집",
       "is_direct": false,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797198893_1",
@@ -5050,30 +5066,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=321362-f7343746&go=2&ban=1&bkey=7f01e973c8b935b8352b7b38d65462eb",
       "note": "12/14 06:54 3시간 자동 누적",
-      "form_scanned": true
-    },
-    {
-      "id": "live_1797198909_2",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(래플판)",
-      "name": "[12/14 마감] 식품이력 퀴즈 + 용산구청 유튜브 만족도 설문...",
-      "method": "🤖 AI 직통 폼 자동응모 (막히면 카톡 알림)",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "신규수집",
-      "auto_mode": "auto_apply_form",
-      "priority_today": true,
-      "is_direct": true,
-      "signup": "none",
-      "est_min": 3,
-      "est_krw": 700,
-      "est_label": "비회원 설문·퀴즈 기대값 약 700원",
-      "guide_type": "survey",
-      "is_new": false,
-      "url": "https://form.naver.com/response/HrPu3fyxJx12",
-      "note": "직통 폼 검증 완료 (12/22 19:48) 네이버 폼",
       "form_scanned": true,
-      "source_url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31421"
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797177285_1",
@@ -5107,7 +5101,8 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611260045",
       "note": "12/14 00:54 전용수집 + AI초안 10개 생성",
       "is_direct": true,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "hv_c_1797177285_2",
@@ -5141,7 +5136,8 @@
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030110001&str_no=202611290002",
       "note": "12/14 00:54 전용수집 + AI초안 10개 생성",
       "is_direct": true,
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797177292_1",
@@ -5163,7 +5159,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322232-6b4f91a9&go=2&ban=2&bkey=cde5d3b465d2f3a62d054f53cf5c757c",
       "note": "12/14 00:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797177292_2",
@@ -5185,7 +5182,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=321734-5621e030&go=2&ban=2&bkey=d6fc728a6bcdfe6f59421726ae5ed66e",
       "note": "12/14 00:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797177292_3",
@@ -5207,7 +5205,8 @@
       "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=322631-cd327186&go=2&ban=1&bkey=d48f08e83b96afb1a831c303bd309f77",
       "note": "12/14 00:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797177308_4",
@@ -5229,7 +5228,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46221",
       "note": "12/14 00:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     },
     {
       "id": "live_1797177308_5",
@@ -5251,7 +5251,8 @@
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46220",
       "note": "12/14 00:54 3시간 자동 누적",
-      "form_scanned": true
+      "form_scanned": true,
+      "blog_decoded": true
     }
   ]
 }
