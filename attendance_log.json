@@ -1,25 +1,25 @@
 {
-  "ran_at": "2026-12-24 18:16:33",
+  "ran_at": "2026-12-24 21:17:08",
   "verified_mode": true,
   "mode": "bg-click",
-  "run_done_cnt": 3,
+  "run_done_cnt": 2,
   "run_krw": 0,
-  "today_auto_done_cnt": 3,
+  "today_auto_done_cnt": 2,
   "today_auto_krw": 0,
   "today_verified_points": 0,
   "results": [
     {
-      "time": "15:16",
-      "name": "패널나우 (매일 출석체크·빠른 현금 설문 · 2천원 출금)",
-      "url": "https://panelnow.co.kr/home",
-      "status": "수동확인(캡차)",
+      "time": "21:14",
+      "name": "키위서베이 (매일 출석체크 + 월 개근 보너스)",
+      "url": "https://kiwisurvey.kr/attendance",
+      "status": "로그인필요",
       "login_ok": false,
       "est_krw": 0,
       "current_point": null,
       "gained_point": 0,
       "point_unit": "P",
-      "usage_guide": "매일 출석·퀵서베이·설문 → 2,000P부터 수수료 무료 현금 출금",
-      "detail": "캡차 감지 중단 — 로그인 화면에 캡차/보안(captcha_widget) 감지 — 수동 로그인 필요"
+      "usage_guide": "1,000P부터 20여개 브랜드 기프티콘 즉시 교환 (월 한도 40,000P) · 5~60초/5~30초 초랜덤 패턴",
+      "detail": "미로그인 상태 — 크롬 9223에서 로그인 필요 (자동재로그인 시도: 비밀번호 입력칸을 찾지 못함)"
     },
     {
       "time": "18:15",
@@ -35,32 +35,17 @@
       "detail": "Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"butto"
     },
     {
-      "time": "15:15",
-      "name": "키위서베이 (매일 출석체크 + 월 개근 보너스)",
-      "url": "https://kiwisurvey.kr/attendance",
+      "time": "18:16",
+      "name": "래플판 (매일 출석 + 무료 고액 래플)",
+      "url": "https://rafflepan.com/plugin/attendance/attendance.php",
       "status": "로그인필요",
       "login_ok": false,
       "est_krw": 0,
       "current_point": null,
       "gained_point": 0,
       "point_unit": "P",
-      "usage_guide": "1,000P부터 20여개 브랜드 기프티콘 즉시 교환 (월 한도 40,000P) · 5~60초/5~30초 초랜덤 패턴",
-      "detail": "미로그인 상태 — 크롬 9223에서 로그인 필요 (자동재로그인 시도: 비밀번호 입력칸을 찾지 못함)"
-    },
-    {
-      "time": "15:14",
-      "name": "네이버페이 클릭 적립 (랜덤 분산 자동 + 원 실측)",
-      "url": "https://point.pay.naver.com/pc/main?from=npaypoint_point",
-      "status": "잔액실측완료",
-      "login_ok": true,
-      "est_krw": 0,
-      "current_point": 7152,
-      "gained_point": 0,
-      "point_unit": "원",
-      "target_point": 10000,
-      "target_label": "1만원 목표 (1원부터 즉시 사용 가능)",
-      "usage_guide": "1원 단위 즉시 현금처럼 결제 (네이버쇼핑·배달·편의점) · 1회 3~5건 랜덤 분산 안전 적립",
-      "detail": "로그인 정상 · 실제 보유 네이버페이 7,152원 확인됨"
+      "usage_guide": "매일 출석 + 무료 드로우 응모 · 네이버페이 전환 및 캐시마켓 기프티콘 교환",
+      "detail": "미로그인 상태 — 크롬 9223에서 로그인 필요 (자동재로그인 시도: 로그인 제출 버튼을 찾지 못함)"
     },
     {
       "time": "12:09",
@@ -78,32 +63,45 @@
       "detail": "로그인 정상(akrrnrtn님) · 보유 1 P"
     },
     {
-      "time": "18:09",
+      "time": "21:14",
       "name": "퀘이사존 (매일 출석체크 + 연속출석 보너스)",
       "url": "https://quasarzone.com/users/attendance",
-      "status": "실제적립",
-      "login_ok": true,
-      "est_krw": 0,
-      "current_point": 80,
-      "gained_point": 10,
-      "point_unit": "P",
-      "target_point": 100,
-      "target_label": "경품 래플·특가 응모 여유분",
-      "usage_guide": "매일 +10P / 7일 +50P / 만근 +300P · PC부품·모니터·기프티콘 공식 경품 래플·특가 응모권 사용",
-      "detail": "[자동재로그인 성공] 실제 적립 확인! +10 P (보유 80 XP · 경품/특가 응모 가능)"
-    },
-    {
-      "time": "18:16",
-      "name": "래플판 (매일 출석 + 무료 고액 래플)",
-      "url": "https://rafflepan.com/plugin/attendance/attendance.php",
       "status": "로그인필요",
       "login_ok": false,
       "est_krw": 0,
       "current_point": null,
       "gained_point": 0,
       "point_unit": "P",
-      "usage_guide": "매일 출석 + 무료 드로우 응모 · 네이버페이 전환 및 캐시마켓 기프티콘 교환",
-      "detail": "미로그인 상태 — 크롬 9223에서 로그인 필요 (자동재로그인 시도: 로그인 제출 버튼을 찾지 못함)"
+      "usage_guide": "매일 +10P / 7일 +50P / 만근 +300P · PC부품·모니터·기프티콘 공식 경품 래플·특가 응모권 사용",
+      "detail": "미로그인 상태 — 크롬 9223에서 로그인 필요 (자동재로그인 시도: 자동 재로그인 오류: Locator.click: Timeout 4000ms exceeded.\nCall log:\n  - waitin)"
+    },
+    {
+      "time": "21:15",
+      "name": "패널나우 (매일 출석체크·빠른 현금 설문 · 2천원 출금)",
+      "url": "https://panelnow.co.kr/home",
+      "status": "수동확인(캡차)",
+      "login_ok": false,
+      "est_krw": 0,
+      "current_point": null,
+      "gained_point": 0,
+      "point_unit": "P",
+      "usage_guide": "매일 출석·퀵서베이·설문 → 2,000P부터 수수료 무료 현금 출금",
+      "detail": "캡차 감지 중단 — 로그인 화면에 캡차/보안(captcha_widget) 감지 — 수동 로그인 필요"
+    },
+    {
+      "time": "21:16",
+      "name": "네이버페이 클릭 적립 (랜덤 분산 자동 + 원 실측)",
+      "url": "https://point.pay.naver.com/pc/main?from=npaypoint_point",
+      "status": "잔액실측완료",
+      "login_ok": true,
+      "est_krw": 0,
+      "current_point": 7152,
+      "gained_point": 0,
+      "point_unit": "원",
+      "target_point": 10000,
+      "target_label": "1만원 목표 (1원부터 즉시 사용 가능)",
+      "usage_guide": "1원 단위 즉시 현금처럼 결제 (네이버쇼핑·배달·편의점) · 1회 3~5건 랜덤 분산 안전 적립",
+      "detail": "로그인 정상 · 실제 보유 네이버페이 7,152원 확인됨"
     }
   ]
 }
