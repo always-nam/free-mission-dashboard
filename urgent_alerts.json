@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 18:18:20",
+  "updated_at": "2026-12-26 21:19:18",
   "alerts": [
     {
       "id": "newq_hv_c_1797831868_9",
@@ -110,6 +110,18 @@
       "resolved": false
     },
     {
+      "id": "login_lost_rafflepan.com",
+      "category": "login_lost",
+      "emoji": "🔴",
+      "label": "로그인 풀림",
+      "priority": 1,
+      "title": "래플판 (매일 출석 + 무료 고액 래플) 로그인 풀림!",
+      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9223 세션이 끊겼습니다.\n💡 로그인 방식: 🔑 일반 ID: akrrnrtn (닉네임 막국수)\n상태: 미로그인 상태 — 크롬 9223에서 로그인 필요 (자동재로그인 시도: 로그인 제출 버튼을 찾지 못함)\n아래 버튼으로 9223 로그인 창을 열어 1회 로그인(비밀번호 저장)해 주세요.",
+      "url": "https://rafflepan.com/plugin/attendance/attendance.php",
+      "created_at": "2026-12-26 21:19",
+      "resolved": false
+    },
+    {
       "id": "login_lost_kiwisurvey.kr",
       "category": "login_lost",
       "emoji": "🔴",
@@ -118,7 +130,7 @@
       "title": "키위서베이 (매일 출석체크 + 월 개근 보너스) 로그인 풀림!",
       "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9223 세션이 끊겼습니다.\n💡 로그인 방식: 🔑 일반 로그인 (구글 자동완성)\n상태: 미로그인 상태 — 크롬 9223에서 로그인 필요 (자동재로그인 시도: 비밀번호 입력칸을 찾지 못함)\n아래 버튼으로 9223 로그인 창을 열어 1회 로그인(비밀번호 저장)해 주세요.",
       "url": "https://kiwisurvey.kr/attendance",
-      "created_at": "2026-12-26 18:18",
+      "created_at": "2026-12-26 21:19",
       "resolved": false
     },
     {
@@ -130,19 +142,7 @@
       "title": "[캡차 감지 중단] 패널나우 (매일 출석체크·빠른 현금 설문 · 2천원 출금)",
       "body": "자동 재로그인 중 캡차/보안인증이 감지되어 안전하게 중단했습니다.\n💡 로그인 방식: 🟡 카카오 간편로그인 (akrrnrtn@naver.com)\n상태: 캡차 감지 중단 — 로그인 화면에 캡차/보안(captcha_widget) 감지 — 수동 로그인 필요\n크롬 9223에서 직접 확인해 주세요.",
       "url": "https://panelnow.co.kr/home",
-      "created_at": "2026-12-26 18:18",
-      "resolved": false
-    },
-    {
-      "id": "login_lost_rafflepan.com",
-      "category": "login_lost",
-      "emoji": "🔴",
-      "label": "로그인 풀림",
-      "priority": 1,
-      "title": "래플판 (매일 출석 + 무료 고액 래플) 로그인 풀림!",
-      "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9223 세션이 끊겼습니다.\n💡 로그인 방식: 🔑 일반 ID: akrrnrtn (닉네임 막국수)\n상태: 미로그인 상태 — 크롬 9223에서 로그인 필요 (자동재로그인 시도: 로그인 제출 버튼을 찾지 못함)\n아래 버튼으로 9223 로그인 창을 열어 1회 로그인(비밀번호 저장)해 주세요.",
-      "url": "https://rafflepan.com/plugin/attendance/attendance.php",
-      "created_at": "2026-12-26 18:18",
+      "created_at": "2026-12-26 21:19",
       "resolved": false
     },
     {
@@ -154,7 +154,7 @@
       "title": "이토랜드 (출석 4단계 자동 + 포인트 실측) 로그인 풀림!",
       "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9223 세션이 끊겼습니다.\n💡 로그인 방식: 🔑 일반 ID (닉네임 2020원더대디 · 구글 자동완성)\n상태: Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"butto\n아래 버튼으로 9223 로그인 창을 열어 1회 로그인(비밀번호 저장)해 주세요.",
       "url": "https://etoland.co.kr/attendance",
-      "created_at": "2026-12-26 18:18",
+      "created_at": "2026-12-26 21:19",
       "resolved": false
     },
     {
@@ -166,7 +166,7 @@
       "title": "퀘이사존 (매일 출석체크 + 연속출석 보너스) 로그인 풀림!",
       "body": "오늘 미션을 아직 완료하지 못했는데 크롬 9223 세션이 끊겼습니다.\n💡 로그인 방식: 🟡 카카오 간편로그인 (akrrnrtn@naver.com)\n상태: 미로그인 상태 — 크롬 9223에서 로그인 필요 (자동재로그인 시도: 자동 재로그인 오류: Locator.click: Timeout 4000ms exceeded.\nCall log:\n  - waitin)\n아래 버튼으로 9223 로그인 창을 열어 1회 로그인(비밀번호 저장)해 주세요.",
       "url": "https://quasarzone.com/users/attendance",
-      "created_at": "2026-12-26 18:18",
+      "created_at": "2026-12-26 21:19",
       "resolved": false
     },
     {
