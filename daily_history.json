@@ -1,14 +1,6 @@
 {
-  "updated_at": "2026-12-27 21:16:31",
+  "updated_at": "2026-12-28 08:34:44",
   "days": [
-    {
-      "date": "2026-12-14",
-      "won_gain": 0,
-      "pts_gain": 4000,
-      "naverpay_bal": 6732,
-      "total_pts_bal": 80522,
-      "note": "이토랜드 +4,000P 첫 실측"
-    },
     {
       "date": "2026-12-15",
       "won_gain": 30,
@@ -107,6 +99,14 @@
     },
     {
       "date": "2026-12-27",
+      "won_gain": 0,
+      "pts_gain": 0,
+      "naverpay_bal": 7152,
+      "total_pts_bal": 1,
+      "note": ""
+    },
+    {
+      "date": "2026-12-28",
       "won_gain": 0,
       "pts_gain": 0,
       "naverpay_bal": 7152,
