@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28 21:14:15",
+  "updated_at": "2026-12-29 00:01:43",
   "profile": {
     "carrier": "SKT",
     "finance": [
@@ -1097,30 +1097,6 @@
       "note": "12/22 15:08 3시간 자동 누적",
       "form_scanned": true,
       "blog_decoded": true
-    },
-    {
-      "id": "live_1797919727_2",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(이벤트코리아)",
-      "name": "[주식회사 마제스타지] [충청남도] 당신의 일상에 태극기를 달아보세요!: 충남 마음배송💌 - 경품: 태극기 네임택 HOT",
-      "method": "🤖 AI 직통 폼 자동응모 (막히면 카톡 알림)",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "신규수집",
-      "auto_mode": "auto_apply_form",
-      "priority_today": true,
-      "is_direct": true,
-      "signup": "none",
-      "est_min": 2,
-      "est_krw": 400,
-      "est_label": "무료 추첨 기대값 약 400원",
-      "guide_type": "hub_raffle",
-      "is_new": true,
-      "url": "https://form.naver.com/response/3hNQD1ZgMOa",
-      "note": "직통 폼 검증 완료 (12/22 19:39) 네이버 폼",
-      "form_scanned": true,
-      "source_url": "https://www.events.kr/event.php?id=386",
-      "deadline": "2026-12-28"
     },
     {
       "id": "hv_c_1797897274_1",
