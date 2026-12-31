@@ -1,5 +1,5 @@
 {
-  "ran_at": "2026-12-31 16:31:17",
+  "ran_at": "2026-12-31 19:27:41",
   "verified_mode": true,
   "mode": "bg-click",
   "run_done_cnt": 2,
@@ -8,19 +8,6 @@
   "today_auto_krw": 0,
   "today_verified_points": 0,
   "results": [
-    {
-      "time": "16:27",
-      "name": "퀘이사존 (매일 출석체크 + 연속출석 보너스)",
-      "url": "https://quasarzone.com/users/attendance",
-      "status": "로그인필요",
-      "login_ok": false,
-      "est_krw": 0,
-      "current_point": null,
-      "gained_point": 0,
-      "point_unit": "P",
-      "usage_guide": "매일 +10P / 7일 +50P / 만근 +300P · PC부품·모니터·기프티콘 공식 경품 래플·특가 응모권 사용",
-      "detail": "미로그인 상태 — 크롬 9223에서 로그인 필요 (자동재로그인 시도: 자동 재로그인 오류: Locator.click: Timeout 4000ms exceeded.\nCall log:\n  - waitin)"
-    },
     {
       "time": "16:28",
       "name": "네이버페이 클릭 적립 (랜덤 분산 자동 + 원 실측)",
@@ -50,6 +37,34 @@
       "detail": "미로그인 상태 — 크롬 9223에서 로그인 필요 (자동재로그인 시도: 크롬 9223에 저장된 자동완성 비밀번호 없음 (1회 로그인 후 비밀번호 저장 필요))"
     },
     {
+      "time": "19:27",
+      "name": "헤이폴 (매일 출석체크·투표·설문 → 네이버페이/기프티콘)",
+      "url": "https://www.heypoll.co.kr/",
+      "status": "출석완료(유지)",
+      "login_ok": true,
+      "est_krw": 0,
+      "current_point": 1,
+      "gained_point": 0,
+      "point_unit": "P",
+      "target_point": 1000,
+      "target_label": "OK캐쉬백→네이버페이 1:1 전환",
+      "usage_guide": "매일 출석·투표 → OK캐쉬백·해피포인트 1:1 전환 (→ 네이버페이)",
+      "detail": "로그인 정상(akrrnrtn님) · 보유 1 P"
+    },
+    {
+      "time": "16:27",
+      "name": "퀘이사존 (매일 출석체크 + 연속출석 보너스)",
+      "url": "https://quasarzone.com/users/attendance",
+      "status": "로그인필요",
+      "login_ok": false,
+      "est_krw": 0,
+      "current_point": null,
+      "gained_point": 0,
+      "point_unit": "P",
+      "usage_guide": "매일 +10P / 7일 +50P / 만근 +300P · PC부품·모니터·기프티콘 공식 경품 래플·특가 응모권 사용",
+      "detail": "미로그인 상태 — 크롬 9223에서 로그인 필요 (자동재로그인 시도: 자동 재로그인 오류: Locator.click: Timeout 4000ms exceeded.\nCall log:\n  - waitin)"
+    },
+    {
       "time": "16:30",
       "name": "패널나우 (매일 출석체크·빠른 현금 설문 · 2천원 출금)",
       "url": "https://panelnow.co.kr/home",
@@ -74,21 +89,6 @@
       "point_unit": "P",
       "usage_guide": "출석 1,000~2,000P + 추가2회(일 +4,000P+) · 포인트 경품응모·오징어랜드·eTo콘 사용",
       "detail": "Locator.click: Timeout 5000ms exceeded.\nCall log:\n  - waiting for locator(\"butto"
-    },
-    {
-      "time": "16:29",
-      "name": "헤이폴 (매일 출석체크·투표·설문 → 네이버페이/기프티콘)",
-      "url": "https://www.heypoll.co.kr/",
-      "status": "출석완료(유지)",
-      "login_ok": true,
-      "est_krw": 0,
-      "current_point": 1,
-      "gained_point": 0,
-      "point_unit": "P",
-      "target_point": 1000,
-      "target_label": "OK캐쉬백→네이버페이 1:1 전환",
-      "usage_guide": "매일 출석·투표 → OK캐쉬백·해피포인트 1:1 전환 (→ 네이버페이)",
-      "detail": "로그인 정상(akrrnrtn님) · 보유 1 P"
     },
     {
       "time": "16:30",
