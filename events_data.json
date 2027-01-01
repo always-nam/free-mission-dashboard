@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 08:31:39",
+  "updated_at": "2027-01-01 16:24:19",
   "profile": {
     "carrier": "SKT",
     "finance": [
@@ -17,13 +17,13 @@
     ]
   },
   "scrape_logs": [
-    "[전용수집] 콘테스트코리아 → 신규 3건 확보",
+    "[전용수집] 콘테스트코리아 → 신규 0건 확보",
     "[전용수집] 위비티(공모전) → 신규 0건 확보",
-    "[전용수집] 알바단지(좌담회) → 신규 6건 확보",
-    "[성공] 이벤트하우스 → 신규 2건 누적",
+    "[전용수집] 알바단지(좌담회) → 신규 0건 확보",
+    "[성공] 이벤트하우스 → 신규 0건 누적",
     "[스킵] 줍줍 HTTP 402",
-    "[성공] 이벤트코리아 → 신규 6건 누적",
-    "[스킵] 래플판 HTTP 502"
+    "[성공] 이벤트코리아 → 신규 1건 누적",
+    "[성공] 래플판 → 신규 3건 누적"
   ],
   "items": [
     {
@@ -1041,6 +1041,75 @@
       "note": "평소엔 스킵, 출국 2주 전 집중 공략"
     },
     {
+      "id": "live_1798788242_2",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "실시간(래플판)",
+      "name": "래플뉴스 뉴발란스 MS237SE (IVORY) 보러가기",
+      "method": "허브 상세 → AI 직통 추적",
+      "reward": "경품/기프티콘(상세확인)",
+      "cycle": "신규수집",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "is_direct": false,
+      "signup": "none",
+      "est_min": 2,
+      "est_krw": 400,
+      "est_label": "무료 추첨 기대값 약 400원",
+      "guide_type": "hub_raffle",
+      "is_new": true,
+      "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_rafflepan&wr_id=46532",
+      "note": "01/01 16:23 3시간 자동 누적",
+      "form_scanned": true,
+      "blog_decoded": true
+    },
+    {
+      "id": "live_1798788242_3",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "실시간(래플판)",
+      "name": "[KB모바일] 리브랜딩 기념 응원 댓글 이벤트",
+      "method": "허브 상세 → AI 직통 추적",
+      "reward": "경품/기프티콘(상세확인)",
+      "cycle": "신규수집",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "is_direct": false,
+      "signup": "owned",
+      "est_min": 2,
+      "est_krw": 500,
+      "est_label": "SNS 추첨 기대값 약 500원",
+      "guide_type": "sns_comment",
+      "is_new": true,
+      "url": "https://rafflepan.com/bbs/board.php?bo_table=talk_data&wr_id=31774",
+      "note": "01/01 16:23 3시간 자동 누적",
+      "form_scanned": true,
+      "blog_decoded": true
+    },
+    {
+      "id": "live_1798788242_4",
+      "platform": "웹(PC)",
+      "track": "트랙2: 허브·웹출석",
+      "cat": "실시간(래플판)",
+      "name": "[쿠팡] [특가] 42% 할인...",
+      "method": "허브 상세 → AI 직통 추적",
+      "reward": "경품/기프티콘(상세확인)",
+      "cycle": "신규수집",
+      "auto_mode": "semi_auto",
+      "priority_today": true,
+      "is_direct": false,
+      "signup": "none",
+      "est_min": 2,
+      "est_krw": 400,
+      "est_label": "무료 추첨 기대값 약 400원",
+      "guide_type": "hub_raffle",
+      "is_new": true,
+      "url": "https://rafflepan.com/bbs/board.php?bo_table=hdeal&wr_id=72309",
+      "note": "01/01 16:23 3시간 자동 누적",
+      "form_scanned": true,
+      "blog_decoded": true
+    },
+    {
       "id": "hv_c_1798759851_1",
       "platform": "웹(PC)",
       "track": "트랙2: 허브·웹출석",
@@ -1068,7 +1137,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 네덜란드인 박연의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 네덜란드인 박연!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://docs.google.com/forms/d/1ajrE1vFuqhUsPi7S-4zYoC9cykia-YYrp7TIPxzsU3k/viewform?edit_requested=true&pli=1",
       "note": "직통 폼 검증 완료 (01/01 08:31) 로그인 필요 직통 폼 (9223 정상 오픈)",
       "form_scanned": true,
@@ -1104,7 +1173,7 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 디자인 문구의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 디자인 문구!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://naver.me/5VxD3h9D",
       "note": "직통 폼 검증 완료 (01/01 08:31) 네이버 폼",
       "form_scanned": true,
@@ -1140,11 +1209,12 @@
         "⑨ [가치형] 멈추지 않는 도전, 함께 자라는 분석 결산의 내일",
         "⑩ [선언형] 지금 여기서 시작되는 새로운 기준, 분석 결산!"
       ],
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.contestkorea.com/boad/bd_stat/egoread.php?bd=26&seq=13489",
       "note": "01/01 08:30 전용수집 + AI초안 10개 생성",
       "form_scanned": true,
-      "blog_decoded": true
+      "blog_decoded": true,
+      "is_direct": false
     },
     {
       "id": "hv_f_1798759857_4",
@@ -1162,11 +1232,12 @@
       "est_krw": 15000,
       "est_label": "선정 시 현금 3~15만원 (기대 1.5만)",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://m.cafe.naver.com/togetheralba/132290",
       "note": "01/01 08:30 좌담회 전용수집",
       "form_scanned": true,
-      "blog_decoded": true
+      "blog_decoded": true,
+      "is_direct": false
     },
     {
       "id": "hv_f_1798759857_5",
@@ -1184,11 +1255,12 @@
       "est_krw": 15000,
       "est_label": "선정 시 현금 3~15만원 (기대 1.5만)",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://m.cafe.naver.com/togetheralba/132291",
       "note": "01/01 08:30 좌담회 전용수집",
       "form_scanned": true,
-      "blog_decoded": true
+      "blog_decoded": true,
+      "is_direct": false
     },
     {
       "id": "hv_f_1798759857_6",
@@ -1206,11 +1278,12 @@
       "est_krw": 15000,
       "est_label": "선정 시 현금 3~15만원 (기대 1.5만)",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://m.cafe.naver.com/togetheralba/132298",
       "note": "01/01 08:30 좌담회 전용수집",
       "form_scanned": true,
-      "blog_decoded": true
+      "blog_decoded": true,
+      "is_direct": false
     },
     {
       "id": "hv_f_1798759857_7",
@@ -1228,11 +1301,12 @@
       "est_krw": 15000,
       "est_label": "선정 시 현금 3~15만원 (기대 1.5만)",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://m.cafe.naver.com/togetheralba/132299",
       "note": "01/01 08:30 좌담회 전용수집",
       "form_scanned": true,
-      "blog_decoded": true
+      "blog_decoded": true,
+      "is_direct": false
     },
     {
       "id": "hv_f_1798759857_8",
@@ -1250,11 +1324,12 @@
       "est_krw": 15000,
       "est_label": "선정 시 현금 3~15만원 (기대 1.5만)",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://m.cafe.naver.com/togetheralba/132308",
       "note": "01/01 08:30 좌담회 전용수집",
       "form_scanned": true,
-      "blog_decoded": true
+      "blog_decoded": true,
+      "is_direct": false
     },
     {
       "id": "hv_f_1798759857_9",
@@ -1272,11 +1347,12 @@
       "est_krw": 15000,
       "est_label": "선정 시 현금 3~15만원 (기대 1.5만)",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://m.cafe.naver.com/togetheralba/132309",
       "note": "01/01 08:30 좌담회 전용수집",
       "form_scanned": true,
-      "blog_decoded": true
+      "blog_decoded": true,
+      "is_direct": false
     },
     {
       "id": "live_1798759858_1",
@@ -1295,7 +1371,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=324283-efcf3432&amp;go=2&amp;ban=2&amp;bkey=60b812563d39f4c42dda12f629361367",
       "note": "01/01 08:30 3시간 자동 누적",
       "form_scanned": true,
@@ -1318,7 +1394,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://eventhouse.kr/sites/fgo.php?fnum=324435-a9c4c26e&amp;go=2&amp;ban=1&amp;bkey=4f6d1fc07e59c496c6b8c0554e50dbb8",
       "note": "01/01 08:30 3시간 자동 누적",
       "form_scanned": true,
@@ -1341,7 +1417,7 @@
       "est_krw": 700,
       "est_label": "비회원 설문·퀴즈 기대값 약 700원",
       "guide_type": "survey",
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.events.kr/event.php?id=405",
       "note": "01/01 08:30 3시간 자동 누적",
       "form_scanned": true,
@@ -1364,7 +1440,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.events.kr/event.php?id=364",
       "note": "01/01 08:30 3시간 자동 누적",
       "form_scanned": true,
@@ -1387,7 +1463,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.events.kr/event.php?id=406",
       "note": "01/01 08:30 3시간 자동 누적",
       "form_scanned": true,
@@ -1410,7 +1486,7 @@
       "est_krw": 400,
       "est_label": "무료 추첨 기대값 약 400원",
       "guide_type": "hub_raffle",
-      "is_new": true,
+      "is_new": false,
       "url": "https://www.events.kr/event.php?id=394",
       "note": "01/01 08:30 3시간 자동 누적",
       "form_scanned": true,
@@ -5701,29 +5777,6 @@
       "guide_type": "sns_comment",
       "is_new": false,
       "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&wr_id=93166",
-      "note": "12/17 08:31 3시간 자동 누적",
-      "form_scanned": true,
-      "blog_decoded": true
-    },
-    {
-      "id": "live_1797463893_7",
-      "platform": "웹(PC)",
-      "track": "트랙2: 허브·웹출석",
-      "cat": "실시간(래플판)",
-      "name": "[티웨이항공, 인스타그램] 티웨이플러스 회원이 두 번째로 많이 간 여행지는? 이벤트",
-      "method": "허브 상세 → AI 직통 추적",
-      "reward": "경품/기프티콘(상세확인)",
-      "cycle": "신규수집",
-      "auto_mode": "semi_auto",
-      "priority_today": true,
-      "is_direct": false,
-      "signup": "owned",
-      "est_min": 2,
-      "est_krw": 500,
-      "est_label": "SNS 추첨 기대값 약 500원",
-      "guide_type": "sns_comment",
-      "is_new": false,
-      "url": "https://rafflepan.com/bbs/board.php?bo_table=coupon&wr_id=93165",
       "note": "12/17 08:31 3시간 자동 누적",
       "form_scanned": true,
       "blog_decoded": true
